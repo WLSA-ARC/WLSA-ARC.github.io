@@ -143,7 +143,7 @@ body[data-page=home] .arc-footer{margin-top:64px}
 .annotation-pen:hover{color:#600}
 .annotation-pen svg{width:21px;height:21px}
 .annotation-pen[hidden],.annotation-rail[hidden],.annotation-dialog [hidden]{display:none}
-.annotation-rail{position:fixed;z-index:12;right:max(8px,calc((100vw - 1090px)/2));top:50%;transform:translateY(-50%);display:grid;justify-items:center;gap:10px;font:inherit}
+.annotation-rail{--rail-right:max(8px,calc((100vw - 1120px)/2));position:fixed;z-index:12;right:var(--rail-right);top:50%;transform:translateY(-50%);display:grid;justify-items:center;gap:10px;font:inherit}
 .annotation-nav-trigger{padding:6px 4px;border:0;background:#fff;color:#900;font:inherit;font-size:12px;white-space:nowrap;cursor:pointer}
 .annotation-nav-trigger:hover{text-decoration:underline;text-underline-offset:3px}
 .annotation-rail-track{position:relative;width:28px;height:min(42vh,360px);margin:4px 0}
@@ -151,7 +151,9 @@ body[data-page=home] .arc-footer{margin-top:64px}
 .annotation-rail-progress{position:absolute;top:var(--rail-progress,0%);left:50%;transform:translate(-50%,-50%);width:9px;height:9px;border-radius:50%;background:#900;outline:3px solid #fff;pointer-events:none;z-index:1}
 .annotation-rail-stop{position:absolute;top:var(--rail-stop);left:50%;transform:translate(-50%,-50%);width:28px;height:20px;display:grid;place-items:center;background:none;border:0;border-radius:3px;padding:0;cursor:pointer;z-index:2}
 .annotation-rail-stop::before{content:"";width:5px;height:5px;border:1px solid #900;border-radius:50%;background:#fff;box-sizing:content-box}
-.annotation-rail-stop:hover::before,.annotation-rail-stop:focus-visible::before{background:#900}
+.annotation-rail-stop:hover::before,.annotation-rail-stop:focus-visible::before,.annotation-rail-stop[aria-current]::before{background:#900}
+.annotation-rail-label{position:absolute;left:calc(50% + 12px);top:50%;transform:translateY(-50%);max-width:min(150px,calc(var(--rail-right) + 12px));overflow:hidden;text-overflow:ellipsis;white-space:nowrap;pointer-events:none;color:#900;background:#fff;font-size:11px;line-height:1.4;visibility:hidden}
+.annotation-rail-stop:is(:hover,:focus-visible,[aria-current]) .annotation-rail-label{visibility:visible}
 .annotation-rail-stop:focus-visible{outline:2px solid #900;outline-offset:-2px}
 @media(max-width:1090px),(max-height:450px){
   .annotation-rail{top:auto;bottom:max(16px,env(safe-area-inset-bottom));right:12px;transform:none}

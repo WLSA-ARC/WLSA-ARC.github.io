@@ -40,6 +40,7 @@
   let selectionFrame = 0;
   let railFrame = 0;
   let railLayoutChanged = false;
+  let activeRailNote = null;
   let selectedRange;
   let quoteDraft;
   let pendingPost;
@@ -191,6 +192,14 @@
     return location.length > 72 ? location.slice(0, 72) + '…' : location;
   }
 
+  function setActiveRailNote(noteId) {
+    activeRailNote = noteId;
+    for (const stop of railStops.children) {
+      if (Number(stop.dataset.noteId) === activeRailNote) stop.setAttribute('aria-current', 'location');
+      else stop.removeAttribute('aria-current');
+    }
+  }
+
   function updateRail() {
     railFrame = 0;
     const article = content.getBoundingClientRect();
@@ -213,12 +222,20 @@
       const {entry, position} = group[0];
       const button = element('button', '', 'annotation-rail-stop');
       button.type = 'button';
+      button.dataset.noteId = entry.note.id;
       button.style.setProperty('--rail-stop', position + '%');
-      button.title = group.length > 1 ? `${entryLabel(entry)}（附近 ${group.length} 条批注）` : entryLabel(entry);
-      button.setAttribute('aria-label', '跳到批注：' + button.title);
-      button.addEventListener('click', () => jump(entry));
+      const labelText = group.length > 1 ? `${entryLabel(entry)}（附近 ${group.length} 条批注）` : entryLabel(entry);
+      button.setAttribute('aria-label', '跳到批注：' + labelText);
+      const label = element('span', labelText, 'annotation-rail-label');
+      label.setAttribute('aria-hidden', 'true');
+      button.append(label);
+      button.addEventListener('click', () => {
+        setActiveRailNote(entry.note.id);
+        jump(entry);
+      });
       return button;
     }));
+    setActiveRailNote(activeRailNote);
   }
 
   function queueRail(layoutChanged = false) {
@@ -360,6 +377,9 @@
   navButton.addEventListener('click', () => {
     showDialog(navigation, '批注导航');
     if (!fetched && !loading) load();
+  });
+  document.addEventListener('pointerdown', event => {
+    if (activeRailNote !== null && !rail.contains(event.target)) setActiveRailNote(null);
   });
   older.addEventListener('click', () => load(cursor));
   content.addEventListener('arc:markdown-ready', event => {
