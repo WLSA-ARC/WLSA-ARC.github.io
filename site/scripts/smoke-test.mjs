@@ -162,7 +162,7 @@ try{
   assert.equal(await page.locator('#itemTitle').innerText(),config.courses.find(c=>c.id==='physics-em').title);
   assert.equal(await page.getByRole('link',{name:'View material',exact:true}).count(),0);
   assert.equal(await page.locator('.result-meta,#itemMetadata,.arc-footer').count(),0);
-  await page.locator('.result-item').filter({has:page.getByRole('heading',{name:material.title,exact:true})}).getByRole('link',{name:'Read online',exact:true}).click();await page.waitForSelector('.pdf-page canvas');
+  await page.locator('.result-item').filter({has:page.getByRole('heading',{name:material.title,exact:true})}).getByRole('link',{name:'Read the original online',exact:true}).click();await page.waitForSelector('.pdf-page canvas');
   await fs.mkdir(artifacts,{recursive:true});await page.locator('.pdf-page canvas').first().screenshot({path:path.join(artifacts,'metadata-body-render.png')});
   assert.equal(await page.locator('#pageCount').innerText(),'3');
   await page.locator('#pageInput').fill('2');await page.locator('#pageInput').dispatchEvent('change');
