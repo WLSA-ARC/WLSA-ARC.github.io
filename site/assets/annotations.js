@@ -5,27 +5,38 @@
 
   const byId = id => document.getElementById(id);
   const content = byId('markdownContent');
-  const panel = byId('annotationPanel');
+  const title = byId('markdownTitle');
   const dialog = byId('annotationDialog');
-  const layout = panel.parentElement;
-  const open = byId('openAnnotations');
-  const close = byId('closeAnnotations');
+  const dialogTitle = byId('annotationTitle');
+  const navigation = byId('annotationNavigation');
+  const navButton = byId('openAnnotations');
   const form = byId('annotationForm');
-  const section = byId('annotationSection');
+  const submit = byId('publishAnnotation');
+  const detail = byId('annotationDetail');
   const status = byId('annotationStatus');
   const listStatus = byId('annotationListStatus');
   const list = byId('annotationList');
   const older = byId('olderAnnotations');
   const retry = byId('retryAnnotations');
-  const narrow = matchMedia('(max-width: 960px)');
+  const pen = byId('annotateSelection');
   const sections = new Map();
   const notes = new Map();
   const dateFormat = new Intl.DateTimeFormat('zh-CN', {dateStyle: 'medium', timeStyle: 'short'});
+  const highlights = CSS.highlights;
+  const textRuns = [];
+  let entries = [];
+  let fallbackTargets = new Set();
+  let keyboardEntry;
+  let articleText = '';
   let documentId;
   let cursor = null;
   let fetched = false;
+  let loading = false;
   let posting = false;
-  let draft;
+  let selectionFrame = 0;
+  let selectedRange;
+  let quoteDraft;
+  let pendingPost;
 
   function element(tag, text, className) {
     const node = document.createElement(tag);
@@ -34,35 +45,197 @@
     return node;
   }
 
-  function drawNotes() {
-    const rows = [...notes.values()].sort((first, second) => second.id - first.id);
-    list.replaceChildren(...rows.map(note => {
-      const row = element('li', '');
-      const meta = element('div', '', 'annotation-meta');
-      const time = new Date(note.created_at);
-      meta.append(element('strong', note.name || '匿名'), element('time', dateFormat.format(time)));
-      meta.lastChild.dateTime = time.toISOString();
-      row.append(meta);
-      const heading = sections.get(note.section);
-      if (heading) {
-        const link = element('a', heading.label, 'annotation-section-link');
-        link.href = '#' + encodeURIComponent(note.section);
-        link.addEventListener('click', event => {
-          event.preventDefault();
-          if (dialog.open) dialog.close();
-          history.replaceState(null, '', link.hash);
-          heading.node.scrollIntoView({block: 'start'});
-          heading.node.tabIndex = -1;
-          heading.node.focus({preventScroll: true});
-        });
-        row.append(link);
-      } else {
-        row.append(element('span', note.section ? '原小节已调整' : '整篇笔记', 'annotation-section-link'));
+  function indexArticle() {
+    const walker = document.createTreeWalker(content, NodeFilter.SHOW_TEXT);
+    for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+      if (!node.length) continue;
+      textRuns.push({node, start: articleText.length, end: articleText.length + node.length});
+      articleText += node.data;
+    }
+  }
+
+  function rangeFor(anchor) {
+    const {quote, prefix, suffix} = anchor;
+    let {start} = anchor;
+    const contextMatches = index => articleText.slice(Math.max(0, index - prefix.length), index) === prefix &&
+      articleText.slice(index + quote.length, index + quote.length + suffix.length) === suffix;
+
+    if (!articleText.startsWith(quote, start) || !contextMatches(start)) {
+      const first = articleText.indexOf(quote);
+      if (first < 0) return null;
+      start = first;
+      if (articleText.indexOf(quote, first + 1) >= 0) {
+        let match = -1;
+        for (let index = first; index >= 0; index = articleText.indexOf(quote, index + 1)) {
+          if (!contextMatches(index)) continue;
+          if (match >= 0) return null;
+          match = index;
+        }
+        if (match < 0) return null;
+        start = match;
       }
-      row.append(element('p', note.body, 'annotation-text'));
+    }
+
+    const end = start + quote.length;
+    const first = textRuns.find(run => run.end > start);
+    const last = textRuns.find(run => run.end >= end);
+    if (!first || !last) return null;
+    const range = new Range();
+    range.setStart(first.node, start - first.start);
+    range.setEnd(last.node, end - last.start);
+    return range;
+  }
+
+  function showDialog(view, label) {
+    for (const section of [form, navigation, detail]) section.hidden = section !== view;
+    dialogTitle.textContent = label;
+    if (!dialog.open) dialog.showModal();
+  }
+
+  function drawSelectionPen() {
+    selectionFrame = 0;
+    pen.hidden = true;
+    const selection = window.getSelection();
+    if (!documentId || !selection?.rangeCount || selection.isCollapsed || dialog.open) return;
+    const range = selection.getRangeAt(0);
+    if (!content.contains(range.startContainer) || !content.contains(range.endContainer) || !range.toString().trim()) return;
+    const rects = [...range.getClientRects()].filter(box => box.width && box.height && box.bottom > 0 && box.top < innerHeight);
+    if (!rects.length) return;
+    const first = rects[0];
+    const right = Math.max(...rects.filter(box => box.top < first.bottom && box.bottom > first.top).map(box => box.right));
+    selectedRange = range.cloneRange();
+    pen.style.left = Math.max(8, Math.min(innerWidth - 46, right - 10)) + 'px';
+    pen.style.top = Math.max(8, first.top - 43) + 'px';
+    pen.hidden = false;
+  }
+
+  function queuePen() {
+    if (!selectionFrame) selectionFrame = requestAnimationFrame(drawSelectionPen);
+  }
+
+  pen.addEventListener('pointerdown', event => event.preventDefault());
+  pen.addEventListener('click', () => {
+    if (!selectedRange) return;
+    const raw = selectedRange.toString();
+    const quote = raw.trim();
+    if (!quote) return;
+    const preceding = new Range();
+    preceding.selectNodeContents(content);
+    preceding.setEnd(selectedRange.startContainer, selectedRange.startOffset);
+    const start = preceding.toString().length + raw.indexOf(quote);
+    let section = '';
+    for (const [id, heading] of sections) {
+      if (selectedRange.comparePoint(heading, 0) > 0) break;
+      section = id;
+    }
+    const end = start + quote.length;
+    quoteDraft = {section, anchor: {start, quote, prefix: articleText.slice(Math.max(0, start - 48), start),
+      suffix: articleText.slice(end, end + 48)}};
+    byId('annotationQuote').textContent = quote;
+    submit.disabled = quote.length > 1000 || posting;
+    status.textContent = quote.length > 1000 ? '请缩短选区至 1000 个字符以内。' : '';
+    pen.hidden = true;
+    window.getSelection().removeAllRanges();
+    showDialog(form, '添加批注');
+    form.elements.body.focus();
+  });
+  document.addEventListener('selectionchange', queuePen);
+  window.addEventListener('scroll', queuePen, {passive: true});
+  window.addEventListener('resize', queuePen);
+  byId('closeAnnotations').addEventListener('click', () => dialog.close());
+
+  function showNotes(matches) {
+    const rows = matches.map(({note}) => {
+      const row = element('li', '');
+      if (note.anchor) row.append(element('blockquote', note.anchor.quote, 'annotation-quote'));
+      const meta = element('div', '', 'annotation-meta');
+      const date = new Date(note.created_at);
+      const time = element('time', dateFormat.format(date));
+      time.dateTime = date.toISOString();
+      meta.append(element('strong', note.name || '匿名'), time);
+      row.append(meta, element('p', note.body, 'annotation-text'));
+      return row;
+    });
+    const comments = element('ul', '');
+    comments.append(...rows);
+    detail.replaceChildren(comments);
+    showDialog(detail, '原文批注');
+  }
+
+  function jump(entry) {
+    dialog.close();
+    keyboardEntry = entry;
+    entry.target.tabIndex = -1;
+    entry.target.focus({preventScroll: true});
+    const rect = (entry.range || entry.target).getBoundingClientRect();
+    window.scrollBy({top: rect.top - Math.max(100, innerHeight * 0.3), behavior: 'instant'});
+    if (highlights && entry.range) {
+      const active = new Highlight(entry.range);
+      active.priority = 1;
+      highlights.set('arc-annotation-active', active);
+      window.setTimeout(() => {
+        if (highlights.get('arc-annotation-active') === active) highlights.delete('arc-annotation-active');
+      }, 1500);
+    }
+  }
+
+  function drawNotes() {
+    for (const target of fallbackTargets) target.classList.remove('annotation-legacy-mark');
+    fallbackTargets = new Set();
+    const ranges = [];
+    entries = [...notes.values()].sort((a, b) => b.id - a.id).map(note => {
+      const range = note.anchor ? rangeFor(note.anchor) : null;
+      const fallback = sections.get(note.section) || title;
+      const parent = range?.startContainer.parentElement;
+      const target = parent?.closest('p,h1,h2,h3,h4,h5,h6,li,td,th,pre') || parent || fallback;
+      if (range && highlights) ranges.push(range);
+      else fallbackTargets.add(target);
+      return {note, range, target, fallback};
+    });
+    for (const target of fallbackTargets) target.classList.add('annotation-legacy-mark');
+    if (highlights) highlights.set('arc-annotation', new Highlight(...ranges));
+
+    list.replaceChildren(...entries.map(entry => {
+      const row = element('li', '');
+      const quote = entry.note.anchor?.quote.trim().replace(/\s+/g, ' ');
+      const location = quote || entry.fallback.textContent.trim();
+      const button = element('button', location.length > 72 ? location.slice(0, 72) + '…' : location);
+      button.type = 'button';
+      button.addEventListener('click', () => jump(entry));
+      row.append(button);
       return row;
     }));
-    listStatus.textContent = rows.length || !fetched ? '' : '还没有注释。';
+    listStatus.textContent = entries.length || !fetched ? '' : '还没有批注。';
+  }
+
+  function matchesAt(event) {
+    return entries.filter(entry => {
+      if (!entry.range || !highlights) return entry.target.contains(event.target);
+      if (!content.contains(event.target) || !entry.range.intersectsNode(event.target)) return false;
+      return [...entry.range.getClientRects()].some(rect => event.clientX >= rect.left &&
+        event.clientX <= rect.right && event.clientY >= rect.top && event.clientY <= rect.bottom + 5);
+    });
+  }
+
+  function readMark(event) {
+    if (!window.getSelection()?.isCollapsed || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    const matches = matchesAt(event);
+    if (!matches.length) return;
+    event.preventDefault();
+    showNotes(matches);
+  }
+  content.addEventListener('click', readMark);
+  title.addEventListener('click', readMark);
+  content.addEventListener('pointermove', event => {
+    content.classList.toggle('annotation-over-text', event.pointerType === 'mouse' && matchesAt(event).length > 0);
+  });
+  content.addEventListener('pointerleave', () => content.classList.remove('annotation-over-text'));
+  for (const target of [content, title]) {
+    target.addEventListener('keydown', event => {
+      if (event.key !== 'Enter' || keyboardEntry?.target !== event.target) return;
+      event.preventDefault();
+      showNotes([keyboardEntry]);
+    });
   }
 
   async function request(options = {}, before = null) {
@@ -70,89 +243,91 @@
     url.searchParams.set('document', documentId);
     if (before !== null) url.searchParams.set('before', before);
     const response = await fetch(url, {...options, signal: AbortSignal.timeout(12000)});
-    const result = await response.json();
     if (!response.ok) {
-      const messages = {400: '请检查小节和注释内容。', 409: '请重新发布这条注释。', 429: '发布太频繁，请几分钟后再试。'};
-      throw new Error(messages[response.status] || '注释服务暂不可用，请稍后重试。');
+      const messages = {400: '请检查选区和批注内容。', 409: '请重新发布这条批注。', 429: '发布太频繁，请几分钟后再试。'};
+      throw new Error(messages[response.status] || '批注服务暂不可用，请稍后重试。');
     }
-    return result;
+    return response.json();
   }
 
-  async function load(before = null) {
-    retry.hidden = true;
-    older.disabled = true;
-    listStatus.textContent = '正在加载注释…';
+  async function load(before = null, quiet = false) {
+    if (loading) return;
+    loading = true;
+    if (!quiet) {
+      retry.hidden = true;
+      older.disabled = true;
+      listStatus.textContent = '正在加载批注…';
+    }
     try {
       const result = await request({}, before);
+      const previousSize = notes.size;
       for (const note of result.annotations) notes.set(note.id, note);
-      cursor = result.next;
+      if (!quiet || (cursor === null && notes.size === result.annotations.length)) cursor = result.next;
       older.hidden = cursor === null;
+      if (!quiet || notes.size !== previousSize) drawNotes();
       fetched = true;
-      drawNotes();
+      if (!notes.size) listStatus.textContent = '还没有批注。';
     } catch {
-      listStatus.textContent = '暂时无法加载注释。';
-      retry.hidden = false;
-      retry.onclick = () => load(before);
+      if (!quiet) {
+        listStatus.textContent = '暂时无法加载批注。';
+        retry.hidden = false;
+        retry.onclick = () => load(before);
+      }
     } finally {
+      loading = false;
       older.disabled = false;
     }
   }
 
   form.addEventListener('submit', async event => {
     event.preventDefault();
-    if (posting) return;
+    if (posting || !quoteDraft || quoteDraft.anchor.quote.length > 1000) return;
     const fields = new FormData(form);
     const body = fields.get('body').trim();
     if (!body) {
-      status.textContent = '请输入注释内容。';
+      status.textContent = '请输入批注内容。';
       return;
     }
-    const data = {body, name: fields.get('nickname').trim(), section: section.value};
+    const data = {body, name: fields.get('nickname').trim(), ...quoteDraft};
     const signature = JSON.stringify(data);
-    if (draft?.signature !== signature) draft = {signature, requestId: crypto.randomUUID()};
-    const submit = form.querySelector('button[type="submit"]');
+    if (pendingPost?.signature !== signature) pendingPost = {signature, requestId: crypto.randomUUID()};
     posting = submit.disabled = true;
     status.textContent = '正在发布…';
     try {
       const note = await request({method: 'POST', headers: {'Content-Type': 'application/json'},
-        body: JSON.stringify({...data, requestId: draft.requestId})});
+        body: JSON.stringify({...data, requestId: pendingPost.requestId})});
       notes.set(note.id, note);
       if (form.elements.body.value.trim() === body) form.elements.body.value = '';
-      draft = undefined;
+      pendingPost = undefined;
       drawNotes();
-      status.textContent = '注释已公开发布。';
+      if (!form.hidden && dialog.open && quoteDraft.anchor === data.anchor) {
+        showNotes(entries.filter(entry => entry.note.id === note.id));
+      }
     } catch (error) {
       status.textContent = error.name === 'Error' ? error.message : '发布暂未确认，请重试。';
     } finally {
-      posting = submit.disabled = false;
+      posting = false;
+      submit.disabled = quoteDraft.anchor.quote.length > 1000;
     }
   });
 
-  open.addEventListener('click', () => {
-    if (!narrow.matches || dialog.open) return;
-    dialog.append(panel);
-    dialog.showModal();
-  });
-  close.addEventListener('click', () => dialog.close());
-  dialog.addEventListener('close', () => {
-    layout.append(panel);
-  });
-  narrow.addEventListener('change', () => {
-    if (!narrow.matches && dialog.open) dialog.close();
+  navButton.addEventListener('click', () => {
+    showDialog(navigation, '批注导航');
+    if (!fetched && !loading) load();
   });
   older.addEventListener('click', () => load(cursor));
-
   content.addEventListener('arc:markdown-ready', event => {
     documentId = event.detail.id;
+    indexArticle();
     for (const heading of content.querySelectorAll('h1[id],h2[id],h3[id],h4[id],h5[id],h6[id]')) {
-      if (heading.id.length > 512) continue;
-      const label = heading.innerText.trim().replace(/\s+/g, ' ');
-      if (!label) continue;
-      sections.set(heading.id, {node: heading, label});
-      section.add(new Option(label, heading.id));
+      if (heading.id.length <= 512) sections.set(heading.id, heading);
     }
-    layout.classList.add('has-annotations');
-    panel.hidden = open.hidden = false;
+    navButton.hidden = false;
     load();
+    const refresh = () => {
+      if (!document.hidden && !posting) load(null, fetched);
+    };
+    window.setInterval(refresh, 45_000);
+    document.addEventListener('visibilitychange', refresh);
   }, {once: true});
 })();

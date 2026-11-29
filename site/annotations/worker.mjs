@@ -2,8 +2,18 @@ const DOCUMENT_ID = /^[a-z0-9][a-z0-9-]{0,127}$/;
 const SECTION_ID = /^[\p{L}\p{N}_-]{0,512}$/u;
 const REQUEST_ID = /^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/;
 const PAGE_SIZE = 40;
-const MAX_BYTES = 12 * 1024;
-const PUBLIC_COLUMNS = 'id, section, name, body, created_at';
+const MAX_BYTES = 20 * 1024;
+const PUBLIC_COLUMNS = 'id, section, name, body, created_at, anchor';
+
+function isTextAnchor(anchor) {
+  return anchor && Number.isSafeInteger(anchor.start) && anchor.start >= 0 && anchor.start <= 10_000_000 &&
+    typeof anchor.quote === 'string' && anchor.quote.length <= 1000 && Boolean(anchor.quote.trim()) &&
+    [anchor.prefix, anchor.suffix].every(text => typeof text === 'string' && text.length <= 48);
+}
+
+function publicNote(row) {
+  return {...row, anchor: row.anchor ? JSON.parse(row.anchor) : null};
+}
 
 function response(status, data, origin, headers = {}) {
   return Response.json(data, {
@@ -61,7 +71,7 @@ async function listAnnotations(db, url, document, origin) {
     .bind(document, before, PAGE_SIZE + 1).all();
   const annotations = results.slice(0, PAGE_SIZE);
   const next = results.length > PAGE_SIZE ? annotations.at(-1).id : null;
-  return response(200, {annotations, next}, origin);
+  return response(200, {annotations: annotations.map(publicNote), next}, origin);
 }
 
 async function publishAnnotation(request, env, document, origin) {
@@ -73,11 +83,14 @@ async function publishAnnotation(request, env, document, origin) {
   const body = typeof input?.body === 'string' ? input.body.trim() : '';
   const section = input?.section;
   const requestId = input?.requestId;
+  const anchor = input?.anchor ?? null;
   if (name.length > 40 || /\p{Cc}/u.test(name) || !body || body.length > 1200 || body.includes('\0') ||
       typeof section !== 'string' || !SECTION_ID.test(section) ||
-      typeof requestId !== 'string' || !REQUEST_ID.test(requestId)) {
+      typeof requestId !== 'string' || !REQUEST_ID.test(requestId) || (anchor !== null && !isTextAnchor(anchor))) {
     return response(400, {error: 'Check the annotation text, name, and section.'}, origin);
   }
+  const storedAnchor = anchor === null ? null : JSON.stringify({start: anchor.start, quote: anchor.quote,
+    prefix: anchor.prefix, suffix: anchor.suffix});
 
   const db = env.DB;
   const now = Date.now();
@@ -97,15 +110,15 @@ async function publishAnnotation(request, env, document, origin) {
 
   const [, write] = await db.batch([
     db.prepare('DELETE FROM annotation_rate WHERE window < ?').bind(window - 1),
-    db.prepare(`INSERT INTO annotations (request_id, document, section, name, body, created_at)
-      VALUES (?, ?, ?, ?, ?, ?) ON CONFLICT(request_id) DO NOTHING RETURNING ${PUBLIC_COLUMNS}`)
-      .bind(requestId, document, section, name, body, now),
+    db.prepare(`INSERT INTO annotations (request_id, document, section, name, body, created_at, anchor)
+      VALUES (?, ?, ?, ?, ?, ?, ?) ON CONFLICT(request_id) DO NOTHING RETURNING ${PUBLIC_COLUMNS}`)
+      .bind(requestId, document, section, name, body, now, storedAnchor),
   ]);
-  if (write.results.length) return response(201, write.results[0], origin);
+  if (write.results.length) return response(201, publicNote(write.results[0]), origin);
   const previous = await db.prepare(`SELECT ${PUBLIC_COLUMNS} FROM annotations
-      WHERE request_id = ? AND document = ? AND section = ? AND name = ? AND body = ?`)
-    .bind(requestId, document, section, name, body).first();
-  return previous ? response(200, previous, origin) : response(409, {error: 'Please submit this annotation again.'}, origin);
+      WHERE request_id = ? AND document = ? AND section = ? AND name = ? AND body = ? AND anchor IS ?`)
+    .bind(requestId, document, section, name, body, storedAnchor).first();
+  return previous ? response(200, publicNote(previous), origin) : response(409, {error: 'Please submit this annotation again.'}, origin);
 }
 
 export default {
