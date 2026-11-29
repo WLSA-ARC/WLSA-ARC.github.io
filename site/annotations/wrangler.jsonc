@@ -8,6 +8,10 @@
     "ARCHIVE_ORIGIN": "https://wlsa-arc.github.io"
   },
   "d1_databases": [
-    { "binding": "DB", "database_name": "wlsa-arc-annotations" }
+    {
+      "binding": "DB",
+      "database_name": "wlsa-arc-annotations",
+      "database_id": "a66f2d66-7c4c-461b-948e-3a9fc8ad29e3"
+    }
   ]
 }
