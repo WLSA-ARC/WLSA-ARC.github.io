@@ -39,6 +39,8 @@
   let loading = false;
   let posting = false;
   let selectionFrame = 0;
+  let selectionPointer = null;
+  let pendingPointer = null;
   let railFrame = 0;
   let railLayoutChanged = false;
   let activeRailNote = null;
@@ -105,16 +107,35 @@
     selectionFrame = 0;
     pen.hidden = true;
     const selection = window.getSelection();
-    if (!documentId || !form.hidden || !selection?.rangeCount || selection.isCollapsed || dialog.open) return;
+    if (!documentId || !form.hidden || !selection?.rangeCount || selection.isCollapsed || dialog.open) {
+      selectionPointer = pendingPointer = null;
+      return;
+    }
     const range = selection.getRangeAt(0);
     if (!content.contains(range.startContainer) || !content.contains(range.endContainer) || !range.toString().trim()) return;
     const rects = [...range.getClientRects()].filter(box => box.width && box.height && box.bottom > 0 && box.top < innerHeight);
     if (!rects.length) return;
-    const first = rects[0];
-    const right = Math.max(...rects.filter(box => box.top < first.bottom && box.bottom > first.top).map(box => box.right));
+    const lineAt = point => point && rects.find(box => point.x >= box.left && point.x <= box.right &&
+      point.y >= box.top && point.y <= box.bottom);
+    if (lineAt(pendingPointer)) selectionPointer = pendingPointer;
+    pendingPointer = null;
+    const mouseLine = lineAt(selectionPointer);
+    let x, y;
+    if (mouseLine) {
+      x = selectionPointer.x;
+      y = mouseLine.top + mouseLine.height / 2;
+    } else {
+      const caret = range.cloneRange();
+      caret.setStart(selection.focusNode, selection.focusOffset);
+      caret.collapse(true);
+      const box = caret.getBoundingClientRect();
+      const edge = box.height && box.bottom > 0 && box.top < innerHeight ? box : rects.at(-1);
+      x = edge.right;
+      y = edge.top + edge.height / 2;
+    }
     selectedRange = range.cloneRange();
-    pen.style.left = Math.max(8, Math.min(innerWidth - 46, right - 10)) + 'px';
-    pen.style.top = Math.max(8, first.top - 43) + 'px';
+    pen.style.left = Math.max(8, Math.min(innerWidth - 46, x + 10)) + 'px';
+    pen.style.top = Math.max(8, Math.min(innerHeight - 46, y - 19)) + 'px';
     pen.hidden = false;
   }
 
@@ -179,6 +200,19 @@
     form.elements.body.scrollIntoView({block: 'nearest', behavior: 'instant'});
   });
   document.addEventListener('selectionchange', queuePen);
+  function followPointer(event) {
+    if (event.pointerType !== 'mouse' || pen.contains(event.target) || !content.contains(event.target) ||
+        window.getSelection()?.isCollapsed !== false) return;
+    pendingPointer = {x: event.clientX, y: event.clientY};
+    queuePen();
+  }
+  content.addEventListener('pointermove', followPointer, {passive: true});
+  content.addEventListener('pointerup', followPointer);
+  document.addEventListener('keyup', event => {
+    if (!event.shiftKey || !event.key.startsWith('Arrow')) return;
+    selectionPointer = pendingPointer = null;
+    queuePen();
+  });
   window.addEventListener('scroll', queuePen, {passive: true});
   window.addEventListener('resize', queuePen);
   byId('closeAnnotations').addEventListener('click', () => dialog.close());
