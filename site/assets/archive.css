@@ -152,9 +152,11 @@ body[data-page=home] .arc-footer{margin-top:64px}
 .annotation-rail-stop{position:absolute;top:var(--rail-stop);left:50%;transform:translate(-50%,-50%);width:28px;height:20px;display:grid;place-items:center;background:none;border:0;border-radius:3px;padding:0;cursor:pointer;z-index:2}
 .annotation-rail-stop::before{content:"";width:5px;height:5px;border:1px solid #900;border-radius:50%;background:#fff;box-sizing:content-box}
 .annotation-rail-stop:hover::before,.annotation-rail-stop:focus-visible::before,.annotation-rail-stop[aria-current]::before{background:#900}
-.annotation-rail-label{position:absolute;left:calc(50% + 12px);top:50%;transform:translateY(-50%);max-width:min(150px,calc(var(--rail-right) + 12px));overflow:hidden;text-overflow:ellipsis;white-space:nowrap;pointer-events:none;color:#900;background:#fff;font-size:11px;line-height:1.4;visibility:hidden}
+.annotation-rail-label{position:absolute;left:calc(50% + 12px);top:50%;transform:translateY(-50%);width:max-content;max-width:min(185px,calc(var(--rail-right) + 12px));max-height:7em;overflow:auto;overscroll-behavior:contain;overflow-wrap:anywhere;white-space:pre-wrap;text-align:left;pointer-events:none;color:#900;background:#fff;font-size:11px;line-height:1.4;visibility:hidden}
 .annotation-rail-stop:is(:hover,:focus-visible,[aria-current]) .annotation-rail-label{visibility:visible}
+.annotation-rail-stop[aria-current] .annotation-rail-label{pointer-events:auto}
 .annotation-rail-stop:focus-visible{outline:2px solid #900;outline-offset:-2px}
+@media(1090px < width <= 1220px){.annotation-rail-label{left:auto;right:calc(50% + 12px);max-width:170px;padding:3px 5px}}
 @media(max-width:1090px),(max-height:450px){
   .annotation-rail{top:auto;bottom:max(16px,env(safe-area-inset-bottom));right:12px;transform:none}
   .annotation-rail-track{display:none}

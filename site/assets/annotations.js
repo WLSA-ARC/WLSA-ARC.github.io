@@ -226,8 +226,10 @@
       button.style.setProperty('--rail-stop', position + '%');
       const labelText = group.length > 1 ? `${entryLabel(entry)}（附近 ${group.length} 条批注）` : entryLabel(entry);
       button.setAttribute('aria-label', '跳到批注：' + labelText);
-      const label = element('span', labelText, 'annotation-rail-label');
-      label.setAttribute('aria-hidden', 'true');
+      const label = element('span', entry.note.body, 'annotation-rail-label');
+      label.id = 'annotation-rail-label-' + entry.note.id;
+      button.setAttribute('aria-describedby', label.id);
+      label.addEventListener('click', event => event.stopPropagation());
       button.append(label);
       button.addEventListener('click', () => {
         setActiveRailNote(entry.note.id);
