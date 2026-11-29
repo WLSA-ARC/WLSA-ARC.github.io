@@ -1,7 +1,7 @@
 ## Contents
 
 - Atomic Structure
-- Using Coulomb’s Law
+- Using Coulomb's Law
 - Electron Configuration
 - The Aufbau Principle
 - Ionization Energy
@@ -111,7 +111,7 @@ contain an small, dense, and positively charged core at the center
 
 The Rutherford experiment showed atoms contain a small, dense, and positively charged core at the center
 
-## Using Coulomb’s Law
+## Using Coulomb's Law
 
 - Coulomb's law describes the electrostatic force between two charged particles
 

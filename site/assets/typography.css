@@ -45,7 +45,7 @@
 }
 
 :root {
-  --arc-reading-font: "Lora", "Noto Sans SC", "Noto Sans CJK SC", "Microsoft YaHei", Georgia, serif;
+  --arc-reading-font: "Lora", "PingFang SC", "Noto Sans SC", "Noto Sans CJK SC", "Microsoft YaHei", Georgia, serif;
 }
 
 body, body :where(:not(

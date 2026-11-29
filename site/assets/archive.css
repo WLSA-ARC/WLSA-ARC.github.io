@@ -207,7 +207,14 @@ body[data-page=home] .arc-footer{margin-top:64px}
 .markdown-content table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse;margin:1.5em 0}
 .markdown-content :is(th,td){padding:10px 14px;border:1px solid #ddd;text-align:left}
 .markdown-content img{display:block;max-width:100%;height:auto;margin:1.5em auto}
-.markdown-content eq{display:inline-block;max-width:100%;vertical-align:middle}.markdown-content eqn{display:block;max-width:100%;overflow-x:auto;overflow-y:hidden}.markdown-content .katex{font-size:1em}.markdown-content .katex-display{margin:1em 0}.markdown-content section.eqno{display:flex;align-items:center;gap:1em}.markdown-content section.eqno>eqn{flex:1;min-width:0}
+.markdown-content eq{display:inline-block;max-width:100%;vertical-align:middle}
+.markdown-content eqn{display:block;max-width:100%;overflow-x:auto;overflow-y:hidden}
+.markdown-content .katex{font-size:1.18em}
+.markdown-content .katex-display{margin:1em 0}
+.markdown-content .katex-display>.katex{font-size:1.36em;width:max-content;min-width:100%}
+.markdown-content section.eqno{display:flex;align-items:center;gap:1em}
+.markdown-content section.eqno>eqn{flex:1;min-width:0}
+@media(max-width:600px){.markdown-content .katex-display>.katex{font-size:1.28em}}
 .markdown-content hr{border:0;border-top:1px solid #ddd;margin:2em 0}
 .markdown-placeholder{color:#666;padding:24px 0;min-height:160px}
 @media(max-width:600px){.markdown-page{padding-top:24px}.markdown-content{font-size:16px}.markdown-content h1{font-size:30px!important}.markdown-content h2{font-size:26px}}
