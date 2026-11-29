@@ -398,7 +398,8 @@
                 bottom: 0px;
             }
         }
-        </style><style id="frozen-consent-state">#onetrust-banner-sdk,#onetrust-consent-sdk,.onetrust-pc-dark-filter,.ot-sdk-container[role="alertdialog"]{display:none!important}</style><meta content="Browse, read and download review guides and study materials from 联合复习公社, WLSA ARC." name="description"/><link href="./assets/arc-logo.png" rel="icon" type="image/png"/><link href="./assets/katex/katex.min.css" rel="stylesheet"/><link href="./assets/archive.css" rel="stylesheet"/></head>
+        </style><style id="frozen-consent-state">#onetrust-banner-sdk,#onetrust-consent-sdk,.onetrust-pc-dark-filter,.ot-sdk-container[role="alertdialog"]{display:none!important}</style><meta content="Browse, read and download review guides and study materials from 联合复习公社, WLSA ARC." name="description"/><link href="./assets/arc-logo.png" rel="icon" type="image/png"/><link href="./assets/katex/katex.min.css" rel="stylesheet"/><link href="./assets/archive.css" rel="stylesheet"/>
+<link href="./assets/typography.css" rel="stylesheet"/></head>
 <body data-page="markdown" data-structured-context='{"referring_requestid": "fastly-default:4ace7c0f19af7bfd82d5226f8e6b25af", "user": { "is_logged_in": false}}'>
 <div id="headerMountPoint"><div id="skip-to-navigation"><mfe-header-pharos-link class="mfe-header__hidden mfe-header__skip-link" data-pharos-component="PharosLink" href="#content"><template shadowrootmode="open"><style data-captured-adopted-stylesheet="">:host { contain: layout; }
 #link-element { font-family: var(--pharos-font-family-sans-serif); font-size: inherit; font-weight: var(--pharos-font-weight-regular); line-height: inherit; text-rendering: optimizelegibility; -webkit-font-smoothing: antialiased; color: var(--pharos-color-interactive-secondary); letter-spacing: inherit; text-decoration-line: underline; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: var(--pharos-color-interactive-secondary); transition-duration: 0.2s; transition-property: color, text-decoration-color; transition-timing-function: ease-in-out; }
@@ -535,6 +536,20 @@
 </svg></template></pharos-icon></button></template></mfe-header-pharos-button><div class="mfe-header__fade mfe-header__fade--out" id="mfe-header-sidenav-container"></div></div></div></div></header></div>
 <main class="content" id="content"><div class="archive-shell markdown-page"><nav aria-label="Breadcrumb" class="breadcrumbs"><a href="./">Home</a> / <a href="./search.html">Materials</a><a hidden id="markdownCourse"></a></nav><h1 id="markdownTitle">Loading…</h1><div class="markdown-actions"><a hidden id="markdownOriginal">Read the original online</a><a hidden id="markdownDownload" download>Download</a></div>
 <article class="markdown-content" id="markdownContent" aria-live="polite"><p>Loading…</p></article>
+<form id="annotationForm" class="annotation-form" lang="zh-CN" aria-labelledby="annotationComposerTitle" hidden>
+  <header class="annotation-composer-header">
+    <strong id="annotationComposerTitle">添加公开批注</strong>
+    <button type="button" id="cancelAnnotation" class="annotation-cancel">取消</button>
+  </header>
+  <div id="annotationQuote" class="annotation-composer-quote"></div>
+  <textarea name="body" aria-label="批注" rows="3" maxlength="1200" placeholder="写下你的批注…" required></textarea>
+  <div class="annotation-composer-actions">
+    <input name="nickname" aria-label="昵称（选填）" maxlength="40" autocomplete="off" placeholder="昵称（选填）">
+    <button type="submit" id="publishAnnotation" class="annotation-button annotation-publish">发布公开批注</button>
+  </div>
+  <div id="annotationStatus" class="annotation-status" role="status"></div>
+</form>
+<div id="annotationFeedback" class="visuallyhidden" role="status"></div>
 <nav class="annotation-rail" id="annotationRail" aria-label="批注导航" lang="zh-CN" hidden><button type="button" id="openAnnotations" class="annotation-nav-trigger" aria-haspopup="dialog">批注导航</button><div class="annotation-rail-track" id="annotationRailTrack"><span class="annotation-rail-progress" id="annotationRailProgress" aria-hidden="true"></span><div id="annotationRailStops"></div></div></nav>
 <button type="button" id="annotateSelection" class="annotation-pen" aria-label="为选中文字添加注释" title="为选中文字添加注释" lang="zh-CN" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 5 5 5M4 20l5-1 11-11a2 2 0 0 0 0-3l-1-1a2 2 0 0 0-3 0L5 15z"/></svg></button>
 <dialog id="annotationDialog" class="annotation-dialog" lang="zh-CN" aria-labelledby="annotationTitle">
@@ -542,13 +557,6 @@
     <h2 id="annotationTitle">批注</h2>
     <button type="button" id="closeAnnotations" class="annotation-button">关闭</button>
   </header>
-  <form id="annotationForm" class="annotation-form" hidden>
-    <blockquote id="annotationQuote" class="annotation-quote"></blockquote>
-    <label>昵称（选填）<input name="nickname" maxlength="40" autocomplete="off" placeholder="匿名"></label>
-    <label>批注<textarea name="body" rows="3" maxlength="1200" required></textarea></label>
-    <button type="submit" id="publishAnnotation" class="annotation-button annotation-publish">发布公开批注</button>
-    <p id="annotationStatus" class="annotation-status" role="status"></p>
-  </form>
   <section id="annotationNavigation" hidden>
     <p id="annotationListStatus" class="annotation-status" role="status"></p>
     <ul id="annotationList" class="annotation-list" aria-label="批注位置"></ul>

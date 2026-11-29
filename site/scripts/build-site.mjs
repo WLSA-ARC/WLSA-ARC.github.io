@@ -34,7 +34,7 @@ const homePath=path.join(output,'index.html'),home=await fs.readFile(homePath,'u
 if(!home.includes('<!-- ARC_COURSES -->')||!home.includes('<!-- ARC_COURSE_SUBJECTS -->'))throw new Error('Home course grid placeholder missing.');
 await fs.writeFile(homePath,home.replace('<!-- ARC_COURSES -->',cards).replace('<!-- ARC_COURSE_SUBJECTS -->',subjectNav));
 await fs.mkdir(path.join(output,'assets'),{recursive:true});
-for(const file of ['app.js','data.js','archive.css','site.css','viewer.js','markdown-reader.js','annotations.js','arc-logo.png']){
+for(const file of ['app.js','data.js','archive.css','site.css','typography.css','viewer.js','markdown-reader.js','annotations.js','arc-logo.png']){
   await fs.copyFile(path.join(root,'assets',file),path.join(output,'assets',file));
 }
 for(const dir of ['design','pdfjs'])await fs.cp(path.join(root,'assets',dir),path.join(output,'assets',dir),{recursive:true});
@@ -90,7 +90,7 @@ if (annotationEndpoint) {
 }
 // New deployments must not mix cached CSS/JS with the updated page markup.
 const versions=new Map();
-for(const file of ['app.js','data.js','archive.css','site.css','viewer.js','markdown-reader.js','annotations.js','markdown-it.min.js','texmath.js','katex/katex.min.js','katex/mhchem.min.js','katex/katex.min.css']){
+for(const file of ['app.js','data.js','archive.css','site.css','typography.css','viewer.js','markdown-reader.js','annotations.js','markdown-it.min.js','texmath.js','katex/katex.min.js','katex/mhchem.min.js','katex/katex.min.css']){
   const bytes=await fs.readFile(path.join(output,'assets',file));
   versions.set(file,createHash('sha256').update(bytes).digest('hex').slice(0,12));
 }

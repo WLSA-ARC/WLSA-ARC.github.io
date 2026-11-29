@@ -142,16 +142,16 @@ body[data-page=home] .arc-footer{margin-top:64px}
 .annotation-pen{position:fixed;z-index:20;display:grid;place-items:center;width:38px;height:38px;padding:0;background:transparent;color:#900;border:0;cursor:pointer;touch-action:manipulation}
 .annotation-pen:hover{color:#600}
 .annotation-pen svg{width:21px;height:21px}
-.annotation-pen[hidden],.annotation-rail[hidden],.annotation-dialog [hidden]{display:none}
-.annotation-rail{--rail-right:max(8px,calc((100vw - 1120px)/2));position:fixed;z-index:12;right:var(--rail-right);top:50%;transform:translateY(-50%);display:grid;justify-items:center;gap:10px;font:inherit}
+.annotation-pen[hidden],.annotation-rail[hidden],.annotation-form[hidden],.annotation-dialog [hidden]{display:none}
+.annotation-rail{--rail-right:max(8px,calc((100vw - 1140px)/2));position:fixed;z-index:12;right:var(--rail-right);top:50%;transform:translateY(-50%);display:grid;justify-items:center;gap:10px;font:inherit}
 .annotation-nav-trigger{padding:6px 4px;border:0;background:#fff;color:#900;font:inherit;font-size:12px;white-space:nowrap;cursor:pointer}
 .annotation-nav-trigger:hover{text-decoration:underline;text-underline-offset:3px}
 .annotation-rail-track{position:relative;width:28px;height:min(42vh,360px);margin:4px 0}
 .annotation-rail-track::before{content:"";position:absolute;inset:0 calc(50% - .5px);width:1px;background:#d6cece;pointer-events:none}
-.annotation-rail-progress{position:absolute;top:var(--rail-progress,0%);left:50%;transform:translate(-50%,-50%);width:9px;height:9px;border-radius:50%;background:#900;outline:3px solid #fff;pointer-events:none;z-index:1}
+.annotation-rail-progress{position:absolute;top:var(--rail-progress,0%);left:50%;transform:translate(-50%,-50%);width:9px;height:9px;border-radius:50%;background:#900;outline:3px solid #fff;pointer-events:none;z-index:3}
 .annotation-rail-stop{position:absolute;top:var(--rail-stop);left:50%;transform:translate(-50%,-50%);width:28px;height:20px;display:grid;place-items:center;background:none;border:0;border-radius:3px;padding:0;cursor:pointer;z-index:2}
-.annotation-rail-stop::before{content:"";width:5px;height:5px;border:1px solid #900;border-radius:50%;background:#fff;box-sizing:content-box}
-.annotation-rail-stop:hover::before,.annotation-rail-stop:focus-visible::before,.annotation-rail-stop[aria-current]::before{background:#900}
+.annotation-rail-stop::before{content:"";width:10px;height:10px;border-radius:50%;background:#900}
+.annotation-rail-stop:hover::before,.annotation-rail-stop:focus-visible::before,.annotation-rail-stop[aria-current]::before{background:#600}
 .annotation-rail-label{position:absolute;left:calc(50% + 12px);top:50%;transform:translateY(-50%);width:max-content;max-width:min(185px,calc(var(--rail-right) + 12px));max-height:7em;overflow:auto;overscroll-behavior:contain;overflow-wrap:anywhere;white-space:pre-wrap;text-align:left;pointer-events:none;color:#900;background:#fff;font-size:11px;line-height:1.4;visibility:hidden}
 .annotation-rail-stop:is(:hover,:focus-visible,[aria-current]) .annotation-rail-label{visibility:visible}
 .annotation-rail-stop[aria-current] .annotation-rail-label{pointer-events:auto}
@@ -164,15 +164,20 @@ body[data-page=home] .arc-footer{margin-top:64px}
 }
 .annotation-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
 .annotation-heading h2{margin:0;font:700 18px/1.4 var(--arc-ui-font)}
-.annotation-form{display:grid;gap:10px}
-.annotation-form label{display:grid;gap:3px;color:#3c3c3c}
-.annotation-form :is(input,textarea){width:100%;min-width:0;font:inherit;color:inherit;background:#fff;border:1px solid #aaa;border-radius:4px;padding:7px 9px;box-sizing:border-box}
-.annotation-form textarea{resize:vertical}
+.annotation-form{display:grid;gap:10px;max-width:680px;margin:12px 0 22px;padding:14px 16px;background:#fbf9f7;border:1px solid #e9dedb;border-radius:8px;font:400 14px/1.5 var(--arc-ui-font);box-sizing:border-box}
+.annotation-composer-header,.annotation-composer-actions{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.annotation-composer-header strong{color:#2b2524;font-size:14px}
+.annotation-composer-quote{max-height:4.5em;overflow:auto;padding:2px 9px;border-left:2px solid #900;color:#624e49;white-space:pre-wrap;overflow-wrap:anywhere}
+.annotation-form :is(input,textarea){min-width:0;font:inherit;color:#222;background:#fff;border:1px solid #e4dbd8;border-radius:5px;padding:8px 10px;box-sizing:border-box}
+.annotation-form textarea{width:100%;resize:vertical;min-height:5.5em}
+.annotation-form input{width:min(160px,50%)}
+.annotation-cancel{padding:4px;border:0;background:none;color:#635a57;font:inherit;cursor:pointer}
+.annotation-cancel:hover{text-decoration:underline;text-underline-offset:3px}
 .annotation-button{width:fit-content;max-width:100%;color:#171717;background:#fff;border:1px solid #aaa;border-radius:4px;padding:6px 10px;font:inherit;cursor:pointer}
 .annotation-button:hover{background:#f4f3f2}
 .annotation-button:disabled{opacity:.6;cursor:default}
-.annotation-publish{color:#900;border-color:#900}
-.annotation-publish:hover{background:#fbf2f2}
+.annotation-publish{color:#fff;background:#900;border-color:#900;white-space:nowrap}
+.annotation-publish:hover{background:#730000}
 .annotation-status{margin:0;color:#585858}
 .annotation-status:empty{display:none}
 .annotation-list,.annotation-detail ul{list-style:none;margin:0;padding:0}
@@ -185,7 +190,7 @@ body[data-page=home] .arc-footer{margin-top:64px}
 .annotation-text{margin:5px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
 .annotation-dialog{border:1px solid #c5c3bf;background:#fff;border-radius:8px;padding:18px;width:min(430px,calc(100vw - 28px));max-height:calc(100dvh - 32px);box-sizing:border-box;font:400 15px/1.5 var(--arc-ui-font)}
 .annotation-dialog::backdrop{background:#0005}
-.annotation-dialog :is(button,input,textarea):focus-visible,.annotation-pen:focus-visible,.annotation-nav-trigger:focus-visible{outline:2px solid #900;outline-offset:2px}
+.annotation-dialog :is(button,input,textarea):focus-visible,.annotation-form :is(button,input,textarea):focus-visible,.annotation-pen:focus-visible,.annotation-nav-trigger:focus-visible{outline:2px solid #900;outline-offset:2px}
 #olderAnnotations:not([hidden]),#retryAnnotations:not([hidden]){margin-top:12px}
 @media(max-width:600px){.annotation-form :is(input,textarea){font-size:16px}}
 .markdown-content{font-family:var(--arc-ui-font);font-size:18px;line-height:1.75;overflow-wrap:anywhere}

@@ -15,6 +15,7 @@
   const railStops = byId('annotationRailStops');
   const railProgress = byId('annotationRailProgress');
   const form = byId('annotationForm');
+  const cancel = byId('cancelAnnotation');
   const submit = byId('publishAnnotation');
   const detail = byId('annotationDetail');
   const status = byId('annotationStatus');
@@ -44,6 +45,7 @@
   let selectedRange;
   let quoteDraft;
   let pendingPost;
+  let composerBlock;
 
   function element(tag, text, className) {
     const node = document.createElement(tag);
@@ -94,7 +96,7 @@
   }
 
   function showDialog(view, label) {
-    for (const section of [form, navigation, detail]) section.hidden = section !== view;
+    for (const section of [navigation, detail]) section.hidden = section !== view;
     dialogTitle.textContent = label;
     if (!dialog.open) dialog.showModal();
   }
@@ -103,7 +105,7 @@
     selectionFrame = 0;
     pen.hidden = true;
     const selection = window.getSelection();
-    if (!documentId || !selection?.rangeCount || selection.isCollapsed || dialog.open) return;
+    if (!documentId || !form.hidden || !selection?.rangeCount || selection.isCollapsed || dialog.open) return;
     const range = selection.getRangeAt(0);
     if (!content.contains(range.startContainer) || !content.contains(range.endContainer) || !range.toString().trim()) return;
     const rects = [...range.getClientRects()].filter(box => box.width && box.height && box.bottom > 0 && box.top < innerHeight);
@@ -120,9 +122,30 @@
     if (!selectionFrame) selectionFrame = requestAnimationFrame(drawSelectionPen);
   }
 
+  function closeComposer() {
+    form.hidden = true;
+    content.after(form);
+    const block = composerBlock;
+    composerBlock = null;
+    quoteDraft = null;
+    if (block) {
+      block.tabIndex = -1;
+      block.focus({preventScroll: true});
+      const bounds = block.getBoundingClientRect();
+      if (bounds.bottom <= 100 || bounds.top >= innerHeight) block.scrollIntoView({block: 'center', behavior: 'instant'});
+    }
+  }
+
+  cancel.addEventListener('click', () => { if (!posting) closeComposer(); });
+  form.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || posting) return;
+    event.preventDefault();
+    closeComposer();
+  });
+
   pen.addEventListener('pointerdown', event => event.preventDefault());
   pen.addEventListener('click', () => {
-    if (!selectedRange) return;
+    if (!selectedRange || !form.hidden) return;
     const raw = selectedRange.toString();
     const quote = raw.trim();
     if (!quote) return;
@@ -138,13 +161,22 @@
     const end = start + quote.length;
     quoteDraft = {section, anchor: {start, quote, prefix: articleText.slice(Math.max(0, start - 48), start),
       suffix: articleText.slice(end, end + 48)}};
+    let block = selectedRange.endContainer;
+    if (block === content) block = content.childNodes[Math.max(0, selectedRange.endOffset - 1)];
+    while (block && block.parentNode !== content) block = block.parentNode;
+    composerBlock = block?.nodeType === Node.ELEMENT_NODE ? block : block?.previousElementSibling;
+    if (!composerBlock) composerBlock = content.firstElementChild;
+    if (!composerBlock) return;
     byId('annotationQuote').textContent = quote;
     submit.disabled = quote.length > 1000 || posting;
     status.textContent = quote.length > 1000 ? '请缩短选区至 1000 个字符以内。' : '';
     pen.hidden = true;
     window.getSelection().removeAllRanges();
-    showDialog(form, '添加批注');
-    form.elements.body.focus();
+    byId('annotationFeedback').textContent = '';
+    composerBlock.after(form);
+    form.hidden = false;
+    form.elements.body.focus({preventScroll: true});
+    form.elements.body.scrollIntoView({block: 'nearest', behavior: 'instant'});
   });
   document.addEventListener('selectionchange', queuePen);
   window.addEventListener('scroll', queuePen, {passive: true});
@@ -283,7 +315,7 @@
   }
 
   function readMark(event) {
-    if (!window.getSelection()?.isCollapsed || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    if (form.contains(event.target) || !window.getSelection()?.isCollapsed || event.ctrlKey || event.metaKey || event.shiftKey) return;
     const matches = matchesAt(event);
     if (!matches.length) return;
     event.preventDefault();
@@ -356,7 +388,7 @@
     const data = {body, name: fields.get('nickname').trim(), ...quoteDraft};
     const signature = JSON.stringify(data);
     if (pendingPost?.signature !== signature) pendingPost = {signature, requestId: crypto.randomUUID()};
-    posting = submit.disabled = true;
+    posting = submit.disabled = cancel.disabled = true;
     status.textContent = '正在发布…';
     try {
       const note = await request({method: 'POST', headers: {'Content-Type': 'application/json'},
@@ -364,15 +396,15 @@
       notes.set(note.id, note);
       if (form.elements.body.value.trim() === body) form.elements.body.value = '';
       pendingPost = undefined;
+      closeComposer();
       drawNotes();
-      if (!form.hidden && dialog.open && quoteDraft.anchor === data.anchor) {
-        showNotes(entries.filter(entry => entry.note.id === note.id));
-      }
+      byId('annotationFeedback').textContent = '批注已公开发布。';
     } catch (error) {
       status.textContent = error.name === 'Error' ? error.message : '发布暂未确认，请重试。';
     } finally {
       posting = false;
-      submit.disabled = quoteDraft.anchor.quote.length > 1000;
+      cancel.disabled = false;
+      submit.disabled = Boolean(quoteDraft && quoteDraft.anchor.quote.length > 1000);
     }
   });
 
