@@ -14,7 +14,12 @@ const placeholderFixture=path.resolve(root,'../uploads/_smoke-placeholder.txt');
 const artifacts=path.join(root,'artifacts');
 let browser,server;
 for(const file of [fixture,markdownFixture,placeholderFixture])if(await fs.access(file).then(()=>true,()=>false))throw new Error('Smoke fixture path already exists; refusing to overwrite.');
-function build(){execFileSync(process.execPath,[path.join(root,'scripts/build-site.mjs')],{cwd:root,stdio:'pipe'});}
+function build(){
+  // Keep this offline smoke suite independent of the public annotation service.
+  execFileSync(process.execPath,[path.join(root,'scripts/build-site.mjs')],{
+    cwd:root,stdio:'pipe',env:{...process.env,ARC_ANNOTATIONS_URL:''},
+  });
+}
 try{
   await fs.mkdir(path.dirname(fixture),{recursive:true});
   execFileSync(process.env.PYTHON||'python',[path.join(root,'scripts/pdf_metadata.py'),'write',path.join(root,'tests/fixtures/reader.pdf'),'--output',fixture,'--course','physics-em','--title','smoke 资料','--type','review-guide','--keywords','电磁学','Gauss'],{encoding:'utf8'});

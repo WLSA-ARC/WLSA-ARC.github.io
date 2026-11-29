@@ -75,7 +75,7 @@ const annotationTargets = items.filter(item => item.markdown).map(item => item.i
 await fs.writeFile(path.join(output,'annotation-targets.json'), JSON.stringify(annotationTargets));
 
 const annotationConfig = JSON.parse(await fs.readFile(path.join(root,'config/annotations.json'),'utf8'));
-const annotationEndpoint = process.env.ARC_ANNOTATIONS_URL || annotationConfig.endpoint;
+const annotationEndpoint = process.env.ARC_ANNOTATIONS_URL ?? annotationConfig.endpoint;
 if (annotationEndpoint) {
   const endpoint = new URL(annotationEndpoint);
   const loopback = endpoint.protocol === 'http:' && ['127.0.0.1', 'localhost'].includes(endpoint.hostname);
