@@ -39,6 +39,7 @@
     }
     content.replaceChildren(template.content);
     content.dataset.state='ready';content.setAttribute('aria-busy','false');
+    content.dispatchEvent(new CustomEvent('arc:markdown-ready', {detail: {id: item.id}}));
   }
   render().catch(()=>placeholder('Content is temporarily unavailable. Please read or download the original file.'));
 })();

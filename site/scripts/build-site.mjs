@@ -3,7 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import MarkdownIt from 'markdown-it';
-import './build-catalog.mjs';
+import {items} from './build-catalog.mjs';
 
 const root = fileURLToPath(new URL('../',import.meta.url));
 const output = path.resolve(root,'_site');
@@ -34,7 +34,7 @@ const homePath=path.join(output,'index.html'),home=await fs.readFile(homePath,'u
 if(!home.includes('<!-- ARC_COURSES -->')||!home.includes('<!-- ARC_COURSE_SUBJECTS -->'))throw new Error('Home course grid placeholder missing.');
 await fs.writeFile(homePath,home.replace('<!-- ARC_COURSES -->',cards).replace('<!-- ARC_COURSE_SUBJECTS -->',subjectNav));
 await fs.mkdir(path.join(output,'assets'),{recursive:true});
-for(const file of ['app.js','data.js','archive.css','site.css','viewer.js','markdown-reader.js','arc-logo.png']){
+for(const file of ['app.js','data.js','archive.css','site.css','viewer.js','markdown-reader.js','annotations.js','arc-logo.png']){
   await fs.copyFile(path.join(root,'assets',file),path.join(output,'assets',file));
 }
 for(const dir of ['design','pdfjs'])await fs.cp(path.join(root,'assets',dir),path.join(output,'assets',dir),{recursive:true});
@@ -71,9 +71,26 @@ for(const file of await fs.readdir(publishedUploads)){
   if(revised!==source)await fs.writeFile(full,revised);
 }
 await fs.cp(path.join(root,'docs'),path.join(output,'docs'),{recursive:true});
+const annotationTargets = items.filter(item => item.markdown).map(item => item.id);
+await fs.writeFile(path.join(output,'annotation-targets.json'), JSON.stringify(annotationTargets));
+
+const annotationConfig = JSON.parse(await fs.readFile(path.join(root,'config/annotations.json'),'utf8'));
+const annotationEndpoint = process.env.ARC_ANNOTATIONS_URL || annotationConfig.endpoint;
+if (annotationEndpoint) {
+  const endpoint = new URL(annotationEndpoint);
+  const loopback = endpoint.protocol === 'http:' && ['127.0.0.1', 'localhost'].includes(endpoint.hostname);
+  if ((!loopback && endpoint.protocol !== 'https:') || endpoint.username || endpoint.password ||
+      endpoint.search || endpoint.hash || endpoint.pathname !== '/annotations') {
+    throw new Error('Invalid annotation API URL.');
+  }
+  const reader = path.join(output,'markdown.html');
+  const html = await fs.readFile(reader, 'utf8');
+  await fs.writeFile(reader, html.replace('name="arc-annotation-api" content=""',
+    `name="arc-annotation-api" content="${escape(endpoint.href)}"`));
+}
 // New deployments must not mix cached CSS/JS with the updated page markup.
 const versions=new Map();
-for(const file of ['app.js','data.js','archive.css','site.css','viewer.js','markdown-reader.js','markdown-it.min.js','texmath.js','katex/katex.min.js','katex/mhchem.min.js','katex/katex.min.css']){
+for(const file of ['app.js','data.js','archive.css','site.css','viewer.js','markdown-reader.js','annotations.js','markdown-it.min.js','texmath.js','katex/katex.min.js','katex/mhchem.min.js','katex/katex.min.css']){
   const bytes=await fs.readFile(path.join(output,'assets',file));
   versions.set(file,createHash('sha256').update(bytes).digest('hex').slice(0,12));
 }

@@ -1,0 +1,13 @@
+{
+  "name": "wlsa-arc-annotations",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-10-18",
+  "workers_dev": true,
+  "preview_urls": false,
+  "vars": {
+    "ARCHIVE_ORIGIN": "https://wlsa-arc.github.io"
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "wlsa-arc-annotations" }
+  ]
+}

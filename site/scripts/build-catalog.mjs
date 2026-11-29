@@ -43,7 +43,8 @@ if (fullPaths.some(p=>path.extname(p).toLowerCase()==='.pdf')) {
     pdfMetadata.set(row.relative,row);
   }
 }
-const items = [], ids = new Set();
+export const items = [];
+const ids = new Set();
 for (const full of fullPaths) {
   const relative = path.relative(uploadRoot, full).split(path.sep).join('/');
   const file = 'uploads/' + relative, ext = path.extname(file).toLowerCase();

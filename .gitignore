@@ -3,3 +3,6 @@ artifacts/
 node_modules/
 __pycache__/
 site/legacy/local-*/
+site/annotations/.wrangler/
+site/annotations/.dev.vars*
+site/annotations/.env*
