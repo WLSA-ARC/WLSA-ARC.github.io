@@ -91,13 +91,13 @@ body[data-page=home] .arc-footer{margin-top:64px}
 .archive-search-toolbar::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:calc(var(--archive-controls-top) - var(--arc-header-height) - 16px);background:#fff;pointer-events:none}
 .archive-search-form{position:static;margin-bottom:0;background:#fff}
 .archive-search-form input:focus-visible{outline:none;box-shadow:none}
-.results-top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;padding-bottom:24px}
+.results-top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;padding-bottom:14px}
 .results-top>div{min-width:0;max-width:100%;overflow-wrap:anywhere}
-#resultsCount{font-size:14px;color:#666;margin:0 0 8px}
+#resultsCount{font-size:14px;color:#666;margin:0 0 5px}
 .archive-shell h1{font:400 40px/1.16 "Ivar Headline",Georgia,serif;margin:0;color:black}
 .results-top label{font-size:14px;white-space:nowrap}
 .results-top select{font:inherit;background:white;border:1px solid #aaa;padding:9px 8px;margin-left:6px;max-width:170px}
-.active-filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.active-filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .active-filters:empty{display:none}
 .active-filters span{font-size:13px;background:#f1f1f1;padding:7px 10px}
 .result-item{border-bottom:1px solid #ddd;padding:28px 0;line-height:1.55}
@@ -139,11 +139,25 @@ body[data-page=home] .arc-footer{margin-top:64px}
 ::highlight(arc-annotation-active){text-decoration:underline dashed #900;background:#f8e7e7}
 .annotation-legacy-mark{text-decoration:underline dashed #900;text-underline-offset:4px;cursor:pointer}
 .annotation-over-text{cursor:pointer}
-.annotation-pen{position:fixed;z-index:20;display:grid;place-items:center;width:38px;height:38px;padding:0;background:#900;color:#fff;border:0;border-radius:6px;cursor:pointer;touch-action:manipulation}
-.annotation-pen:hover{background:#730000}
+.annotation-pen{position:fixed;z-index:20;display:grid;place-items:center;width:38px;height:38px;padding:0;background:transparent;color:#900;border:0;cursor:pointer;touch-action:manipulation}
+.annotation-pen:hover{color:#600}
 .annotation-pen svg{width:21px;height:21px}
-.annotation-pen[hidden],.annotation-nav-trigger[hidden],.annotation-dialog [hidden]{display:none}
-.annotation-nav-trigger{padding:0;border:0;background:none;color:#900;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.annotation-pen[hidden],.annotation-rail[hidden],.annotation-dialog [hidden]{display:none}
+.annotation-rail{position:fixed;z-index:12;right:max(8px,calc((100vw - 1090px)/2));top:50%;transform:translateY(-50%);display:grid;justify-items:center;gap:10px;font:inherit}
+.annotation-nav-trigger{padding:6px 4px;border:0;background:#fff;color:#900;font:inherit;font-size:12px;white-space:nowrap;cursor:pointer}
+.annotation-nav-trigger:hover{text-decoration:underline;text-underline-offset:3px}
+.annotation-rail-track{position:relative;width:28px;height:min(42vh,360px);margin:4px 0}
+.annotation-rail-track::before{content:"";position:absolute;inset:0 calc(50% - .5px);width:1px;background:#d6cece;pointer-events:none}
+.annotation-rail-progress{position:absolute;top:var(--rail-progress,0%);left:50%;transform:translate(-50%,-50%);width:9px;height:9px;border-radius:50%;background:#900;outline:3px solid #fff;pointer-events:none;z-index:1}
+.annotation-rail-stop{position:absolute;top:var(--rail-stop);left:50%;transform:translate(-50%,-50%);width:28px;height:20px;display:grid;place-items:center;background:none;border:0;border-radius:3px;padding:0;cursor:pointer;z-index:2}
+.annotation-rail-stop::before{content:"";width:5px;height:5px;border:1px solid #900;border-radius:50%;background:#fff;box-sizing:content-box}
+.annotation-rail-stop:hover::before,.annotation-rail-stop:focus-visible::before{background:#900}
+.annotation-rail-stop:focus-visible{outline:2px solid #900;outline-offset:-2px}
+@media(max-width:1090px),(max-height:450px){
+  .annotation-rail{top:auto;bottom:max(16px,env(safe-area-inset-bottom));right:12px;transform:none}
+  .annotation-rail-track{display:none}
+  .annotation-nav-trigger{border:1px solid #e0c9c9;border-radius:4px;padding:8px 10px}
+}
 .annotation-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
 .annotation-heading h2{margin:0;font:700 18px/1.4 var(--arc-ui-font)}
 .annotation-form{display:grid;gap:10px}

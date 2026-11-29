@@ -10,6 +10,10 @@
   const dialogTitle = byId('annotationTitle');
   const navigation = byId('annotationNavigation');
   const navButton = byId('openAnnotations');
+  const rail = byId('annotationRail');
+  const railTrack = byId('annotationRailTrack');
+  const railStops = byId('annotationRailStops');
+  const railProgress = byId('annotationRailProgress');
   const form = byId('annotationForm');
   const submit = byId('publishAnnotation');
   const detail = byId('annotationDetail');
@@ -34,6 +38,8 @@
   let loading = false;
   let posting = false;
   let selectionFrame = 0;
+  let railFrame = 0;
+  let railLayoutChanged = false;
   let selectedRange;
   let quoteDraft;
   let pendingPost;
@@ -163,7 +169,7 @@
   }
 
   function jump(entry) {
-    dialog.close();
+    if (dialog.open) dialog.close();
     keyboardEntry = entry;
     entry.target.tabIndex = -1;
     entry.target.focus({preventScroll: true});
@@ -177,6 +183,47 @@
         if (highlights.get('arc-annotation-active') === active) highlights.delete('arc-annotation-active');
       }, 1500);
     }
+  }
+
+  function entryLabel(entry) {
+    const quote = entry.note.anchor?.quote.trim().replace(/\s+/g, ' ');
+    const location = quote || entry.fallback.textContent.trim();
+    return location.length > 72 ? location.slice(0, 72) + '…' : location;
+  }
+
+  function updateRail() {
+    railFrame = 0;
+    const article = content.getBoundingClientRect();
+    const percent = y => Math.max(0, Math.min(100, 100 * (y - article.top) / Math.max(1, article.height)));
+    railProgress.style.setProperty('--rail-progress', percent(Math.max(100, innerHeight * 0.3)) + '%');
+    if (!railLayoutChanged) return;
+    railLayoutChanged = false;
+    if (!railTrack.clientHeight) return;
+
+    const stops = entries.map(entry => ({entry, position: percent((entry.range || entry.target).getBoundingClientRect().top)}))
+      .sort((a, b) => a.position - b.position);
+    const distance = 100 * 21 / railTrack.clientHeight;
+    const groups = [];
+    for (const stop of stops) {
+      const group = groups.at(-1);
+      if (group && stop.position - group[0].position < distance) group.push(stop);
+      else groups.push([stop]);
+    }
+    railStops.replaceChildren(...groups.map(group => {
+      const {entry, position} = group[0];
+      const button = element('button', '', 'annotation-rail-stop');
+      button.type = 'button';
+      button.style.setProperty('--rail-stop', position + '%');
+      button.title = group.length > 1 ? `${entryLabel(entry)}（附近 ${group.length} 条批注）` : entryLabel(entry);
+      button.setAttribute('aria-label', '跳到批注：' + button.title);
+      button.addEventListener('click', () => jump(entry));
+      return button;
+    }));
+  }
+
+  function queueRail(layoutChanged = false) {
+    railLayoutChanged ||= layoutChanged;
+    if (!railFrame) railFrame = requestAnimationFrame(updateRail);
   }
 
   function drawNotes() {
@@ -197,14 +244,13 @@
 
     list.replaceChildren(...entries.map(entry => {
       const row = element('li', '');
-      const quote = entry.note.anchor?.quote.trim().replace(/\s+/g, ' ');
-      const location = quote || entry.fallback.textContent.trim();
-      const button = element('button', location.length > 72 ? location.slice(0, 72) + '…' : location);
+      const button = element('button', entryLabel(entry));
       button.type = 'button';
       button.addEventListener('click', () => jump(entry));
       row.append(button);
       return row;
     }));
+    queueRail(true);
     listStatus.textContent = entries.length || !fetched ? '' : '还没有批注。';
   }
 
@@ -322,7 +368,11 @@
     for (const heading of content.querySelectorAll('h1[id],h2[id],h3[id],h4[id],h5[id],h6[id]')) {
       if (heading.id.length <= 512) sections.set(heading.id, heading);
     }
-    navButton.hidden = false;
+    rail.hidden = false;
+    queueRail(true);
+    window.addEventListener('scroll', () => queueRail(), {passive: true});
+    window.addEventListener('resize', () => queueRail(true));
+    new ResizeObserver(() => queueRail(true)).observe(content);
     load();
     const refresh = () => {
       if (!document.hidden && !posting) load(null, fetched);
