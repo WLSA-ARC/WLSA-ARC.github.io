@@ -15,17 +15,39 @@
   }
   function initHome() {
     const nav=$('#courseNav'), tabs=$$('button',nav), cards=$$('.course-grid>li');
-    function selectSubject(subject) {
-      if(!tabs.some(tab=>tab.dataset.courseSubject===subject))subject='';
-      tabs.forEach(tab=>tab.setAttribute('aria-pressed',String(tab.dataset.courseSubject===subject)));
-      cards.forEach(card=>card.hidden=Boolean(subject&&card.dataset.courseSubject!==subject));
+    const yearNav = $('#courseYearNav'), years = $$('button[data-year]', yearNav);
+    let year = params.get('year') === '26' ? '26' : '27';
+    let subject = params.get('subject') || '';
+    function renderCourses(updateUrl = false) {
+      const subjects = new Set(cards.filter(card => card.dataset.courseYear === year).map(card => card.dataset.courseSubject));
+      if (!subjects.has(subject)) subject = '';
+      years.forEach(tab => tab.setAttribute('aria-pressed', String(tab.dataset.year === year)));
+      for (const tab of tabs) {
+        const key = tab.dataset.courseSubject;
+        tab.hidden = Boolean(key && !subjects.has(key));
+        tab.setAttribute('aria-pressed', String(key === subject));
+      }
+      cards.forEach(card => card.hidden = card.dataset.courseYear !== year || Boolean(subject && card.dataset.courseSubject !== subject));
+      if (updateUrl) {
+        const url = new URL(location.href);
+        url.searchParams.set('year', year);
+        if (subject) url.searchParams.set('subject', subject);
+        else url.searchParams.delete('subject');
+        history.replaceState(null, '', url.pathname + url.search + url.hash);
+      }
     }
-    selectSubject(params.get('subject')||'');
-    nav.addEventListener('click',event=>{
-      const tab=event.target.closest('button');if(!tab)return;
-      const subject=tab.dataset.courseSubject;selectSubject(subject);
-      const url=new URL(location.href);if(subject)url.searchParams.set('subject',subject);else url.searchParams.delete('subject');
-      history.replaceState(null,'',url.pathname+url.search+url.hash);
+    renderCourses();
+    nav.addEventListener('click', event => {
+      const tab = event.target.closest('button[data-course-subject]');
+      if (!tab) return;
+      subject = tab.dataset.courseSubject;
+      renderCourses(true);
+    });
+    yearNav.addEventListener('click', event => {
+      const tab = event.target.closest('button[data-year]');
+      if (!tab) return;
+      year = tab.dataset.year;
+      renderCourses(true);
     });
     const form = $('#home-search-form'), group = $('.query-builder-input-group');
     const input = group.shadowRoot?.querySelector('input') || $('input',group);
@@ -97,10 +119,11 @@
   }
   function initItem() {
     const requested=params.get('id');let id=Object.hasOwn(window.ARCHIVE_COURSE_ALIASES||{},requested)?window.ARCHIVE_COURSE_ALIASES[requested]:requested;
+    const year = ['26','27'].includes(params.get('year')) ? params.get('year') : '';
     const material=items.find(i=>i.available&&i.id===id);
     if(material){
       if(!material.course){location.replace(material.pdf?readerUrl(material):material.href);return;}
-      id=material.course;history.replaceState(null,'',itemUrl({id})+location.hash);
+      id=material.course;history.replaceState(null,'',itemUrl({id})+(year?'&year='+year:'')+location.hash);
     }
     const course=courses.find(i=>i.id===id);
     if(!course){$('.item-page').innerHTML='<div class="empty-state"><h1>Material not found</h1><p>The requested material is not in this archive.</p><a href="./search.html">Browse materials</a></div>';document.title='Material not found · WLSA ARC';return;}
@@ -108,7 +131,7 @@
     $('#crumbSubject').textContent=course.subject;$('#crumbSubject').href='./search.html?'+new URLSearchParams({subject:course.subject});
     $('#itemTitle').textContent=course.title;
     $('#itemAbstract').textContent=course.description||'';$('#itemAbstract').closest('.item-section').hidden=!course.description;
-    const related=items.filter(i=>i.available&&(i.courses||[i.course]).includes(course.id));
+    const related=items.filter(i=>i.available&&(!year||i.year===year)&&(i.courses||[i.course]).includes(course.id));
     $('#relatedMaterials').innerHTML=related.length?related.map(result).join(''):'<p>No materials have been uploaded to this collection yet.</p>';
     const topics=course.topics||[];
     $('#topicSection').hidden=!topics.length;$('#itemTopics').innerHTML=topics.map(t=>`<li>${esc(t)}</li>`).join('');

@@ -34,6 +34,13 @@ html{scroll-padding-top:119px}
 .thematic-container{padding-bottom:64px}
 .homepage-container .course-section{margin-top:56px;overflow:visible}
 .course-heading{font:400 40px/1.2 "Ivar Headline",Georgia,serif;margin:0 0 32px}
+.course-heading-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .38em;margin:0 0 32px;font-size:var(--arc-h1-size);line-height:1.2}
+.course-heading-row .course-heading{margin:0}
+.course-year-nav{display:inline-flex;gap:.32em}
+.course-year-nav button{border:0;padding:0;background:none;color:#888;cursor:pointer;font-size:inherit;line-height:inherit;font-family:var(--arc-title-font)!important}
+.course-year-nav button:hover{color:#666}
+.course-year-nav button[aria-pressed=true]{color:#444}
+.course-grid>li[hidden],.course-nav button[hidden]{display:none}
 .course-nav{display:flex;flex-wrap:wrap;gap:10px 8px;margin:0 0 28px}
 .course-nav button{position:relative;isolation:isolate;font:inherit;font-size:14px;line-height:1.5;cursor:pointer;color:#555;background:none;border:0;padding:4px 8px;transition:transform .16s ease,color .16s ease}
 .course-nav button::before{content:"";position:absolute;inset:0;border-radius:5px;z-index:-1;transition:background-color .16s ease}

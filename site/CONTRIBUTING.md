@@ -1,6 +1,6 @@
 # 上传资料与 PDF 元数据
 
-所有正式资料统一上传到根目录的 `uploads/`。学科、课程、资料类型不靠子文件夹或文件名推断，而是读取 PDF 内部的标注。提交到 `main` 后，GitHub Actions 自动扫描并部署。扫描仅做读取，线上下载文件与上传文件保持一致。
+旧资料存放在根目录的 `26/`。27 批资料按课程存放在 `27/<课程代码>/`，例如 `27/ap-chemistry/`。学科、课程和资料类型由 PDF 元数据或目录配置决定。提交到 `main` 后，GitHub Actions 自动扫描并部署。
 
 需要保留未经改写的原始 PDF 时，也可以在 `site/config/catalog.json` 的 `files` 映射中补充课程、标题和关键词。含有稳定 ID 的完整 ARC 内嵌记录优先；未标注 PDF 使用映射中的明确字段，并继续从 PDF 读取页数和预览能力。这样导入后的下载文件与原文件字节一致。
 
@@ -8,7 +8,7 @@
 
 每份资料的 **View Now** 会打开独立 Markdown 阅读页。没有正文时显示 `Content coming soon.`，不会自动改写或识别原 PDF / Word。
 
-在 `uploads/` 放入与原文件同名的 `.md`，提交后会自动关联。例如 `g10-calculus-bc-midterm-notes.pdf` 对应 `g10-calculus-bc-midterm-notes.md`。配套 Markdown 不会被重复列成另一份资料；原文件的阅读和下载入口保留。独立上传的 `.md` 也可直接作为资料展示。
+将同名 `.md` 放在原文件所在的目录，提交后会自动关联。例如 `g10-calculus-bc-midterm-notes.pdf` 对应 `g10-calculus-bc-midterm-notes.md`。独立上传的 `.md` 也可直接作为资料展示。
 
 正文支持标题、列表、表格、引用、代码块、链接和图片。图片等相对路径以 `.md` 所在目录为准。无属性的 `<br>`、`<sub>`、`<sup>`、`<u>` 可用于换行、上下标和下划线；其余 HTML 标签作为文字展示，不执行脚本。
 
@@ -29,7 +29,7 @@ python -m pip install -r site/requirements.txt
 下面的命令保留原文件，并生成可上传的标注版。输出文件必须使用一个尚不存在的路径。
 
 ```sh
-python site/scripts/pdf_metadata.py write "原始复习指南.pdf" --output "uploads/electrostatics-review.pdf" --title "静电学复习指南" --course physics-em --type review-guide --author "联合复习公社" --keywords "静电学" "Coulomb" "electric field" --grade G12 --exam-board AP --languages zh-CN en --updated 2026-10-13
+python site/scripts/pdf_metadata.py write "原始复习指南.pdf" --output "27/physics-em/electrostatics-review.pdf" --title "静电学复习指南" --course physics-em --type review-guide --author "联合复习公社" --keywords "静电学" "Coulomb" "electric field" --grade G12 --exam-board AP --languages zh-CN en --updated 2027-01-01
 ```
 
 `--course` 自动确定所属学科。没有对应课程时，直接指定学科，例如 `--subject chemistry`。未填标题时使用原 PDF 标题或文件名；未填类型时标注工具默认 `review-guide`。作者、年级、考试体系、语言、关键词、更新时间都是可选的，未填写的实际信息不会编造。首次标注自动生成稳定 ID；再次标注会保留 ID，所以文件改名后资料身份不变。同一 ID 不能同时用于上传目录里的两个文件。
@@ -37,7 +37,7 @@ python site/scripts/pdf_metadata.py write "原始复习指南.pdf" --output "upl
 读取标注：
 
 ```sh
-python site/scripts/pdf_metadata.py read "uploads/electrostatics-review.pdf"
+python site/scripts/pdf_metadata.py read "27/physics-em/electrostatics-review.pdf"
 ```
 
 整批检查：
@@ -130,10 +130,10 @@ PDF 普通属性中的 Title、Author、Subject、Keywords 也会同步写入，
 
 ## 非 PDF 与本地预览
 
-HTML、Markdown、TXT、DOCX、PPTX、XLSX、ZIP 同样可以放在 `uploads/`。它们可选地使用 `site/config/catalog.json` 的 `files` 映射填写同样的编码与字段；没有标注时归入未分类。
+HTML、Markdown、TXT、DOCX、PPTX、XLSX、ZIP 按同样方式存放。`site/config/catalog.json` 的 `files` 使用发布路径作为键。`26/` 对应 `uploads/`，`27/` 对应 `uploads/27/`。没有标注的文件归入未分类。
 
 ```json
-"uploads/mechanics-notes.md": {
+"uploads/27/ap-physics-c-m/mechanics-notes.md": {
   "title": "力学课堂笔记",
   "subject": "physics",
   "course": "ap-physics-c-m",

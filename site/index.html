@@ -982,7 +982,13 @@ slot:not([name])::slotted([data-pharos-component="PharosIcon"]:last-child) { mar
 </search-ui-pharos-layout>
 <section class="hero-slider arc-cover-section" slot="top" style="position:relative;width:100%;aspect-ratio:3860/1082;overflow:hidden"><img alt="蓝色、黄色与绿色的抽象绘画" class="arc-cover" fetchpriority="high" height="2048" src="./assets/design/study-cover-hd.webp" style="position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center top" width="3712"/></section>
 <section aria-labelledby="courseHeading" class="thematic-container course-section">
-<h1 class="course-heading" id="courseHeading">Course</h1>
+<div class="course-heading-row">
+  <h1 class="course-heading" id="courseHeading">Course</h1>
+  <div class="course-year-nav" id="courseYearNav" role="group" aria-label="Course year">
+    <button type="button" data-year="27" aria-pressed="true">27</button>
+    <button type="button" data-year="26" aria-pressed="false">26</button>
+  </div>
+</div>
 <nav aria-label="Course subjects" class="course-nav" id="courseNav"><!-- ARC_COURSE_SUBJECTS --></nav>
 <ul class="course-grid"><!-- ARC_COURSES --></ul>
 </section>

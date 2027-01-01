@@ -3,9 +3,9 @@ import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
+import {materialRoots, publicPath} from './material-roots.mjs';
 
 const site = fileURLToPath(new URL('../', import.meta.url));
-const uploadRoot = path.resolve(site, '../uploads');
 const config = JSON.parse(await fs.readFile(path.join(site, 'config/catalog.json'), 'utf8'));
 const courseAliases = config.courseAliases || {};
 if (typeof courseAliases !== 'object' || Array.isArray(courseAliases)) throw new Error('courseAliases must be an object.');
@@ -31,26 +31,34 @@ async function walk(dir) {
   }));
   return nested.flat();
 }
-const fullPaths = await walk(uploadRoot);
-const stem = file => file.slice(0,-path.extname(file).length);
-const companionMarkdown = new Map(fullPaths.filter(file=>path.extname(file).toLowerCase()==='.md').map(file=>[stem(file),file]));
-const sourceStems = new Set(fullPaths.filter(file=>extensions.has(path.extname(file).toLowerCase())&&path.extname(file).toLowerCase()!=='.md').map(stem));
+const materialFiles = [];
 const pdfMetadata = new Map();
-if (fullPaths.some(p=>path.extname(p).toLowerCase()==='.pdf')) {
-  const output = execFileSync(process.env.PYTHON || 'python', [path.join(site,'scripts/pdf_metadata.py'),'scan',uploadRoot], {encoding:'utf8',maxBuffer:16*1024*1024});
-  for(const row of JSON.parse(output)) {
-    if(row.warning)console.warn(`${row.relative}: ${row.warning}`);
-    pdfMetadata.set(row.relative,row);
+for (const root of materialRoots) {
+  const files = await walk(root.directory);
+  materialFiles.push(...files.map(full => ({full, file: publicPath(root, full), year: root.year})));
+  if (files.some(file => path.extname(file).toLowerCase() === '.pdf')) {
+    const output = execFileSync(process.env.PYTHON || 'python',
+      [path.join(site, 'scripts/pdf_metadata.py'), 'scan', root.directory],
+      {encoding: 'utf8', maxBuffer: 16 * 1024 * 1024});
+    for (const row of JSON.parse(output)) {
+      if (row.warning) console.warn(`${root.year}/${row.relative}: ${row.warning}`);
+      pdfMetadata.set(`${root.prefix}/${row.relative}`, row);
+    }
   }
 }
+const publicPaths = new Map(materialFiles.map(row => [row.full, row.file]));
+const fullPaths = materialFiles.map(row => row.full);
+const stem = file => file.slice(0, -path.extname(file).length);
+const companionMarkdown = new Map(fullPaths.filter(file => path.extname(file).toLowerCase() === '.md').map(file => [stem(file), file]));
+const sourceStems = new Set(fullPaths.filter(file => extensions.has(path.extname(file).toLowerCase()) && path.extname(file).toLowerCase() !== '.md').map(stem));
+const hrefFor = file => './' + file.split('/').map(encodeURIComponent).join('/');
 export const items = [];
 const ids = new Set();
-for (const full of fullPaths) {
-  const relative = path.relative(uploadRoot, full).split(path.sep).join('/');
-  const file = 'uploads/' + relative, ext = path.extname(file).toLowerCase();
+for (const {full, file, year} of materialFiles) {
+  const ext = path.extname(file).toLowerCase();
   if (!extensions.has(ext) || path.basename(file).toLowerCase()==='readme.md') continue;
   if(ext==='.md'&&sourceStems.has(stem(full)))continue;
-  const pdf = pdfMetadata.get(relative);
+  const pdf = pdfMetadata.get(file);
   // Embedded ARC records stay authoritative. Untagged originals can be indexed
   // through the registry without rewriting their PDF bytes or existing credits.
   const info = ext==='.pdf'
@@ -71,11 +79,11 @@ for (const full of fullPaths) {
   if(ids.has(id)||config.courses.some(c=>c.id===id)||Object.hasOwn(courseAliases,id))throw new Error(`${file}: duplicate/reserved material id ${id}`);
   ids.add(id);
   const stat = await fs.stat(full);
-  const href = './' + file.split('/').map(encodeURIComponent).join('/');
+  const href = hrefFor(file);
   const markdownFile=ext==='.md'?full:companionMarkdown.get(stem(full));
-  const markdown=markdownFile?'./uploads/'+path.relative(uploadRoot,markdownFile).split(path.sep).map(encodeURIComponent).join('/'):'';
+  const markdown = markdownFile ? hrefFor(publicPaths.get(markdownFile)) : '';
   items.push({
-    id, title: info.title || path.basename(file, ext).replace(/[_-]/g,' ').trim(),
+    id, year, title: info.title || path.basename(file, ext).replace(/[_-]/g,' ').trim(),
     author:info.author || '', subject, subjectCode, course:course?.id || '', courses:courseIds, courseTitles,
     type:config.types[typeCode], typeCode,
     description:info.description || '', keywords:info.keywords?.length?info.keywords:course?.keywords || [],
@@ -88,6 +96,6 @@ for (const full of fullPaths) {
 const placeholders=config.courses.filter(c=>!items.some(i=>i.courses.includes(c.id))).map(c=>({
   ...c,type:'Review Guide',source:'Course collection',author:'',available:false,format:''
 }));
-const data=`// Generated from uploads/ and embedded PDF metadata.\nwindow.ARCHIVE_COURSE_ALIASES = ${JSON.stringify(courseAliases,null,2)};\nwindow.ARCHIVE_COURSES = ${JSON.stringify(config.courses,null,2)};\nwindow.ARCHIVE_ITEMS = ${JSON.stringify([...items,...placeholders],null,2)};\n`;
+const data=`// Generated from the year folders and embedded PDF metadata.\nwindow.ARCHIVE_COURSE_ALIASES = ${JSON.stringify(courseAliases,null,2)};\nwindow.ARCHIVE_COURSES = ${JSON.stringify(config.courses,null,2)};\nwindow.ARCHIVE_ITEMS = ${JSON.stringify([...items,...placeholders],null,2)};\n`;
 await fs.writeFile(path.join(site,'assets/data.js'),data);
 console.log(`Indexed ${items.length} uploads; ${placeholders.length} collections awaiting uploads.`);

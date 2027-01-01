@@ -2,8 +2,10 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
+import { constants } from 'node:fs';
 import MarkdownIt from 'markdown-it';
 import {items} from './build-catalog.mjs';
+import {materialRoots} from './material-roots.mjs';
 
 const root = fileURLToPath(new URL('../',import.meta.url));
 const output = path.resolve(root,'_site');
@@ -23,13 +25,18 @@ const initials={
   'computer-science-a':'CSA','computer-science-principles':'CSP','anatomy':'AN',
 };
 const escape=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[c]));
-const cards=config.courses.map(course=>{
+const coursesByYear = {
+  27: config.courses.filter(course => items.some(item => item.year === '27' && item.courses.includes(course.id))),
+  26: config.courses.filter(course => course.year !== '27'),
+};
+const cards = ['27','26'].flatMap(year => coursesByYear[year].map(course => {
   const code=course.id.replace(/^(g\d+|ap)-/,'');
   const letters=initials[code]||course.title.replace(/^(G\d+|AP)\s+/,'').split(/\s+/).map(word=>word[0]).join('').slice(0,3).toUpperCase();
-  return `<li data-course-subject="${escape(course.subjectCode)}"><a class="course-card" href="./item.html?id=${encodeURIComponent(course.id)}"><span class="course-avatar" data-subject="${escape(course.subjectCode)}" aria-hidden="true">${escape(letters)}</span><span class="course-title">${escape(course.title)}</span><span class="course-subject">${escape(course.subject)}</span></a></li>`;
-}).join('\n');
+  return `<li data-course-subject="${escape(course.subjectCode)}" data-course-year="${year}"${year === '27' ? '' : ' hidden'}><a class="course-card" href="./item.html?id=${encodeURIComponent(course.id)}&amp;year=${year}"><span class="course-avatar" data-subject="${escape(course.subjectCode)}" aria-hidden="true">${escape(letters)}</span><span class="course-title">${escape(course.title)}</span><span class="course-subject">${escape(course.subject)}</span></a></li>`;
+})).join('\n');
 const subjectCodes=[...new Set(config.courses.map(course=>course.subjectCode))];
-const subjectNav='<button type="button" data-course-subject="" aria-pressed="true">All</button>'+subjectCodes.map(code=>`<button type="button" data-course-subject="${escape(code)}" aria-pressed="false">${escape(config.subjects[code])}</button>`).join('');
+const initialSubjects = new Set(coursesByYear[27].map(course => course.subjectCode));
+const subjectNav='<button type="button" data-course-subject="" aria-pressed="true">All</button>'+subjectCodes.map(code=>`<button type="button" data-course-subject="${escape(code)}" aria-pressed="false"${initialSubjects.has(code) ? '' : ' hidden'}>${escape(config.subjects[code])}</button>`).join('');
 const homePath=path.join(output,'index.html'),home=await fs.readFile(homePath,'utf8');
 if(!home.includes('<!-- ARC_COURSES -->')||!home.includes('<!-- ARC_COURSE_SUBJECTS -->'))throw new Error('Home course grid placeholder missing.');
 await fs.writeFile(homePath,home.replace('<!-- ARC_COURSES -->',cards).replace('<!-- ARC_COURSE_SUBJECTS -->',subjectNav));
@@ -47,13 +54,22 @@ await fs.copyFile(path.join(root,'node_modules/katex/dist/contrib/mhchem.min.js'
 await fs.copyFile(path.join(root,'node_modules/katex/LICENSE'),path.join(mathOutput,'LICENSE.txt'));
 await fs.copyFile(path.join(root,'node_modules/markdown-it-texmath/texmath.js'),path.join(output,'assets/texmath.js'));
 await fs.copyFile(path.join(root,'node_modules/markdown-it-texmath/license.txt'),path.join(output,'assets/texmath.LICENSE.txt'));
-const uploadRoot=path.resolve(root,'../uploads');
-await fs.cp(uploadRoot,path.join(output,'uploads'),{recursive:true});
+for (const materials of materialRoots) {
+  await fs.cp(materials.directory, path.join(output, materials.prefix), {recursive:true});
+}
+// Files published before the year split remain reachable at their original URLs.
+for (const item of items) {
+  const legacyFile = config.files[item.file]?.legacyFile;
+  if (!legacyFile) continue;
+  if (item.year !== '27' || !/^[a-z0-9][a-z0-9.-]+$/i.test(legacyFile)) {
+    throw new Error(`Invalid legacy file name: ${legacyFile}`);
+  }
+  await fs.copyFile(path.join(output, item.file), path.join(output, 'uploads', legacyFile), constants.COPYFILE_EXCL);
+}
 // Keep diagram updates fresh even when a reader has the previous SVG cached.
-const publishedUploads=path.join(output,'uploads'),diagramVersions=new Map(),markdown=new MarkdownIt({html:false});
-for(const file of await fs.readdir(publishedUploads)){
-  if(!file.endsWith('.md')||file==='README.md')continue;
-  const full=path.join(publishedUploads,file),source=await fs.readFile(full,'utf8'),images=new Set(),revisions=new Map();
+const diagramVersions=new Map(),markdown=new MarkdownIt({html:false});
+for(const file of new Set(items.map(item => item.markdown).filter(Boolean))){
+  const full=path.resolve(output,decodeURIComponent(file)),source=await fs.readFile(full,'utf8'),images=new Set(),revisions=new Map();
   const visit=tokens=>{for(const token of tokens){if(token.type==='image')images.add(token.attrGet('src'));if(token.children)visit(token.children);}};
   visit(markdown.parse(source,{}));
   for(const url of images){

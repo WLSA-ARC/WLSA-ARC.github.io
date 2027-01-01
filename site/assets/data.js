@@ -1,4 +1,4 @@
-// Generated from uploads/ and embedded PDF metadata.
+// Generated from the year folders and embedded PDF metadata.
 window.ARCHIVE_COURSE_ALIASES = {
   "g10-calculus-bc": "ap-calculus-bc",
   "g11-calculus-bc": "ap-calculus-bc",
@@ -404,11 +404,27 @@ window.ARCHIVE_COURSES = [
       "sha256": "b8803e5c306e978527f8552103c3db62967872e0a4fc023252d926529fdbe7a4",
       "added": "2026-10-18"
     }
+  },
+  {
+    "id": "ap-world-history",
+    "title": "AP World History",
+    "subject": "History",
+    "subjectCode": "history",
+    "year": "27",
+    "examBoard": "AP",
+    "description": "AP World History course materials and review notes.",
+    "keywords": [
+      "AP World History",
+      "World History",
+      "世界史"
+    ],
+    "topics": []
   }
 ];
 window.ARCHIVE_ITEMS = [
   {
     "id": "arc-017465c24221e127591b9841",
+    "year": "26",
     "title": "AP Biology Unit 1 Review Notes",
     "author": "钟乐乐",
     "subject": "Biology",
@@ -447,6 +463,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-0c011f959da1e19041f77d86",
+    "year": "26",
     "title": "AP Biology Unit 2 Review Notes",
     "author": "钟乐乐",
     "subject": "Biology",
@@ -485,6 +502,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-252c82f5e511285e69fa63df",
+    "year": "26",
     "title": "AP Biology Unit 4: Cell Communication and Cell Cycle",
     "author": "",
     "subject": "Biology",
@@ -526,6 +544,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-ba5d2ebe5e31d9a4c8f57324",
+    "year": "26",
     "title": "AP Biology Unit 5: Heredity",
     "author": "",
     "subject": "Biology",
@@ -566,46 +585,8 @@ window.ARCHIVE_ITEMS = [
     "available": true
   },
   {
-    "id": "arc-c4070e383436f76c97d9f090",
-    "title": "AP Calculus BC Notes",
-    "author": "Sophia Cheng",
-    "subject": "Mathematics",
-    "subjectCode": "mathematics",
-    "course": "ap-calculus-bc",
-    "courses": [
-      "ap-calculus-bc"
-    ],
-    "courseTitles": [
-      "Calculus BC"
-    ],
-    "type": "Course Notes",
-    "typeCode": "course-notes",
-    "description": "Handwritten AP Calculus BC course notes, with worked examples and diagrams.",
-    "keywords": [
-      "Calculus BC",
-      "微积分",
-      "复习笔记"
-    ],
-    "topics": [],
-    "grade": "",
-    "examBoard": "AP",
-    "languages": [
-      "en",
-      "zh-CN"
-    ],
-    "source": "Calculus BC",
-    "format": "PDF",
-    "file": "uploads/ap-calculus-bc-sophia-cheng.pdf",
-    "href": "./uploads/ap-calculus-bc-sophia-cheng.pdf",
-    "markdown": "",
-    "pdf": "./uploads/ap-calculus-bc-sophia-cheng.pdf",
-    "pages": 37,
-    "size": 19722540,
-    "updated": "2026-12-26",
-    "available": true
-  },
-  {
     "id": "arc-cf7736bb01bf64b4b5c0ce78",
+    "year": "26",
     "title": "AP Chemistry: Atoms & Electrons",
     "author": "Save My Exams",
     "subject": "Chemistry",
@@ -644,6 +625,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-22c1514eee806d1dd2877512",
+    "year": "26",
     "title": "AP Chemistry: Chemical Bonding",
     "author": "Save My Exams",
     "subject": "Chemistry",
@@ -682,6 +664,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-a1a1e062eb75b49c3d2df9e3",
+    "year": "26",
     "title": "AP Chemistry: Elements & Mixtures",
     "author": "Save My Exams",
     "subject": "Chemistry",
@@ -720,6 +703,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-c53560d8b9d8664bfee294b1",
+    "year": "26",
     "title": "AP Chemistry: Gas Laws",
     "author": "Save My Exams",
     "subject": "Chemistry",
@@ -758,6 +742,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-0b8a4088da8cb923a9b4d699",
+    "year": "26",
     "title": "AP Chemistry: Intermolecular & Interparticle Forces",
     "author": "Save My Exams",
     "subject": "Chemistry",
@@ -796,6 +781,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-2dd6314749bb227b49ad2428",
+    "year": "26",
     "title": "AP Chemistry: Ionic Crystals & Metals",
     "author": "Save My Exams",
     "subject": "Chemistry",
@@ -834,6 +820,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-1a43cf269483934a2fff161f",
+    "year": "26",
     "title": "AP Chemistry: Lewis Diagrams",
     "author": "Save My Exams",
     "subject": "Chemistry",
@@ -872,6 +859,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-e8d1b9abf48a499820cf851e",
+    "year": "26",
     "title": "AP Chemistry: Mass Spectra of Elements",
     "author": "Save My Exams",
     "subject": "Chemistry",
@@ -910,6 +898,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-0907f289bfa5ee27c07a4ffb",
+    "year": "26",
     "title": "AP Chemistry: Moles & Molar Mass",
     "author": "Save My Exams",
     "subject": "Chemistry",
@@ -948,6 +937,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-14eeaacd49ceb848f908c79d",
+    "year": "26",
     "title": "AP Chemistry: Periodic Trends",
     "author": "Save My Exams",
     "subject": "Chemistry",
@@ -986,6 +976,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-527c5c216fa42f54f17bf869",
+    "year": "26",
     "title": "AP Chemistry: Properties of Solids, Liquids & Gases",
     "author": "Save My Exams",
     "subject": "Chemistry",
@@ -1024,6 +1015,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-0b1222e9186df18a09295bfa",
+    "year": "26",
     "title": "AP Chemistry: Solutions & Mixtures",
     "author": "Save My Exams",
     "subject": "Chemistry",
@@ -1062,6 +1054,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-65cbf48585f50c5f0ec50a88",
+    "year": "26",
     "title": "AP Chemistry: Spectroscopy",
     "author": "Save My Exams",
     "subject": "Chemistry",
@@ -1100,6 +1093,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-9d2ca355e4e8d05717912ff8",
+    "year": "26",
     "title": "AP Chemistry: VSEPR & Hybridization",
     "author": "Save My Exams",
     "subject": "Chemistry",
@@ -1138,6 +1132,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-89b986f70e7859e08fa11c1f",
+    "year": "26",
     "title": "AP CSA 期中复习笔记 Units 1-4",
     "author": "",
     "subject": "Computer Science",
@@ -1180,6 +1175,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-a3721457828575f6f541aee2",
+    "year": "26",
     "title": "AP CSP Final Revision",
     "author": "Helen Zhang",
     "subject": "Computer Science",
@@ -1219,6 +1215,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-8f14380f3e6b09deccd32759",
+    "year": "26",
     "title": "AP CSP Review Notes",
     "author": "Vincent Wan",
     "subject": "Computer Science",
@@ -1257,6 +1254,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-bd08add4535cb38c51ea88e6",
+    "year": "26",
     "title": "Macroeconomics Review Notes",
     "author": "",
     "subject": "Economics",
@@ -1295,6 +1293,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-5946238e7b1183ded9f647d6",
+    "year": "26",
     "title": "AP Microeconomics Concise English Review",
     "author": "",
     "subject": "Economics",
@@ -1335,6 +1334,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-431f4b0ae5571293e967fa94",
+    "year": "26",
     "title": "AP Physics C: Electricity & Magnetism Review Notes",
     "author": "",
     "subject": "Physics",
@@ -1375,6 +1375,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-93fb246b061e0a2421c3df0d",
+    "year": "26",
     "title": "AP Physics C: Mechanics — Unit 1 & Unit 2 Review",
     "author": "Jackson 招亦凡",
     "subject": "Physics",
@@ -1418,6 +1419,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-cb45e4b61d7d446ea06afa0b",
+    "year": "26",
     "title": "AP Precalculus Notes and Formulas",
     "author": "",
     "subject": "Mathematics",
@@ -1456,43 +1458,8 @@ window.ARCHIVE_ITEMS = [
     "available": true
   },
   {
-    "id": "arc-7fe42b74cd4fafc5b436ed55",
-    "title": "Precalculus 复习资料",
-    "author": "",
-    "subject": "Mathematics",
-    "subjectCode": "mathematics",
-    "course": "ap-pre-calculus",
-    "courses": [
-      "ap-pre-calculus"
-    ],
-    "courseTitles": [
-      "Precalculus"
-    ],
-    "type": "Course Notes",
-    "typeCode": "course-notes",
-    "description": "预备微积分复习笔记，涵盖函数与变化率等主题。",
-    "keywords": [
-      "Precalculus",
-      "预备微积分",
-      "复习"
-    ],
-    "topics": [],
-    "grade": "",
-    "examBoard": "AP",
-    "languages": [
-      "zh-CN"
-    ],
-    "source": "Precalculus",
-    "format": "DOCX",
-    "file": "uploads/ap-precalculus-review-notes.docx",
-    "href": "./uploads/ap-precalculus-review-notes.docx",
-    "markdown": "",
-    "size": 16311,
-    "updated": "2027-01-01",
-    "available": true
-  },
-  {
     "id": "arc-8a66985e8d2cb4fb0cdca905",
+    "year": "26",
     "title": "AP Psychology 期中复习笔记（中英文对照）",
     "author": "",
     "subject": "Psychology",
@@ -1535,6 +1502,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-046920fd392e76229e449fcd",
+    "year": "26",
     "title": "AP Statistics Notes",
     "author": "",
     "subject": "Mathematics",
@@ -1573,41 +1541,8 @@ window.ARCHIVE_ITEMS = [
     "available": true
   },
   {
-    "id": "arc-5cfe868c99967849a77c1493",
-    "title": "AP World History Notes",
-    "author": "Vita Yang",
-    "subject": "History",
-    "subjectCode": "history",
-    "course": "",
-    "courses": [],
-    "courseTitles": [],
-    "type": "Course Notes",
-    "typeCode": "course-notes",
-    "description": "Handwritten AP World History notes.",
-    "keywords": [
-      "AP World History",
-      "World History",
-      "世界史"
-    ],
-    "topics": [],
-    "grade": "",
-    "examBoard": "AP",
-    "languages": [
-      "en"
-    ],
-    "source": "Study materials",
-    "format": "PDF",
-    "file": "uploads/ap-world-history-vita-yang.pdf",
-    "href": "./uploads/ap-world-history-vita-yang.pdf",
-    "markdown": "",
-    "pdf": "./uploads/ap-world-history-vita-yang.pdf",
-    "pages": 4,
-    "size": 3699712,
-    "updated": "2027-01-01",
-    "available": true
-  },
-  {
     "id": "arc-57ceb55bbc2b167b0b20bde2",
+    "year": "26",
     "title": "Calculus BC Comprehensive Review Notes",
     "author": "",
     "subject": "Mathematics",
@@ -1650,6 +1585,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-5b0f61b113defa7ccbc4a449",
+    "year": "26",
     "title": "Derivatives of Elementary Functions",
     "author": "",
     "subject": "Mathematics",
@@ -1690,6 +1626,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-708841e01594fde80a7293b1",
+    "year": "26",
     "title": "Electric Field and Potential Notes",
     "author": "",
     "subject": "Physics",
@@ -1731,6 +1668,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-339b909da943d6faaf862b0b",
+    "year": "26",
     "title": "G10 Calculus BC 期中复习笔记",
     "author": "阙嵘 Rocky",
     "subject": "Mathematics",
@@ -1770,6 +1708,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-052202ec262f5eb136f711b0",
+    "year": "26",
     "title": "G10 语文复习",
     "author": "Sarah",
     "subject": "Chinese",
@@ -1810,6 +1749,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-b8803e5c306e978527f85521",
+    "year": "26",
     "title": "G11 Advanced English Guide Notes",
     "author": "Winnie Wei",
     "subject": "English",
@@ -1859,6 +1799,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-8f5b09a4e9413431a46f720c",
+    "year": "26",
     "title": "G11 Anatomy Unit 2 Partial Notes",
     "author": "",
     "subject": "Biology",
@@ -1897,6 +1838,7 @@ window.ARCHIVE_ITEMS = [
   },
   {
     "id": "arc-2c577cf0385cf6664c27a31b",
+    "year": "26",
     "title": "G11 S1 Midterm Chinese Review",
     "author": "Vincent Wan",
     "subject": "Chinese",
@@ -1934,82 +1876,8 @@ window.ARCHIVE_ITEMS = [
     "available": true
   },
   {
-    "id": "arc-27ccbb454fe772d7eb68081f",
-    "title": "G11 语文第一学期期末复习笔记",
-    "author": "Vincent Wan",
-    "subject": "Chinese",
-    "subjectCode": "chinese",
-    "course": "g11-chinese-literature",
-    "courses": [
-      "g11-chinese-literature"
-    ],
-    "courseTitles": [
-      "G11 Chinese"
-    ],
-    "type": "Course Notes",
-    "typeCode": "course-notes",
-    "description": "G11 第一学期语文期末复习笔记。",
-    "keywords": [
-      "G11 Chinese",
-      "语文",
-      "期末"
-    ],
-    "topics": [],
-    "grade": "G11",
-    "examBoard": "",
-    "languages": [
-      "zh-CN"
-    ],
-    "source": "G11 Chinese",
-    "format": "DOCX",
-    "file": "uploads/g11-chinese-s1-final-vincent-wan.docx",
-    "href": "./uploads/g11-chinese-s1-final-vincent-wan.docx",
-    "markdown": "",
-    "size": 13838286,
-    "updated": "2026-12-31",
-    "available": true
-  },
-  {
-    "id": "arc-fe67299e28e14dedbaa9fa4e",
-    "title": "G11 Statistics Semester 1 Final Notes",
-    "author": "Vincent Wan",
-    "subject": "Mathematics",
-    "subjectCode": "mathematics",
-    "course": "ap-statistics",
-    "courses": [
-      "ap-statistics"
-    ],
-    "courseTitles": [
-      "G11 Statistics"
-    ],
-    "type": "Course Notes",
-    "typeCode": "course-notes",
-    "description": "Handwritten first-semester statistics final review notes.",
-    "keywords": [
-      "Statistics",
-      "统计",
-      "期末"
-    ],
-    "topics": [],
-    "grade": "G11",
-    "examBoard": "AP",
-    "languages": [
-      "en",
-      "zh-CN"
-    ],
-    "source": "G11 Statistics",
-    "format": "PDF",
-    "file": "uploads/g11-statistics-s1-final-vincent-wan.pdf",
-    "href": "./uploads/g11-statistics-s1-final-vincent-wan.pdf",
-    "markdown": "",
-    "pdf": "./uploads/g11-statistics-s1-final-vincent-wan.pdf",
-    "pages": 9,
-    "size": 3851809,
-    "updated": "2026-12-27",
-    "available": true
-  },
-  {
     "id": "arc-fb95e20947c45a6af386889a",
+    "year": "26",
     "title": "Physics Mechanics Review Notes",
     "author": "",
     "subject": "Physics",
@@ -2048,6 +1916,199 @@ window.ARCHIVE_ITEMS = [
     "pages": 9,
     "size": 509161,
     "updated": "",
+    "available": true
+  },
+  {
+    "id": "arc-c4070e383436f76c97d9f090",
+    "year": "27",
+    "title": "AP Calculus BC Notes",
+    "author": "Sophia Cheng",
+    "subject": "Mathematics",
+    "subjectCode": "mathematics",
+    "course": "ap-calculus-bc",
+    "courses": [
+      "ap-calculus-bc"
+    ],
+    "courseTitles": [
+      "Calculus BC"
+    ],
+    "type": "Course Notes",
+    "typeCode": "course-notes",
+    "description": "Handwritten AP Calculus BC course notes, with worked examples and diagrams.",
+    "keywords": [
+      "Calculus BC",
+      "微积分",
+      "复习笔记"
+    ],
+    "topics": [],
+    "grade": "",
+    "examBoard": "AP",
+    "languages": [
+      "en",
+      "zh-CN"
+    ],
+    "source": "Calculus BC",
+    "format": "PDF",
+    "file": "uploads/27/ap-calculus-bc/ap-calculus-bc-sophia-cheng.pdf",
+    "href": "./uploads/27/ap-calculus-bc/ap-calculus-bc-sophia-cheng.pdf",
+    "markdown": "",
+    "pdf": "./uploads/27/ap-calculus-bc/ap-calculus-bc-sophia-cheng.pdf",
+    "pages": 37,
+    "size": 19722540,
+    "updated": "2026-12-26",
+    "available": true
+  },
+  {
+    "id": "arc-7fe42b74cd4fafc5b436ed55",
+    "year": "27",
+    "title": "Precalculus 复习资料",
+    "author": "",
+    "subject": "Mathematics",
+    "subjectCode": "mathematics",
+    "course": "ap-pre-calculus",
+    "courses": [
+      "ap-pre-calculus"
+    ],
+    "courseTitles": [
+      "Precalculus"
+    ],
+    "type": "Course Notes",
+    "typeCode": "course-notes",
+    "description": "预备微积分复习笔记，涵盖函数与变化率等主题。",
+    "keywords": [
+      "Precalculus",
+      "预备微积分",
+      "复习"
+    ],
+    "topics": [],
+    "grade": "",
+    "examBoard": "AP",
+    "languages": [
+      "zh-CN"
+    ],
+    "source": "Precalculus",
+    "format": "DOCX",
+    "file": "uploads/27/ap-pre-calculus/ap-precalculus-review-notes.docx",
+    "href": "./uploads/27/ap-pre-calculus/ap-precalculus-review-notes.docx",
+    "markdown": "",
+    "size": 16311,
+    "updated": "2027-01-01",
+    "available": true
+  },
+  {
+    "id": "arc-fe67299e28e14dedbaa9fa4e",
+    "year": "27",
+    "title": "G11 Statistics Semester 1 Final Notes",
+    "author": "Vincent Wan",
+    "subject": "Mathematics",
+    "subjectCode": "mathematics",
+    "course": "ap-statistics",
+    "courses": [
+      "ap-statistics"
+    ],
+    "courseTitles": [
+      "G11 Statistics"
+    ],
+    "type": "Course Notes",
+    "typeCode": "course-notes",
+    "description": "Handwritten first-semester statistics final review notes.",
+    "keywords": [
+      "Statistics",
+      "统计",
+      "期末"
+    ],
+    "topics": [],
+    "grade": "G11",
+    "examBoard": "AP",
+    "languages": [
+      "en",
+      "zh-CN"
+    ],
+    "source": "G11 Statistics",
+    "format": "PDF",
+    "file": "uploads/27/ap-statistics/g11-statistics-s1-final-vincent-wan.pdf",
+    "href": "./uploads/27/ap-statistics/g11-statistics-s1-final-vincent-wan.pdf",
+    "markdown": "",
+    "pdf": "./uploads/27/ap-statistics/g11-statistics-s1-final-vincent-wan.pdf",
+    "pages": 9,
+    "size": 3851809,
+    "updated": "2026-12-27",
+    "available": true
+  },
+  {
+    "id": "arc-5cfe868c99967849a77c1493",
+    "year": "27",
+    "title": "AP World History Notes",
+    "author": "Vita Yang",
+    "subject": "History",
+    "subjectCode": "history",
+    "course": "ap-world-history",
+    "courses": [
+      "ap-world-history"
+    ],
+    "courseTitles": [
+      "AP World History"
+    ],
+    "type": "Course Notes",
+    "typeCode": "course-notes",
+    "description": "Handwritten AP World History notes.",
+    "keywords": [
+      "AP World History",
+      "World History",
+      "世界史"
+    ],
+    "topics": [],
+    "grade": "",
+    "examBoard": "AP",
+    "languages": [
+      "en"
+    ],
+    "source": "AP World History",
+    "format": "PDF",
+    "file": "uploads/27/ap-world-history/ap-world-history-vita-yang.pdf",
+    "href": "./uploads/27/ap-world-history/ap-world-history-vita-yang.pdf",
+    "markdown": "",
+    "pdf": "./uploads/27/ap-world-history/ap-world-history-vita-yang.pdf",
+    "pages": 4,
+    "size": 3699712,
+    "updated": "2027-01-01",
+    "available": true
+  },
+  {
+    "id": "arc-27ccbb454fe772d7eb68081f",
+    "year": "27",
+    "title": "G11 语文第一学期期末复习笔记",
+    "author": "Vincent Wan",
+    "subject": "Chinese",
+    "subjectCode": "chinese",
+    "course": "g11-chinese-literature",
+    "courses": [
+      "g11-chinese-literature"
+    ],
+    "courseTitles": [
+      "G11 Chinese"
+    ],
+    "type": "Course Notes",
+    "typeCode": "course-notes",
+    "description": "G11 第一学期语文期末复习笔记。",
+    "keywords": [
+      "G11 Chinese",
+      "语文",
+      "期末"
+    ],
+    "topics": [],
+    "grade": "G11",
+    "examBoard": "",
+    "languages": [
+      "zh-CN"
+    ],
+    "source": "G11 Chinese",
+    "format": "DOCX",
+    "file": "uploads/27/g11-chinese-literature/g11-chinese-s1-final-vincent-wan.docx",
+    "href": "./uploads/27/g11-chinese-literature/g11-chinese-s1-final-vincent-wan.docx",
+    "markdown": "",
+    "size": 13838286,
+    "updated": "2026-12-31",
     "available": true
   },
   {

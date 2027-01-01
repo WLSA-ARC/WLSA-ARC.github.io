@@ -393,6 +393,21 @@
         "sha256": "b8803e5c306e978527f8552103c3db62967872e0a4fc023252d926529fdbe7a4",
         "added": "2026-10-18"
       }
+    },
+    {
+      "id": "ap-world-history",
+      "title": "AP World History",
+      "subject": "History",
+      "subjectCode": "history",
+      "year": "27",
+      "examBoard": "AP",
+      "description": "AP World History course materials and review notes.",
+      "keywords": [
+        "AP World History",
+        "World History",
+        "世界史"
+      ],
+      "topics": []
     }
   ],
   "files": {
@@ -1020,7 +1035,7 @@
       "examBoard": "AP",
       "updated": "2026-10-18"
     },
-    "uploads/ap-calculus-bc-sophia-cheng.pdf": {
+    "uploads/27/ap-calculus-bc/ap-calculus-bc-sophia-cheng.pdf": {
       "title": "AP Calculus BC Notes",
       "type": "course-notes",
       "id": "arc-c4070e383436f76c97d9f090",
@@ -1037,9 +1052,10 @@
         "en",
         "zh-CN"
       ],
-      "updated": "2026-12-26"
+      "updated": "2026-12-26",
+      "legacyFile": "ap-calculus-bc-sophia-cheng.pdf"
     },
-    "uploads/g11-statistics-s1-final-vincent-wan.pdf": {
+    "uploads/27/ap-statistics/g11-statistics-s1-final-vincent-wan.pdf": {
       "title": "G11 Statistics Semester 1 Final Notes",
       "type": "course-notes",
       "id": "arc-fe67299e28e14dedbaa9fa4e",
@@ -1056,9 +1072,10 @@
         "en",
         "zh-CN"
       ],
-      "updated": "2026-12-27"
+      "updated": "2026-12-27",
+      "legacyFile": "g11-statistics-s1-final-vincent-wan.pdf"
     },
-    "uploads/g11-chinese-s1-final-vincent-wan.docx": {
+    "uploads/27/g11-chinese-literature/g11-chinese-s1-final-vincent-wan.docx": {
       "title": "G11 语文第一学期期末复习笔记",
       "type": "course-notes",
       "id": "arc-27ccbb454fe772d7eb68081f",
@@ -1074,9 +1091,10 @@
       "languages": [
         "zh-CN"
       ],
-      "updated": "2026-12-31"
+      "updated": "2026-12-31",
+      "legacyFile": "g11-chinese-s1-final-vincent-wan.docx"
     },
-    "uploads/ap-precalculus-review-notes.docx": {
+    "uploads/27/ap-pre-calculus/ap-precalculus-review-notes.docx": {
       "title": "Precalculus 复习资料",
       "type": "course-notes",
       "id": "arc-7fe42b74cd4fafc5b436ed55",
@@ -1091,9 +1109,10 @@
       "languages": [
         "zh-CN"
       ],
-      "updated": "2027-01-01"
+      "updated": "2027-01-01",
+      "legacyFile": "ap-precalculus-review-notes.docx"
     },
-    "uploads/ap-world-history-vita-yang.pdf": {
+    "uploads/27/ap-world-history/ap-world-history-vita-yang.pdf": {
       "title": "AP World History Notes",
       "type": "course-notes",
       "id": "arc-5cfe868c99967849a77c1493",
@@ -1109,7 +1128,9 @@
       "languages": [
         "en"
       ],
-      "updated": "2027-01-01"
+      "updated": "2027-01-01",
+      "course": "ap-world-history",
+      "legacyFile": "ap-world-history-vita-yang.pdf"
     }
   },
   "subjects": {
