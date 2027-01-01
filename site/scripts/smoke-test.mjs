@@ -22,7 +22,7 @@ function build(){
 }
 try{
   await fs.mkdir(path.dirname(fixture),{recursive:true});
-  execFileSync(process.env.PYTHON||'python',[path.join(root,'scripts/pdf_metadata.py'),'write',path.join(root,'tests/fixtures/reader.pdf'),'--output',fixture,'--course','physics-em','--title','smoke 资料','--type','review-guide','--keywords','电磁学','Gauss'],{encoding:'utf8'});
+  execFileSync(process.env.PYTHON||'python',[path.join(root,'scripts/pdf_metadata.py'),'write',path.join(root,'tests/fixtures/reader.pdf'),'--output',fixture,'--course','physics-em','--title','smoke 资料','--author','Fixture Author','--type','review-guide','--keywords','电磁学','Gauss'],{encoding:'utf8'});
   await fs.writeFile(markdownFixture,'## Markdown fixture\n\n中文 **重点**\n\n- First topic\n- Second topic\n\n| Topic | Status |\n| --- | --- |\n| Markdown | Ready |\n\n```js\nconst review = true;\n```\n\n![ARC](../assets/arc-logo.png)\n\n<script>window.markdownInjected=true</script>\n\n[unsafe](javascript:alert(1))\n');
   await fs.appendFile(markdownFixture,'\n<!-- Source: page 1 -->\n\nInline $x^2$ and $\\ce{H2O}$.\n\n$$\\int_0^1 x^2\\,dx=\\frac13$$\n\n| Break | Check |\n| --- | --- |\n| one<br>two | safe |\n');
   await fs.writeFile(placeholderFixture,'Placeholder test fixture.');
@@ -129,6 +129,7 @@ try{
   const yearFiles = items.filter(item=>item.available&&item.year==='27'&&item.courses.includes('g11-chinese-literature'));
   assert.equal(await page.locator('#relatedMaterials .result-item').count(),yearFiles.length);
   assert.equal(await page.locator('#relatedMaterials a[download]').first().getAttribute('href'),yearFiles[0].href);
+  assert.equal(await page.locator('#relatedMaterials .result-author').first().innerText(),'· Vincent Wan');
   await page.locator('.mfe-header__arc-logo').click();await page.waitForURL(base+'/');
   await page.locator('#materialScope').click();await page.getByRole('option',{name:'Review Guide',exact:true}).click();
   await page.locator('.query-builder-input-group input').fill('电磁学');
@@ -157,6 +158,7 @@ try{
   await page.locator('#searchInput').fill('电磁学 impossiblekeyword');await page.locator('#searchForm button').click();assert.equal(await page.locator('.result-item').count(),0);
   await page.goto(base+'/search.html?available=1&q='+encodeURIComponent('smoke 资料'));
   assert.equal(await page.locator('.result-item').count(),1);
+  assert.equal(await page.locator('.result-author').innerText(),'· Fixture Author');
   const [download]=await Promise.all([page.waitForEvent('download'),page.getByRole('link',{name:'Download PDF'}).click()]);assert.equal(await download.failure(),null);
   await page.getByRole('link',{name:'View Now',exact:true}).click();await page.waitForSelector('#markdownContent table');
   assert.equal(await page.getByRole('heading',{name:'Markdown fixture',exact:true}).count(),1);

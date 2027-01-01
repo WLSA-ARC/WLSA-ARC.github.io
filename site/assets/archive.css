@@ -109,7 +109,9 @@ body[data-page=home] .arc-footer{margin-top:64px}
 .active-filters span{font-size:13px;background:#f1f1f1;padding:7px 10px}
 .result-item{border-bottom:1px solid #ddd;padding:28px 0;line-height:1.55}
 .result-meta{font-size:13px;color:#666;margin:0 0 8px}
-.result-item h2{font:400 30px/1.2 "Ivar Headline",Georgia,serif;margin:0 0 10px}
+.result-heading{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 10px;margin:0 0 10px}
+.result-item h2{font:400 30px/1.2 "Ivar Headline",Georgia,serif;margin:0;min-width:0;overflow-wrap:anywhere}
+.result-author{font-size:14px;color:#595959;overflow-wrap:anywhere;min-width:0}
 .result-item h2 a{color:#000;text-decoration:none}
 .result-item h2 a:hover{text-decoration:underline}
 .result-item>p:last-of-type{font-size:16px;margin-bottom:14px}

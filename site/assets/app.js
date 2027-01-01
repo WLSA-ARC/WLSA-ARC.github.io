@@ -11,7 +11,9 @@
   const typeOptions = ['Review Guide', 'Course Notes'];
   function result(i) {
     const title=i.available?esc(i.title):`<a href="${itemUrl(i)}">${esc(i.title)}</a>`;
-    return `<article class="result-item${i.available?' is-material':''}"><h2>${title}</h2><p>${esc(i.description)}</p><div class="result-actions">${!i.available?`<a href="${itemUrl(i)}">View collection</a>`:''}${i.pdf?`<a href="${esc(readerUrl(i))}">Read the original online</a>`:''}${i.available?`<a href="${esc(i.href)}" download>Download ${esc(i.format)}</a><a href="./markdown.html?id=${encodeURIComponent(i.id)}">View Now</a>`:''}</div></article>`;
+    const author = i.available && i.author?.trim();
+    const byline = author ? `<span class="result-author"><span aria-hidden="true">·</span> ${esc(author)}</span>` : '';
+    return `<article class="result-item${i.available?' is-material':''}"><div class="result-heading"><h2>${title}</h2>${byline}</div><p>${esc(i.description)}</p><div class="result-actions">${!i.available?`<a href="${itemUrl(i)}">View collection</a>`:''}${i.pdf?`<a href="${esc(readerUrl(i))}">Read the original online</a>`:''}${i.available?`<a href="${esc(i.href)}" download>Download ${esc(i.format)}</a><a href="./markdown.html?id=${encodeURIComponent(i.id)}">View Now</a>`:''}</div></article>`;
   }
   function initHome() {
     const nav=$('#courseNav'), tabs=$$('button',nav), cards=$$('.course-grid>li');
