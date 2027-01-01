@@ -1019,6 +1019,97 @@
       ],
       "examBoard": "AP",
       "updated": "2026-10-18"
+    },
+    "uploads/ap-calculus-bc-sophia-cheng.pdf": {
+      "title": "AP Calculus BC Notes",
+      "type": "course-notes",
+      "id": "arc-c4070e383436f76c97d9f090",
+      "course": "ap-calculus-bc",
+      "author": "Sophia Cheng",
+      "examBoard": "AP",
+      "description": "Handwritten AP Calculus BC course notes, with worked examples and diagrams.",
+      "keywords": [
+        "Calculus BC",
+        "微积分",
+        "复习笔记"
+      ],
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "updated": "2026-12-26"
+    },
+    "uploads/g11-statistics-s1-final-vincent-wan.pdf": {
+      "title": "G11 Statistics Semester 1 Final Notes",
+      "type": "course-notes",
+      "id": "arc-fe67299e28e14dedbaa9fa4e",
+      "course": "ap-statistics",
+      "author": "Vincent Wan",
+      "grade": "G11",
+      "description": "Handwritten first-semester statistics final review notes.",
+      "keywords": [
+        "Statistics",
+        "统计",
+        "期末"
+      ],
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "updated": "2026-12-27"
+    },
+    "uploads/g11-chinese-s1-final-vincent-wan.docx": {
+      "title": "G11 语文第一学期期末复习笔记",
+      "type": "course-notes",
+      "id": "arc-27ccbb454fe772d7eb68081f",
+      "course": "g11-chinese-literature",
+      "author": "Vincent Wan",
+      "grade": "G11",
+      "description": "G11 第一学期语文期末复习笔记。",
+      "keywords": [
+        "G11 Chinese",
+        "语文",
+        "期末"
+      ],
+      "languages": [
+        "zh-CN"
+      ],
+      "updated": "2026-12-31"
+    },
+    "uploads/ap-precalculus-review-notes.docx": {
+      "title": "Precalculus 复习资料",
+      "type": "course-notes",
+      "id": "arc-7fe42b74cd4fafc5b436ed55",
+      "course": "ap-pre-calculus",
+      "author": "",
+      "description": "预备微积分复习笔记，涵盖函数与变化率等主题。",
+      "keywords": [
+        "Precalculus",
+        "预备微积分",
+        "复习"
+      ],
+      "languages": [
+        "zh-CN"
+      ],
+      "updated": "2027-01-01"
+    },
+    "uploads/ap-world-history-vita-yang.pdf": {
+      "title": "AP World History Notes",
+      "type": "course-notes",
+      "id": "arc-5cfe868c99967849a77c1493",
+      "subject": "history",
+      "author": "Vita Yang",
+      "examBoard": "AP",
+      "description": "Handwritten AP World History notes.",
+      "keywords": [
+        "AP World History",
+        "World History",
+        "世界史"
+      ],
+      "languages": [
+        "en"
+      ],
+      "updated": "2027-01-01"
     }
   },
   "subjects": {

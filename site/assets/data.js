@@ -566,6 +566,45 @@ window.ARCHIVE_ITEMS = [
     "available": true
   },
   {
+    "id": "arc-c4070e383436f76c97d9f090",
+    "title": "AP Calculus BC Notes",
+    "author": "Sophia Cheng",
+    "subject": "Mathematics",
+    "subjectCode": "mathematics",
+    "course": "ap-calculus-bc",
+    "courses": [
+      "ap-calculus-bc"
+    ],
+    "courseTitles": [
+      "Calculus BC"
+    ],
+    "type": "Course Notes",
+    "typeCode": "course-notes",
+    "description": "Handwritten AP Calculus BC course notes, with worked examples and diagrams.",
+    "keywords": [
+      "Calculus BC",
+      "微积分",
+      "复习笔记"
+    ],
+    "topics": [],
+    "grade": "",
+    "examBoard": "AP",
+    "languages": [
+      "en",
+      "zh-CN"
+    ],
+    "source": "Calculus BC",
+    "format": "PDF",
+    "file": "uploads/ap-calculus-bc-sophia-cheng.pdf",
+    "href": "./uploads/ap-calculus-bc-sophia-cheng.pdf",
+    "markdown": "",
+    "pdf": "./uploads/ap-calculus-bc-sophia-cheng.pdf",
+    "pages": 37,
+    "size": 19722540,
+    "updated": "2026-12-26",
+    "available": true
+  },
+  {
     "id": "arc-cf7736bb01bf64b4b5c0ce78",
     "title": "AP Chemistry: Atoms & Electrons",
     "author": "Save My Exams",
@@ -1417,6 +1456,42 @@ window.ARCHIVE_ITEMS = [
     "available": true
   },
   {
+    "id": "arc-7fe42b74cd4fafc5b436ed55",
+    "title": "Precalculus 复习资料",
+    "author": "",
+    "subject": "Mathematics",
+    "subjectCode": "mathematics",
+    "course": "ap-pre-calculus",
+    "courses": [
+      "ap-pre-calculus"
+    ],
+    "courseTitles": [
+      "Precalculus"
+    ],
+    "type": "Course Notes",
+    "typeCode": "course-notes",
+    "description": "预备微积分复习笔记，涵盖函数与变化率等主题。",
+    "keywords": [
+      "Precalculus",
+      "预备微积分",
+      "复习"
+    ],
+    "topics": [],
+    "grade": "",
+    "examBoard": "AP",
+    "languages": [
+      "zh-CN"
+    ],
+    "source": "Precalculus",
+    "format": "DOCX",
+    "file": "uploads/ap-precalculus-review-notes.docx",
+    "href": "./uploads/ap-precalculus-review-notes.docx",
+    "markdown": "",
+    "size": 16311,
+    "updated": "2027-01-01",
+    "available": true
+  },
+  {
     "id": "arc-8a66985e8d2cb4fb0cdca905",
     "title": "AP Psychology 期中复习笔记（中英文对照）",
     "author": "",
@@ -1495,6 +1570,40 @@ window.ARCHIVE_ITEMS = [
     "pages": 16,
     "size": 16152996,
     "updated": "",
+    "available": true
+  },
+  {
+    "id": "arc-5cfe868c99967849a77c1493",
+    "title": "AP World History Notes",
+    "author": "Vita Yang",
+    "subject": "History",
+    "subjectCode": "history",
+    "course": "",
+    "courses": [],
+    "courseTitles": [],
+    "type": "Course Notes",
+    "typeCode": "course-notes",
+    "description": "Handwritten AP World History notes.",
+    "keywords": [
+      "AP World History",
+      "World History",
+      "世界史"
+    ],
+    "topics": [],
+    "grade": "",
+    "examBoard": "AP",
+    "languages": [
+      "en"
+    ],
+    "source": "Study materials",
+    "format": "PDF",
+    "file": "uploads/ap-world-history-vita-yang.pdf",
+    "href": "./uploads/ap-world-history-vita-yang.pdf",
+    "markdown": "",
+    "pdf": "./uploads/ap-world-history-vita-yang.pdf",
+    "pages": 4,
+    "size": 3699712,
+    "updated": "2027-01-01",
     "available": true
   },
   {
@@ -1822,6 +1931,81 @@ window.ARCHIVE_ITEMS = [
     "markdown": "./uploads/g11-chinese-midterm-vincent-wan.md",
     "size": 17581253,
     "updated": "",
+    "available": true
+  },
+  {
+    "id": "arc-27ccbb454fe772d7eb68081f",
+    "title": "G11 语文第一学期期末复习笔记",
+    "author": "Vincent Wan",
+    "subject": "Chinese",
+    "subjectCode": "chinese",
+    "course": "g11-chinese-literature",
+    "courses": [
+      "g11-chinese-literature"
+    ],
+    "courseTitles": [
+      "G11 Chinese"
+    ],
+    "type": "Course Notes",
+    "typeCode": "course-notes",
+    "description": "G11 第一学期语文期末复习笔记。",
+    "keywords": [
+      "G11 Chinese",
+      "语文",
+      "期末"
+    ],
+    "topics": [],
+    "grade": "G11",
+    "examBoard": "",
+    "languages": [
+      "zh-CN"
+    ],
+    "source": "G11 Chinese",
+    "format": "DOCX",
+    "file": "uploads/g11-chinese-s1-final-vincent-wan.docx",
+    "href": "./uploads/g11-chinese-s1-final-vincent-wan.docx",
+    "markdown": "",
+    "size": 13838286,
+    "updated": "2026-12-31",
+    "available": true
+  },
+  {
+    "id": "arc-fe67299e28e14dedbaa9fa4e",
+    "title": "G11 Statistics Semester 1 Final Notes",
+    "author": "Vincent Wan",
+    "subject": "Mathematics",
+    "subjectCode": "mathematics",
+    "course": "ap-statistics",
+    "courses": [
+      "ap-statistics"
+    ],
+    "courseTitles": [
+      "G11 Statistics"
+    ],
+    "type": "Course Notes",
+    "typeCode": "course-notes",
+    "description": "Handwritten first-semester statistics final review notes.",
+    "keywords": [
+      "Statistics",
+      "统计",
+      "期末"
+    ],
+    "topics": [],
+    "grade": "G11",
+    "examBoard": "AP",
+    "languages": [
+      "en",
+      "zh-CN"
+    ],
+    "source": "G11 Statistics",
+    "format": "PDF",
+    "file": "uploads/g11-statistics-s1-final-vincent-wan.pdf",
+    "href": "./uploads/g11-statistics-s1-final-vincent-wan.pdf",
+    "markdown": "",
+    "pdf": "./uploads/g11-statistics-s1-final-vincent-wan.pdf",
+    "pages": 9,
+    "size": 3851809,
+    "updated": "2026-12-27",
     "available": true
   },
   {
