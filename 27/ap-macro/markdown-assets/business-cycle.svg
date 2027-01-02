@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="955" height="492" viewBox="0 0 955 492" role="img" aria-label="Business cycle: real GDP fluctuates around potential output"><title>Business cycle: real GDP fluctuates around potential output</title><rect width="955" height="492" fill="#fff"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" orient="auto" markerWidth="6" markerHeight="6"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs>
+<line x1="80" y1="392" x2="80" y2="60" stroke="#183047" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="80" y1="392" x2="877" y2="392" stroke="#183047" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="102" y1="293" x2="840" y2="116" stroke="#236f5d" stroke-width="3.5"/>
+<path d="M115 323 C177 246 225 201 287 201 S385 294 464 294 S622 86 697 86 S814 119 841 154" stroke="#ac3641" fill="none" stroke-width="4.5"/>
+<line x1="287" y1="201" x2="287" y2="392" stroke="#708191" stroke-width="1.6" stroke-dasharray="6 6"/>
+<circle cx="287" cy="201" r="5.5" fill="#183047"/>
+<line x1="464" y1="294" x2="464" y2="392" stroke="#708191" stroke-width="1.6" stroke-dasharray="6 6"/>
+<circle cx="464" cy="294" r="5.5" fill="#183047"/>
+<line x1="697" y1="86" x2="697" y2="392" stroke="#708191" stroke-width="1.6" stroke-dasharray="6 6"/>
+<circle cx="697" cy="86" r="5.5" fill="#183047"/>
+<line x1="547" y1="85" x2="568" y2="170" stroke="#236f5d" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="206" y1="101" x2="242" y2="227" stroke="#215d8e" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="581" y1="313" x2="511" y2="251" stroke="#215d8e" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="250" y1="208" x2="250" y2="257.5" stroke="#215d8e" stroke-width="2.4"/>
+<line x1="244" y1="208" x2="256" y2="208" stroke="#215d8e" stroke-width="2.4"/>
+<line x1="244" y1="257.5" x2="256" y2="257.5" stroke="#215d8e" stroke-width="2.4"/>
+<line x1="500" y1="197.5" x2="500" y2="285" stroke="#215d8e" stroke-width="2.4"/>
+<line x1="494" y1="197.5" x2="506" y2="197.5" stroke="#215d8e" stroke-width="2.4"/>
+<line x1="494" y1="285" x2="506" y2="285" stroke="#215d8e" stroke-width="2.4"/>
+<line x1="289" y1="412" x2="462" y2="412" stroke="#183047" stroke-width="1.8" marker-end="url(#arr)"/>
+<line x1="466" y1="412" x2="695" y2="412" stroke="#183047" stroke-width="1.8" marker-end="url(#arr)"/>
+<text x="892" y="399" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill"></text>
+<text x="80" y="47" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Real GDP</text>
+<text x="913" y="399" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Time</text>
+<text x="287" y="181" font-size="21" font-family="Arial, sans-serif" fill="#ac3641" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Peak</text>
+<text x="464" y="324" font-size="21" font-family="Arial, sans-serif" fill="#ac3641" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Trough</text>
+<text x="697" y="66" font-size="21" font-family="Arial, sans-serif" fill="#ac3641" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Peak</text>
+<text x="831" y="187" font-size="20" font-family="Arial, sans-serif" fill="#ac3641" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Real GDP</text>
+<text x="528" y="75" font-size="21" font-family="Arial, sans-serif" fill="#236f5d" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Full employment</text>
+<text x="185" y="88" font-size="19" font-family="Arial, sans-serif" fill="#215d8e" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Positive output gap</text>
+<text x="649" y="345" font-size="19" font-family="Arial, sans-serif" fill="#215d8e" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Negative output gap</text>
+<text x="375.5" y="443" font-size="19" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Recession</text>
+<text x="375.5" y="470" font-size="18" font-family="Arial, sans-serif" fill="#708191" font-weight="400" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">(Contraction)</text>
+<text x="580.5" y="443" font-size="19" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Recovery</text>
+<text x="580.5" y="470" font-size="18" font-family="Arial, sans-serif" fill="#708191" font-weight="400" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">(Expansion)</text>
+</svg>

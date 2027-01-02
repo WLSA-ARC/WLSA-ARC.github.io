@@ -133,7 +133,9 @@
     $('#crumbSubject').textContent=course.subject;$('#crumbSubject').href='./search.html?'+new URLSearchParams({subject:course.subject});
     $('#itemTitle').textContent=course.title;
     $('#itemAbstract').textContent=course.description||'';$('#itemAbstract').closest('.item-section').hidden=!course.description;
-    const related=items.filter(i=>i.available&&(!year||i.year===year)&&(i.courses||[i.course]).includes(course.id));
+    const related = items.filter(item => item.available &&
+      (!year || item.year === year || item.alsoYears?.includes(year)) &&
+      (item.courses || [item.course]).includes(course.id));
     $('#relatedMaterials').innerHTML=related.length?related.map(result).join(''):'<p>No materials have been uploaded to this collection yet.</p>';
     const topics=course.topics||[];
     $('#topicSection').hidden=!topics.length;$('#itemTopics').innerHTML=topics.map(t=>`<li>${esc(t)}</li>`).join('');

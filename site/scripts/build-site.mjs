@@ -26,7 +26,8 @@ const initials={
 };
 const escape=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[c]));
 const coursesByYear = {
-  27: config.courses.filter(course => items.some(item => item.year === '27' && item.courses.includes(course.id))),
+  27: config.courses.filter(course => items.some(item =>
+    (item.year === '27' || item.alsoYears?.includes('27')) && item.courses.includes(course.id))),
   26: config.courses.filter(course => course.year !== '27'),
 };
 const cards = ['27','26'].flatMap(year => coursesByYear[year].map(course => {

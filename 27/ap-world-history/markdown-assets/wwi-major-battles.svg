@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 505" width="790" height="505" role="img" aria-labelledby="title desc">
+  <title id="title">World War I: major battles, 1914–1918</title>
+  <desc id="desc">Seven battles and campaigns in order of their starting dates. Verdun, Jutland and the Somme overlapped in 1916. Events are spaced for legibility.</desc>
+  <rect width="790" height="505" fill="#fff"/>
+  <g fill="none" stroke="#717834" stroke-width="3.5" stroke-linecap="round">
+    <path d="M310 21 V474 M301 463 L310 477 L319 463"/>
+    <path d="M291 48 H329 M291 113 H329 M291 178 H329 M291 243 H329 M291 308 H329 M291 373 H329 M291 438 H329" stroke-width="2"/>
+  </g>
+  <g fill="#717834" stroke="#fff" stroke-width="2">
+    <circle cx="310" cy="48" r="7"/><circle cx="310" cy="113" r="7"/>
+    <circle cx="310" cy="178" r="7"/><circle cx="310" cy="243" r="7"/>
+    <circle cx="310" cy="308" r="7"/><circle cx="310" cy="373" r="7"/>
+    <circle cx="310" cy="438" r="7"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="24" text-anchor="end" fill="#494f25">
+    <text x="268" y="56">Aug 1914</text>
+    <text x="268" y="121">Sep 1914</text>
+    <text x="268" y="186">Feb 1915 – Jan 1916</text>
+    <text x="268" y="251">Feb – Dec 1916</text>
+    <text x="268" y="316">May – Jun 1916</text>
+    <text x="268" y="381">Jul – Nov 1916</text>
+    <text x="268" y="446">Jul 1918</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="25" font-weight="600" fill="#173d5d">
+    <text x="351" y="56">Battle of Tannenberg</text>
+    <text x="351" y="121">First Battle of the Marne</text>
+    <text x="351" y="186">Gallipoli Campaign</text>
+    <text x="351" y="251">Battle of Verdun</text>
+    <text x="351" y="316">Battle of Jutland</text>
+    <text x="351" y="381">Battle of the Somme</text>
+    <text x="351" y="446">Second Battle of the Marne</text>
+  </g>
+</svg>

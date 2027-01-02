@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="348" viewBox="0 0 760 348" role="img" aria-labelledby="title desc">
+<title id="title">Energy bar chart: initial and final states</title>
+<desc id="desc">Relative initial and final bar heights are 3 and 1 for kinetic energy, 1 and 2 for gravitational potential, 1 and 1 for elastic potential, and 0 and 1 for internal energy. Both totals equal 5 units.</desc>
+<rect width="760" height="348" fill="#fff"/>
+<defs>
+<marker id="arrow193b55" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#193b55"/></marker>
+<marker id="arrow206584" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#206584"/></marker>
+<marker id="arrowaf3548" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#af3548"/></marker>
+<marker id="arrow237760" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#237760"/></marker>
+<marker id="arrow647682" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#647682"/></marker>
+<marker id="arrowa3660b" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#a3660b"/></marker>
+</defs>
+<path d="M70 286 V52" stroke="#193b55" stroke-width="1.8" fill="none" stroke-linejoin="round" marker-end="url(#arrow193b55)"/>
+<path d="M70 286 H722" stroke="#193b55" stroke-width="1.8" fill="none" stroke-linejoin="round" marker-end="url(#arrow193b55)"/>
+<text x="70" y="28" font-family="Arial, sans-serif" font-size="19" fill="#193b55" text-anchor="middle" font-weight="400">Energy</text>
+<rect x="409" y="27" width="20" height="14" fill="#526682" stroke="#193b55" stroke-width="1.5"/>
+<text x="440" y="42" font-family="Arial, sans-serif" font-size="19" fill="#193b55" text-anchor="start" font-weight="400">Initial</text>
+<rect x="552" y="27" width="20" height="14" fill="#c7a15c" stroke="#193b55" stroke-width="1.5"/>
+<text x="583" y="42" font-family="Arial, sans-serif" font-size="19" fill="#193b55" text-anchor="start" font-weight="400">Final</text>
+<rect x="106" y="97" width="49" height="189" fill="#526682" stroke="#193b55" stroke-width="1.5"/>
+<rect x="167" y="223" width="49" height="63" fill="#c7a15c" stroke="#193b55" stroke-width="1.5"/>
+<text x="161" y="317" font-family="Arial, sans-serif" font-size="23" fill="#193b55" text-anchor="middle" font-weight="400">K</text>
+<rect x="261" y="223" width="49" height="63" fill="#526682" stroke="#193b55" stroke-width="1.5"/>
+<rect x="322" y="160" width="49" height="126" fill="#c7a15c" stroke="#193b55" stroke-width="1.5"/>
+<text x="313" y="317" font-family="Arial, sans-serif" font-size="23" fill="#193b55" text-anchor="middle" font-weight="400">U</text>
+<text x="329" y="324" font-family="Arial, sans-serif" font-size="16" fill="#193b55" text-anchor="middle" font-weight="400">g</text>
+<rect x="416" y="223" width="49" height="63" fill="#526682" stroke="#193b55" stroke-width="1.5"/>
+<rect x="477" y="223" width="49" height="63" fill="#c7a15c" stroke="#193b55" stroke-width="1.5"/>
+<text x="471" y="317" font-family="Arial, sans-serif" font-size="23" fill="#193b55" text-anchor="middle" font-weight="400">Uₛ</text>
+<rect x="632" y="223" width="49" height="63" fill="#c7a15c" stroke="#193b55" stroke-width="1.5"/>
+<text x="626" y="317" font-family="Arial, sans-serif" font-size="23" fill="#193b55" text-anchor="middle" font-weight="400">Eᵢₙₜ</text>
+</svg>

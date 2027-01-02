@@ -82,7 +82,13 @@ for (const {full, file, year} of materialFiles) {
   const href = hrefFor(file);
   const markdownFile=ext==='.md'?full:companionMarkdown.get(stem(full));
   const markdown = markdownFile ? hrefFor(publicPaths.get(markdownFile)) : '';
+  // An unchanged reissue keeps the same download, reading page and annotations.
+  const alsoYears = config.files[file]?.alsoYears || [];
+  if (!Array.isArray(alsoYears) || alsoYears.some(value => !materialRoots.some(root => root.year === value))) {
+    throw new Error(`${file}: invalid additional course year`);
+  }
   items.push({
+    ...(alsoYears.length ? {alsoYears} : {}),
     id, year, title: info.title || path.basename(file, ext).replace(/[_-]/g,' ').trim(),
     author:info.author || '', subject, subjectCode, course:course?.id || '', courses:courseIds, courseTitles,
     type:config.types[typeCode], typeCode,

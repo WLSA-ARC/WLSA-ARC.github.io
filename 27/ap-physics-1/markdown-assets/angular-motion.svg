@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="290" viewBox="0 0 780 290" role="img" aria-labelledby="title desc">
+<title id="title">Angular position and acceleration components</title>
+<desc id="desc">A radius forms an angle theta with the x axis. In nonuniform circular motion the inward and tangential accelerations add as perpendicular vectors.</desc>
+<rect width="780" height="290" fill="#fff"/>
+<defs>
+<marker id="arrow193b55" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#193b55"/></marker>
+<marker id="arrow206584" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#206584"/></marker>
+<marker id="arrowaf3548" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#af3548"/></marker>
+<marker id="arrow237760" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#237760"/></marker>
+<marker id="arrow647682" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#647682"/></marker>
+<marker id="arrowa3660b" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#a3660b"/></marker>
+</defs>
+<path d="M68 221 H330" stroke="#647682" stroke-width="1.8" fill="none" stroke-linejoin="round" marker-end="url(#arrow647682)"/>
+<path d="M110 255 V30" stroke="#647682" stroke-width="1.8" fill="none" stroke-linejoin="round" marker-end="url(#arrow647682)"/>
+<path d="M110 221 L278 62" stroke="#193b55" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#arrow193b55)"/>
+<path d="M165 221 A55 55 0 0 0 150 183" stroke="#af3548" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+<text x="342" y="228" font-family="Arial, sans-serif" font-size="20" fill="#193b55" text-anchor="middle" font-weight="400">x</text>
+<text x="96" y="33" font-family="Arial, sans-serif" font-size="20" fill="#193b55" text-anchor="middle" font-weight="400">y</text>
+<text x="188" y="199" font-family="Arial, sans-serif" font-size="23" fill="#af3548" text-anchor="middle" font-weight="400">θ</text>
+<text x="199" y="112" font-family="Arial, sans-serif" font-size="20" fill="#193b55" text-anchor="middle" font-weight="400">r</text>
+<circle cx="110" cy="221" r="4" fill="#193b55"/>
+<text x="88" y="246" font-family="Arial, sans-serif" font-size="20" fill="#193b55" text-anchor="middle" font-weight="400">O</text>
+<circle cx="522" cy="146" r="103" stroke="#647682" stroke-width="1.7" fill="#f3f7f9"/>
+<circle cx="522" cy="146" r="4" fill="#193b55"/>
+<text x="507" y="170" font-family="Arial, sans-serif" font-size="20" fill="#193b55" text-anchor="middle" font-weight="400">O</text>
+<path d="M625 146 H534" stroke="#206584" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#arrow206584)"/>
+<path d="M625 146 V58" stroke="#237760" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#arrow237760)"/>
+<path d="M625 146 L534 58" stroke="#af3548" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#arrowaf3548)"/>
+<path d="M625 58 H534 V146" stroke="#647682" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<circle cx="625" cy="146" r="4" fill="#193b55"/>
+<text x="578" y="171" font-family="Arial, sans-serif" font-size="22" fill="#206584" text-anchor="middle" font-weight="400">a</text>
+<text x="589" y="177" font-family="Arial, sans-serif" font-size="16" fill="#206584" text-anchor="middle" font-weight="400">c</text>
+<text x="642" y="96" font-family="Arial, sans-serif" font-size="23" fill="#237760" text-anchor="start" font-weight="400">aₜ</text>
+<text x="562" y="113" font-family="Arial, sans-serif" font-size="24" fill="#af3548" text-anchor="middle" font-weight="400">a</text>
+<text x="187" y="275" font-family="Arial, sans-serif" font-size="18" fill="#193b55" text-anchor="middle" font-weight="700">Angular position</text>
+<text x="559" y="275" font-family="Arial, sans-serif" font-size="18" fill="#193b55" text-anchor="middle" font-weight="700">Acceleration components</text>
+</svg>

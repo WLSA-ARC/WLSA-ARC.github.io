@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="825" height="295" viewBox="0 0 825 295" role="img" aria-labelledby="title desc">
+<title id="title">Position and velocity graphs</title>
+<desc id="desc">The rising position curve flattens over time. The velocity graph rises linearly, and the shaded area below it gives the displacement.</desc>
+<rect width="825" height="295" fill="#fff"/>
+<defs>
+<marker id="arrow193b55" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#193b55"/></marker>
+<marker id="arrow206584" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#206584"/></marker>
+<marker id="arrowaf3548" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#af3548"/></marker>
+<marker id="arrow237760" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#237760"/></marker>
+<marker id="arrow647682" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#647682"/></marker>
+<marker id="arrowa3660b" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#a3660b"/></marker>
+</defs>
+<path d="M47 216 V42 M47 216 H370" stroke="#193b55" stroke-width="1.8" fill="none" stroke-linejoin="round" marker-end="url(#arrow193b55)"/>
+<text x="30" y="42" font-family="Arial, sans-serif" font-size="20" fill="#193b55" text-anchor="middle" font-weight="400">x</text>
+<text x="387" y="222" font-family="Arial, sans-serif" font-size="20" fill="#193b55" text-anchor="middle" font-weight="400">t</text>
+<path d="M461 216 V42 M461 216 H784" stroke="#193b55" stroke-width="1.8" fill="none" stroke-linejoin="round" marker-end="url(#arrow193b55)"/>
+<text x="444" y="42" font-family="Arial, sans-serif" font-size="20" fill="#193b55" text-anchor="middle" font-weight="400">v</text>
+<text x="801" y="222" font-family="Arial, sans-serif" font-size="20" fill="#193b55" text-anchor="middle" font-weight="400">t</text>
+<path d="M70.00 196.00 L72.80 191.67 L75.60 187.49 L78.40 183.44 L81.20 179.52 L84.00 175.74 L86.80 172.07 L89.60 168.53 L92.40 165.10 L95.20 161.79 L98.00 158.58 L100.80 155.48 L103.60 152.48 L106.40 149.58 L109.20 146.78 L112.00 144.06 L114.80 141.44 L117.60 138.90 L120.40 136.44 L123.20 134.07 L126.00 131.77 L128.80 129.55 L131.60 127.40 L134.40 125.32 L137.20 123.31 L140.00 121.37 L142.80 119.49 L145.60 117.67 L148.40 115.91 L151.20 114.21 L154.00 112.56 L156.80 110.97 L159.60 109.43 L162.40 107.94 L165.20 106.50 L168.00 105.11 L170.80 103.76 L173.60 102.45 L176.40 101.19 L179.20 99.97 L182.00 98.79 L184.80 97.65 L187.60 96.55 L190.40 95.48 L193.20 94.45 L196.00 93.45 L198.80 92.49 L201.60 91.55 L204.40 90.65 L207.20 89.78 L210.00 88.93 L212.80 88.11 L215.60 87.32 L218.40 86.56 L221.20 85.82 L224.00 85.10 L226.80 84.41 L229.60 83.74 L232.40 83.10 L235.20 82.47 L238.00 81.86 L240.80 81.28 L243.60 80.71 L246.40 80.16 L249.20 79.63 L252.00 79.12 L254.80 78.63 L257.60 78.15 L260.40 77.68 L263.20 77.23 L266.00 76.80 L268.80 76.38 L271.60 75.97 L274.40 75.58 L277.20 75.20 L280.00 74.84 L282.80 74.48 L285.60 74.14 L288.40 73.80 L291.20 73.48 L294.00 73.17 L296.80 72.87 L299.60 72.58 L302.40 72.30 L305.20 72.03 L308.00 71.76 L310.80 71.51 L313.60 71.26 L316.40 71.02 L319.20 70.79 L322.00 70.57 L324.80 70.36 L327.60 70.15 L330.40 69.95 L333.20 69.75 L336.00 69.56 L338.80 69.38 L341.60 69.20 L344.40 69.03 L347.20 68.87 L350.00 68.71" stroke="#206584" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<path d="M482 216 V191 L758 75 V216 Z" stroke="#e2edf4" stroke-width="0" fill="#e2edf4" stroke-linejoin="round"/>
+<path d="M482 191 L758 75" stroke="#206584" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<text x="209" y="264" font-family="Arial, sans-serif" font-size="21" fill="#193b55" text-anchor="middle" font-weight="400">x–t: slope = v</text>
+<text x="625" y="264" font-family="Arial, sans-serif" font-size="21" fill="#193b55" text-anchor="middle" font-weight="400">v–t: slope = a, area = Δx</text>
+</svg>

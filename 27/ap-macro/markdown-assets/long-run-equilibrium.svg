@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="738" height="438" viewBox="0 0 738 438" role="img" aria-label="Long-run equilibrium at potential GDP"><title>Long-run equilibrium at potential GDP</title><rect width="738" height="438" fill="#fff"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" orient="auto" markerWidth="6" markerHeight="6"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs>
+<line x1="111" y1="363" x2="111" y2="66" stroke="#183047" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="111" y1="363" x2="679" y2="363" stroke="#183047" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="111" y1="211" x2="388" y2="211" stroke="#708191" stroke-width="1.6" stroke-dasharray="6 6"/>
+<line x1="388" y1="60" x2="388" y2="363" stroke="#a06005" stroke-width="4"/>
+<line x1="205" y1="80" x2="571" y2="342" stroke="#215d8e" stroke-width="4"/>
+<line x1="205" y1="342" x2="571" y2="80" stroke="#236f5d" stroke-width="4"/>
+<circle cx="388" cy="211" r="5.5" fill="#183047"/>
+<text x="694" y="370" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Y</text>
+<text x="111" y="53" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">P</text>
+<text x="388" y="43" font-size="22" font-family="Arial, sans-serif" fill="#a06005" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">LRAS</text>
+<text x="591" y="346" font-size="22" font-family="Arial, sans-serif" fill="#215d8e" font-weight="700" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">AD</text>
+<text x="590" y="86" font-size="22" font-family="Arial, sans-serif" fill="#236f5d" font-weight="700" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">SRAS</text>
+<text x="88" y="218" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="400" text-anchor="end" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Pₑ</text>
+<text x="388" y="396" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="400" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Yₙ</text>
+<text x="388" y="426" font-size="18" font-family="Arial, sans-serif" fill="#708191" font-weight="400" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">P = Pₑ     •     Y = Yₙ     •     Unemployment at its natural rate</text>
+</svg>

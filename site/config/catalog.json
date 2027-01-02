@@ -431,6 +431,7 @@
       "grade": "G11"
     },
     "uploads/ap-csp-final-review-helen-zhang.pdf": {
+      "alsoYears": ["27"],
       "id": "arc-a3721457828575f6f541aee2",
       "title": "AP CSP Final Revision",
       "author": "Helen Zhang",
@@ -543,6 +544,7 @@
       ]
     },
     "uploads/ap-csp-review-vincent-wan.docx": {
+      "alsoYears": ["27"],
       "id": "arc-8f14380f3e6b09deccd32759",
       "title": "AP CSP Review Notes",
       "author": "Vincent Wan",
@@ -1099,7 +1101,7 @@
       "type": "course-notes",
       "id": "arc-7fe42b74cd4fafc5b436ed55",
       "course": "ap-pre-calculus",
-      "author": "",
+      "author": "Koala Lu",
       "description": "预备微积分复习笔记，涵盖函数与变化率等主题。",
       "keywords": [
         "Precalculus",
@@ -1131,6 +1133,212 @@
       "updated": "2027-01-01",
       "course": "ap-world-history",
       "legacyFile": "ap-world-history-vita-yang.pdf"
+    },
+    "uploads/27/ap-computer-science-a/csa-final-units-1-6-eric-wang.pdf": {
+      "title": "AP Computer Science A — Units 1–6 Final Review",
+      "type": "course-notes",
+      "id": "arc-baa9de6e00285e3d8d8713cb",
+      "course": "ap-computer-science-a",
+      "author": "Eric Wang",
+      "examBoard": "AP",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "description": "Java fundamentals, objects, conditionals, loops, classes and arrays with practice questions and worked solutions.",
+      "updated": "2027-01-01",
+      "keywords": [
+        "CSA",
+        "Java",
+        "期末",
+        "Unit 1–6",
+        "FRQ"
+      ]
+    },
+    "uploads/27/ap-microeconomics/microeconomics-janson-wu.pdf": {
+      "title": "AP Microeconomics Review Notes",
+      "type": "course-notes",
+      "id": "arc-edc71ca42282e49783cb155f",
+      "course": "ap-microeconomics",
+      "author": "Janson Wu",
+      "examBoard": "AP",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "description": "Units 1–6 with graphs, worked examples, free-response practice and a formula sheet.",
+      "updated": "2027-01-01",
+      "keywords": [
+        "Micro",
+        "微观经济学",
+        "AP Microeconomics",
+        "FRQ"
+      ]
+    },
+    "uploads/27/physics-em/physics-c-em-winnie-wei.docx": {
+      "title": "AP Physics C: Electricity and Magnetism — Complete Review",
+      "type": "course-notes",
+      "id": "arc-1721d7ac638168e6154e4a7a",
+      "course": "physics-em",
+      "author": "Winnie Wei",
+      "examBoard": "AP",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "description": "Electrostatics, circuits, magnetism, induction and Maxwell’s equations, with a formula sheet.",
+      "updated": "2027-01-01",
+      "keywords": [
+        "电磁学",
+        "E&M",
+        "Physics C",
+        "期末复习"
+      ]
+    },
+    "uploads/27/ap-macro/macro-iron-bian.docx": {
+      "title": "AP Macroeconomics Review Notes",
+      "type": "course-notes",
+      "id": "arc-8ecd7b1d3a37e0ef6d6b7167",
+      "course": "ap-macro",
+      "author": "Iron Bian",
+      "examBoard": "AP",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "description": "First-semester macroeconomics revision notes and graphs.",
+      "updated": "2027-01-01",
+      "keywords": [
+        "Macro",
+        "宏观经济学",
+        "AP Macroeconomics"
+      ]
+    },
+    "uploads/27/ap-physics-c-m/physics-c-mechanics-yvonne-jin.pdf": {
+      "title": "AP Physics C: Mechanics — Units 1–3 Revision",
+      "type": "course-notes",
+      "id": "arc-ab8fbcfb84fd2fc2b0bbcb59",
+      "course": "ap-physics-c-m",
+      "author": "Yvonne Jin",
+      "examBoard": "AP",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "description": "G11 mechanics revision guide covering Units 1–3.",
+      "updated": "2027-01-01",
+      "keywords": [
+        "Physics C",
+        "Mechanics",
+        "力学",
+        "G11"
+      ]
+    },
+    "uploads/27/ap-physics-1/physics-1-linear-motion-iron-bian.pdf": {
+      "title": "AP Physics 1 — Linear Motion and Force",
+      "type": "course-notes",
+      "id": "arc-97c32de6bbf03b3362dd06d2",
+      "course": "ap-physics-1",
+      "author": "Iron Bian",
+      "examBoard": "AP",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "description": "Handwritten notes on motion, free fall, forces and friction.",
+      "updated": "2027-01-01",
+      "keywords": [
+        "物理",
+        "直线运动",
+        "受力",
+        "Physics 1"
+      ]
+    },
+    "uploads/27/ap-physics-1/physics-1-circular-motion-iron-bian.pdf": {
+      "title": "AP Physics 1 — Circular Motion, Energy, Torque and Momentum",
+      "type": "course-notes",
+      "id": "arc-70b13de2c62d87ec8e722a94",
+      "course": "ap-physics-1",
+      "author": "Iron Bian",
+      "examBoard": "AP",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "description": "Review notes on circular motion, work, energy, torque and momentum.",
+      "updated": "2027-01-01",
+      "keywords": [
+        "物理",
+        "圆周运动",
+        "功和能",
+        "力矩",
+        "动量"
+      ]
+    },
+    "uploads/27/ap-psychology/psychology-intelligence-helen-zhang.pdf": {
+      "title": "AP Psychology — Intelligence and Psychometrics",
+      "type": "course-notes",
+      "id": "arc-9a5e5c8c6470b47bac59de34",
+      "course": "ap-psychology",
+      "author": "Helen Zhang",
+      "examBoard": "AP",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "description": "Unit 2 notes on theories of intelligence, testing and measurement.",
+      "updated": "2027-01-01",
+      "keywords": [
+        "心理学",
+        "AP Psychology",
+        "智力与心理测量",
+        "Intelligence",
+        "Unit 2"
+      ]
+    },
+    "uploads/27/ap-psychology/psychology-cognition-helen-zhang.pdf": {
+      "title": "AP Psychology — Cognition",
+      "type": "course-notes",
+      "id": "arc-688c77083cd9d8e4bf25dba9",
+      "course": "ap-psychology",
+      "author": "Helen Zhang",
+      "examBoard": "AP",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "description": "Unit 2 review of perception, thinking, memory and cognition.",
+      "updated": "2027-01-01",
+      "keywords": [
+        "心理学",
+        "AP Psychology",
+        "认知",
+        "Cognition",
+        "Unit 2"
+      ]
+    },
+    "uploads/27/ap-psychology/psychology-health-helen-zhang.pdf": {
+      "title": "AP Psychology — Mental and Physical Health",
+      "type": "course-notes",
+      "id": "arc-c59ffd45c5cf2a7064607db5",
+      "course": "ap-psychology",
+      "author": "Helen Zhang",
+      "examBoard": "AP",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "description": "Handwritten review of mental and physical health, sensation and perception.",
+      "grade": "G11",
+      "updated": "2027-01-01",
+      "keywords": [
+        "心理学",
+        "AP Psychology",
+        "心理健康",
+        "压力",
+        "Mental and Physical Health",
+        "Unit 5"
+      ]
     }
   },
   "subjects": {

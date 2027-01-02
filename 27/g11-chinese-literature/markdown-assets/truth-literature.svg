@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="170" viewBox="0 0 830 170" role="img" aria-label="《包身工》中真实性与文学性的双向关系">
+<title>《包身工》中真实性与文学性的双向关系</title>
+<rect width="830" height="170" fill="#fff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#576570"/></marker></defs>
+<rect x="8" y="12" width="289" height="146" rx="10" fill="#eaf2f6" stroke="none"/>
+<text x="152.5" y="77.755" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#222f3e" text-anchor="middle">真实性限制文学虚构</text>
+<text x="152.5" y="108.345" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#222f3e" text-anchor="middle">描写须服从事实</text>
+<rect x="533" y="12" width="289" height="146" rx="10" fill="#f9ece7" stroke="none"/>
+<text x="677.5" y="77.755" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#222f3e" text-anchor="middle">文学性揭示真实</text>
+<text x="677.5" y="108.345" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#222f3e" text-anchor="middle">典型形象使事实可感</text>
+<line x1="320" y1="85" x2="510" y2="85" stroke="#576570" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="510" y1="85" x2="320" y2="85" stroke="#576570" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="415" y="61" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#9c3835" text-anchor="middle">有机统一</text>
+</svg>

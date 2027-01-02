@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="796" height="445" viewBox="0 0 796 445" role="img" aria-label="A 100 dollar government purchase raises real GDP from 1000 to 1400"><title>A 100 dollar government purchase raises real GDP from 1000 to 1400</title><rect width="796" height="445" fill="#fff"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" orient="auto" markerWidth="6" markerHeight="6"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs>
+<line x1="104" y1="352" x2="104" y2="61" stroke="#183047" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="104" y1="352" x2="708" y2="352" stroke="#183047" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="104" y1="206" x2="702" y2="206" stroke="#236f5d" stroke-width="3"/>
+<line x1="141" y1="70" x2="429" y2="342" stroke="#215d8e" stroke-width="3.5"/>
+<circle cx="285" cy="206" r="5.5" fill="#183047"/>
+<line x1="285" y1="206" x2="285" y2="352" stroke="#708191" stroke-width="1.6" stroke-dasharray="6 6"/>
+<line x1="326" y1="70" x2="614" y2="342" stroke="#ac3641" stroke-width="3.5"/>
+<circle cx="470" cy="206" r="5.5" fill="#183047"/>
+<line x1="470" y1="206" x2="470" y2="352" stroke="#708191" stroke-width="1.6" stroke-dasharray="6 6"/>
+<line x1="305" y1="236" x2="447" y2="236" stroke="#183047" stroke-width="2.6" marker-end="url(#arr)"/>
+<text x="723" y="359" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Y</text>
+<text x="104" y="48" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">P</text>
+<text x="187" y="45" font-size="19" font-family="Arial, sans-serif" fill="#708191" font-weight="400" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Price level</text>
+<text x="683" y="396" font-size="19" font-family="Arial, sans-serif" fill="#708191" font-weight="400" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Real GDP</text>
+<text x="731" y="214" font-size="22" font-family="Arial, sans-serif" fill="#236f5d" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">AS</text>
+<text x="444" y="340" font-size="21" font-family="Arial, sans-serif" fill="#215d8e" font-weight="700" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">AD</text>
+<text x="285" y="382" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="400" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">1000</text>
+<text x="629" y="340" font-size="21" font-family="Arial, sans-serif" fill="#ac3641" font-weight="700" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">AD′</text>
+<text x="470" y="382" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="400" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">1400</text>
+<text x="85" y="213" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="400" text-anchor="end" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">100</text>
+<text x="400" y="425" font-size="21" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">ΔG = 100     →     ΔY = 400     →     Spending multiplier = 4</text>
+</svg>

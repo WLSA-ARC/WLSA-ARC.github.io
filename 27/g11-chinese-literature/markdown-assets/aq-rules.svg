@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="870" height="310" viewBox="0 0 870 310" role="img" aria-label="阿Q面对不同社会地位与力量的人的行为准则">
+<title>阿Q面对不同社会地位与力量的人的行为准则</title>
+<rect width="870" height="310" fill="#fff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#576570"/></marker></defs>
+<rect x="10" y="116" width="192" height="77" rx="10" fill="#285a75" stroke="none"/>
+<text x="106.0" y="162.55" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="white" text-anchor="middle">对方的地位</text>
+<line x1="202" y1="154" x2="224" y2="154" stroke="#576570" stroke-width="2"/>
+<line x1="224" y1="53" x2="224" y2="206" stroke="#576570" stroke-width="2"/>
+<line x1="224" y1="53" x2="263" y2="53" stroke="#576570" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="224" y1="206" x2="263" y2="206" stroke="#576570" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="272" y="18" width="120" height="70" rx="10" fill="#eaf2f6" stroke="none"/>
+<text x="332.0" y="60.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#222f3e" text-anchor="middle">高</text>
+<rect x="272" y="171" width="120" height="70" rx="10" fill="#eaf2f6" stroke="none"/>
+<text x="332.0" y="213.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#222f3e" text-anchor="middle">低</text>
+<line x1="400" y1="53" x2="629" y2="53" stroke="#576570" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="636" y="18" width="219" height="70" rx="10" fill="#f7f2e6" stroke="none"/>
+<text x="745.5" y="60.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#222f3e" text-anchor="middle">甘于被欺侮</text>
+<line x1="400" y1="206" x2="422" y2="206" stroke="#576570" stroke-width="2"/>
+<line x1="422" y1="157" x2="422" y2="256" stroke="#576570" stroke-width="2"/>
+<line x1="422" y1="157" x2="448" y2="157" stroke="#576570" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="453" y="123" width="133" height="68" rx="10" fill="#e7f3ed" stroke="none"/>
+<text x="519.5" y="164.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#222f3e" text-anchor="middle">打不过</text>
+<line x1="593" y1="157" x2="630" y2="157" stroke="#576570" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="636" y="123" width="219" height="68" rx="10" fill="#f9ece7" stroke="none"/>
+<text x="745.5" y="165.05" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#9c3835" text-anchor="middle">精神胜利法</text>
+<line x1="422" y1="256" x2="448" y2="256" stroke="#576570" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="453" y="222" width="133" height="68" rx="10" fill="#e7f3ed" stroke="none"/>
+<text x="519.5" y="263.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#222f3e" text-anchor="middle">打得过</text>
+<line x1="593" y1="256" x2="630" y2="256" stroke="#576570" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="636" y="222" width="219" height="68" rx="10" fill="#f9ece7" stroke="none"/>
+<text x="745.5" y="264.05" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#9c3835" text-anchor="middle">尽情欺侮</text>
+</svg>

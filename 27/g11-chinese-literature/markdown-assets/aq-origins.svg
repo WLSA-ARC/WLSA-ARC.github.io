@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="405" viewBox="0 0 840 405" role="img" aria-label="阿Q行为准则形成的三个根源">
+<title>阿Q行为准则形成的三个根源</title>
+<rect width="840" height="405" fill="#fff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#576570"/></marker></defs>
+<rect x="267" y="10" width="306" height="96" rx="10" fill="#f9ece7" stroke="none"/>
+<text x="420.0" y="51.06999999999999" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#222f3e" text-anchor="middle">统治阶级</text>
+<text x="420.0" y="80.33" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#222f3e" text-anchor="middle">残酷的等级压迫</text>
+<rect x="17" y="289" width="306" height="96" rx="10" fill="#eaf2f6" stroke="none"/>
+<text x="170.0" y="330.07" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#222f3e" text-anchor="middle">地理环境</text>
+<text x="170.0" y="359.33" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#222f3e" text-anchor="middle">未庄闭塞保守</text>
+<rect x="517" y="289" width="306" height="96" rx="10" fill="#f7f2e6" stroke="none"/>
+<text x="670.0" y="330.07" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#222f3e" text-anchor="middle">社会环境</text>
+<text x="670.0" y="359.33" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#222f3e" text-anchor="middle">民众愚昧麻木</text>
+<line x1="420" y1="108" x2="420" y2="157" stroke="#576570" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="214" y1="285" x2="291" y2="233" stroke="#576570" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="626" y1="285" x2="549" y2="233" stroke="#576570" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="274" y="163" width="292" height="67" rx="10" fill="#285a75" stroke="none"/>
+<text x="420.0" y="204.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="white" text-anchor="middle">阿Q的行为准则</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="388" viewBox="0 0 820 388" role="img" aria-label="包身工制度的四个分析维度">
+<title>包身工制度的四个分析维度</title>
+<rect width="820" height="388" fill="#fff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#576570"/></marker></defs>
+<line x1="140" y1="194" x2="680" y2="194" stroke="#576570" stroke-width="2"/>
+<line x1="410" y1="68" x2="410" y2="320" stroke="#576570" stroke-width="2"/>
+<rect x="283" y="150" width="254" height="88" rx="10" fill="#285a75" stroke="none"/>
+<text x="410.0" y="204.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="30" font-weight="700" fill="white" text-anchor="middle">包身工制度</text>
+<rect x="280" y="10" width="260" height="96" rx="10" fill="#eaf2f6" stroke="none"/>
+<text x="410.0" y="51.06999999999999" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#222f3e" text-anchor="middle">起因</text>
+<text x="410.0" y="80.33" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#222f3e" text-anchor="middle">农村破产、诱签包身契</text>
+<rect x="561" y="145" width="250" height="98" rx="10" fill="#f7f2e6" stroke="none"/>
+<text x="686.0" y="187.07" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#222f3e" text-anchor="middle">发展原因</text>
+<text x="686.0" y="216.32999999999998" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#222f3e" text-anchor="middle">可靠、安全、廉价</text>
+<rect x="280" y="282" width="260" height="96" rx="10" fill="#f9ece7" stroke="none"/>
+<text x="410.0" y="323.07" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#222f3e" text-anchor="middle">实质</text>
+<text x="410.0" y="352.33" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#222f3e" text-anchor="middle">变相奴隶制</text>
+<rect x="9" y="145" width="250" height="98" rx="10" fill="#e7f3ed" stroke="none"/>
+<text x="134.0" y="187.07" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#222f3e" text-anchor="middle">作者的观点与态度</text>
+<text x="134.0" y="216.32999999999998" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#222f3e" text-anchor="middle">同情、控诉、预言灭亡</text>
+</svg>

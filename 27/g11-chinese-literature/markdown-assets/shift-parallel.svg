@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="392" viewBox="0 0 880 392" role="img" aria-label="《包身工》的四组明暗线">
+<title>《包身工》的四组明暗线</title>
+<rect width="880" height="392" fill="#fff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#576570"/></marker></defs>
+<text x="95" y="37" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#222f3e" text-anchor="middle">段落</text>
+<text x="286" y="37" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#222f3e" text-anchor="middle">明线 · 现场</text>
+<text x="650" y="37" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#222f3e" text-anchor="middle">暗线 · 背景与议论</text>
+<rect x="20" y="57" width="150" height="64" rx="10" fill="#f7f2e6" stroke="none"/>
+<text x="95.0" y="96.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#222f3e" text-anchor="middle">1～11</text>
+<rect x="201" y="57" width="170" height="64" rx="10" fill="#eaf2f6" stroke="none"/>
+<text x="286.0" y="97.4" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#285a75" text-anchor="middle">起床</text>
+<line x1="382" y1="89" x2="433" y2="89" stroke="#576570" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="445" y="57" width="411" height="64" rx="10" fill="#e7f3ed" stroke="none"/>
+<text x="650.5" y="96.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#316951" text-anchor="middle">居住情形 → 制度起因</text>
+<rect x="20" y="140" width="150" height="64" rx="10" fill="#f7f2e6" stroke="none"/>
+<text x="95.0" y="179.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#222f3e" text-anchor="middle">12～22</text>
+<rect x="201" y="140" width="170" height="64" rx="10" fill="#eaf2f6" stroke="none"/>
+<text x="286.0" y="180.4" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#285a75" text-anchor="middle">早饭</text>
+<line x1="382" y1="172" x2="433" y2="172" stroke="#576570" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="445" y="140" width="411" height="64" rx="10" fill="#e7f3ed" stroke="none"/>
+<text x="650.5" y="179.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#316951" text-anchor="middle">饮食水平 → 发展原因</text>
+<rect x="20" y="223" width="150" height="64" rx="10" fill="#f7f2e6" stroke="none"/>
+<text x="95.0" y="262.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#222f3e" text-anchor="middle">23～47</text>
+<rect x="201" y="223" width="170" height="64" rx="10" fill="#eaf2f6" stroke="none"/>
+<text x="286.0" y="263.4" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#285a75" text-anchor="middle">上工</text>
+<line x1="382" y1="255" x2="433" y2="255" stroke="#576570" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="445" y="223" width="411" height="64" rx="10" fill="#e7f3ed" stroke="none"/>
+<text x="650.5" y="262.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#316951" text-anchor="middle">劳动条件 → 罪恶与现实</text>
+<rect x="20" y="306" width="150" height="64" rx="10" fill="#f7f2e6" stroke="none"/>
+<text x="95.0" y="345.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#222f3e" text-anchor="middle">48～50</text>
+<rect x="201" y="306" width="170" height="64" rx="10" fill="#eaf2f6" stroke="none"/>
+<text x="286.0" y="346.4" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#285a75" text-anchor="middle">放工</text>
+<line x1="382" y1="338" x2="433" y2="338" stroke="#576570" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="445" y="306" width="411" height="64" rx="10" fill="#e7f3ed" stroke="none"/>
+<text x="650.5" y="345.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#316951" text-anchor="middle">悲惨命运 → 作者观点与态度</text>
+</svg>

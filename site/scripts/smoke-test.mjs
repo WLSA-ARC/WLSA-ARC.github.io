@@ -80,7 +80,8 @@ try{
   assert.equal(await page.locator('.thematic-slider,.course-grid img').count(),0);
   const visibleTitles = () => page.locator('.course-card:visible .course-title').allTextContents();
   const yearButton = year => page.locator(`#courseYearNav button[data-year="${year}"]`);
-  const year27 = config.courses.filter(course => items.some(item => item.year === '27' && item.courses?.includes(course.id)));
+  const year27 = config.courses.filter(course => items.some(item =>
+    (item.year === '27' || item.alsoYears?.includes('27')) && item.courses?.includes(course.id)));
   const year26 = config.courses.filter(course => course.year !== '27');
   assert.equal(await yearButton('27').getAttribute('aria-pressed'),'true');
   assert.deepEqual(await visibleTitles(), year27.map(course => course.title));

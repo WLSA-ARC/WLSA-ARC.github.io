@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430" role="img" aria-label="SRAS and the gap between actual and expected prices"><title>SRAS and the gap between actual and expected prices</title><rect width="800" height="430" fill="#fff"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" orient="auto" markerWidth="6" markerHeight="6"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs>
+<line x1="333" y1="363" x2="333" y2="65" stroke="#183047" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="333" y1="363" x2="754" y2="363" stroke="#183047" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="333" y1="210" x2="535" y2="210" stroke="#708191" stroke-width="1.6" stroke-dasharray="6 6"/>
+<line x1="535" y1="63" x2="535" y2="363" stroke="#708191" stroke-width="1.6" stroke-dasharray="6 6"/>
+<line x1="383" y1="324" x2="535" y2="210" stroke="#ac3641" stroke-width="4"/>
+<line x1="535" y1="210" x2="687" y2="96" stroke="#236f5d" stroke-width="4"/>
+<circle cx="535" cy="210" r="5.5" fill="#183047"/>
+<text x="769" y="370" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Y</text>
+<text x="333" y="52" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">P</text>
+<text x="535" y="396" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="400" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Yₙ</text>
+<text x="312" y="218" font-size="23" font-family="Arial, sans-serif" fill="#183047" font-weight="400" text-anchor="end" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Pₑ</text>
+<text x="688" y="79" font-size="22" font-family="Arial, sans-serif" fill="#236f5d" font-weight="700" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">SRAS</text>
+<text x="26" y="74" font-size="24" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Y = Yₙ + a(P − Pₑ)</text>
+<text x="31" y="152" font-size="22" font-family="Arial, sans-serif" fill="#236f5d" font-weight="700" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">P &gt; Pₑ</text>
+<text x="142" y="152" font-size="22" font-family="Arial, sans-serif" fill="#708191" font-weight="400" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">→</text>
+<text x="181" y="152" font-size="22" font-family="Arial, sans-serif" fill="#236f5d" font-weight="700" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Y &gt; Yₙ</text>
+<text x="31" y="223" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">P = Pₑ</text>
+<text x="142" y="223" font-size="22" font-family="Arial, sans-serif" fill="#708191" font-weight="400" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">→</text>
+<text x="181" y="223" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Y = Yₙ</text>
+<text x="31" y="294" font-size="22" font-family="Arial, sans-serif" fill="#ac3641" font-weight="700" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">P &lt; Pₑ</text>
+<text x="142" y="294" font-size="22" font-family="Arial, sans-serif" fill="#708191" font-weight="400" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">→</text>
+<text x="181" y="294" font-size="22" font-family="Arial, sans-serif" fill="#ac3641" font-weight="700" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Y &lt; Yₙ</text>
+<text x="28" y="358" font-size="18" font-family="Arial, sans-serif" fill="#708191" font-weight="400" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Pₑ: expected price level</text>
+<text x="28" y="386" font-size="18" font-family="Arial, sans-serif" fill="#708191" font-weight="400" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Yₙ: potential real GDP</text>
+</svg>

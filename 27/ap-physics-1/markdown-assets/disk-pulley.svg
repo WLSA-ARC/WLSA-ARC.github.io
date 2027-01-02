@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="845" height="385" viewBox="0 0 845 385" role="img" aria-labelledby="title desc">
+<title id="title">Solid disk and a massive pulley</title>
+<desc id="desc">Left: a thin concentric ring at radius r has width dr. Right: two masses hang from a uniform disk. The larger mass moves downward, the smaller upward. Tension arrows point up.</desc>
+<rect width="845" height="385" fill="#fff"/>
+<defs>
+<marker id="arrow193b55" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#193b55"/></marker>
+<marker id="arrow206584" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#206584"/></marker>
+<marker id="arrowaf3548" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#af3548"/></marker>
+<marker id="arrow237760" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#237760"/></marker>
+<marker id="arrow647682" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#647682"/></marker>
+<marker id="arrowa3660b" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#a3660b"/></marker>
+</defs>
+<text x="193" y="29" font-family="Arial, sans-serif" font-size="20" fill="#193b55" text-anchor="middle" font-weight="700">Uniform disk</text>
+<text x="619" y="29" font-family="Arial, sans-serif" font-size="20" fill="#193b55" text-anchor="middle" font-weight="700">Massive pulley</text>
+<circle cx="193" cy="194" r="132" stroke="#193b55" stroke-width="2" fill="#f1f6f8"/>
+<circle cx="193" cy="194" r="77" stroke="#e7bd6b" stroke-width="11" fill="none"/>
+<circle cx="193" cy="194" r="4" fill="#193b55"/>
+<path d="M193 194 H270" stroke="#206584" stroke-width="2.5" fill="none" stroke-linejoin="round" marker-end="url(#arrow206584)"/>
+<text x="229" y="179" font-family="Arial, sans-serif" font-size="20" fill="#206584" text-anchor="middle" font-weight="400">r</text>
+<path d="M193 194 L100 101" stroke="#193b55" stroke-width="2.5" fill="none" stroke-linejoin="round" marker-end="url(#arrow193b55)"/>
+<text x="149" y="104" font-family="Arial, sans-serif" font-size="20" fill="#193b55" text-anchor="middle" font-weight="400">R</text>
+<path d="M265 160 L309 109 H346" stroke="#a3660b" stroke-width="1.7" fill="none" stroke-linejoin="round"/>
+<text x="352" y="113" font-family="Arial, sans-serif" font-size="20" fill="#a3660b" text-anchor="start" font-weight="400">dr</text>
+<text x="193" y="360" font-family="Arial, sans-serif" font-size="20" fill="#a3660b" text-anchor="middle" font-weight="400">dm = ρ · 2πr dr</text>
+<path d="M559 54 H679 M619 54 V121" stroke="#193b55" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<circle cx="619" cy="121" r="60" stroke="#193b55" stroke-width="2.2" fill="#f1f6f8"/>
+<path d="M559 236 V121 A60 60 0 0 1 679 121 V288" stroke="#647682" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<circle cx="619" cy="121" r="4" fill="#193b55"/>
+<path d="M619 121 H679" stroke="#193b55" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow193b55)"/>
+<text x="649" y="107" font-family="Arial, sans-serif" font-size="20" fill="#193b55" text-anchor="middle" font-weight="400">R</text>
+<text x="618" y="151" font-family="Arial, sans-serif" font-size="20" fill="#193b55" text-anchor="middle" font-weight="400">M</text>
+<rect x="531" y="236" width="56" height="51" fill="#deedf2" stroke="#193b55" stroke-width="1.5"/>
+<rect x="642" y="288" width="74" height="59" fill="#f5e5c3" stroke="#193b55" stroke-width="1.5"/>
+<text x="559" y="269" font-family="Arial, sans-serif" font-size="20" fill="#193b55" text-anchor="middle" font-weight="400">m₁</text>
+<text x="679" y="325" font-family="Arial, sans-serif" font-size="20" fill="#193b55" text-anchor="middle" font-weight="400">m₂</text>
+<path d="M559 235 V174" stroke="#206584" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#arrow206584)"/>
+<text x="541" y="200" font-family="Arial, sans-serif" font-size="20" fill="#206584" text-anchor="end" font-weight="400">T₁</text>
+<path d="M679 287 V206" stroke="#206584" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#arrow206584)"/>
+<text x="698" y="238" font-family="Arial, sans-serif" font-size="20" fill="#206584" text-anchor="start" font-weight="400">T₂</text>
+<path d="M498 278 V212" stroke="#af3548" stroke-width="2.6" fill="none" stroke-linejoin="round" marker-end="url(#arrowaf3548)"/>
+<text x="480" y="247" font-family="Arial, sans-serif" font-size="20" fill="#af3548" text-anchor="middle" font-weight="400">a</text>
+<path d="M752 267 V333" stroke="#af3548" stroke-width="2.6" fill="none" stroke-linejoin="round" marker-end="url(#arrowaf3548)"/>
+<text x="770" y="301" font-family="Arial, sans-serif" font-size="20" fill="#af3548" text-anchor="middle" font-weight="400">a</text>
+</svg>

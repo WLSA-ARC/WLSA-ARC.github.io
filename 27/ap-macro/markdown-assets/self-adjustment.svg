@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="525" viewBox="0 0 1110 525" role="img" aria-label="Self-adjustment after a decrease or an increase in AD"><title>Self-adjustment after a decrease or an increase in AD</title><rect width="1110" height="525" fill="#fff"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" orient="auto" markerWidth="6" markerHeight="6"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs>
+<line x1="61" y1="448" x2="61" y2="91" stroke="#183047" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="61" y1="448" x2="508" y2="448" stroke="#183047" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="272" y1="448" x2="272" y2="101" stroke="#a06005" stroke-width="3.4"/>
+<line x1="61" y1="184" x2="272" y2="184" stroke="#708191" stroke-width="1.6" stroke-dasharray="6 6"/>
+<line x1="61" y1="246" x2="200" y2="246" stroke="#708191" stroke-width="1.6" stroke-dasharray="6 6"/>
+<line x1="61" y1="308" x2="272" y2="308" stroke="#708191" stroke-width="1.6" stroke-dasharray="6 6"/>
+<line x1="200" y1="246" x2="200" y2="448" stroke="#708191" stroke-width="1.6" stroke-dasharray="6 6"/>
+<line x1="180.25806451612902" y1="105.0" x2="422" y2="313.1666666666667" stroke="#215d8e" stroke-width="3.5"/>
+<line x1="122" y1="313.1666666666667" x2="363.741935483871" y2="105.0" stroke="#215d8e" stroke-width="3.5"/>
+<line x1="122" y1="178.83333333333331" x2="402.06451612903226" y2="420.0" stroke="#ac3641" stroke-width="3.5"/>
+<line x1="141.93548387096774" y1="420.0" x2="422" y2="178.83333333333331" stroke="#236f5d" stroke-width="3.5"/>
+<circle cx="272" cy="184" r="5.5" fill="#183047"/>
+<circle cx="200" cy="246" r="5.5" fill="#183047"/>
+<circle cx="272" cy="308" r="5.5" fill="#183047"/>
+<line x1="611" y1="448" x2="611" y2="91" stroke="#183047" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="611" y1="448" x2="1058" y2="448" stroke="#183047" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="822" y1="448" x2="822" y2="101" stroke="#a06005" stroke-width="3.4"/>
+<line x1="611" y1="308" x2="822" y2="308" stroke="#708191" stroke-width="1.6" stroke-dasharray="6 6"/>
+<line x1="611" y1="246" x2="894" y2="246" stroke="#708191" stroke-width="1.6" stroke-dasharray="6 6"/>
+<line x1="611" y1="184" x2="822" y2="184" stroke="#708191" stroke-width="1.6" stroke-dasharray="6 6"/>
+<line x1="894" y1="246" x2="894" y2="448" stroke="#708191" stroke-width="1.6" stroke-dasharray="6 6"/>
+<line x1="672" y1="178.83333333333331" x2="952.0645161290322" y2="420.0" stroke="#215d8e" stroke-width="3.5"/>
+<line x1="691.9354838709678" y1="420.0" x2="972" y2="178.83333333333331" stroke="#215d8e" stroke-width="3.5"/>
+<line x1="730.258064516129" y1="105.0" x2="972" y2="313.1666666666667" stroke="#ac3641" stroke-width="3.5"/>
+<line x1="672" y1="313.1666666666667" x2="913.741935483871" y2="105.0" stroke="#236f5d" stroke-width="3.5"/>
+<circle cx="822" cy="308" r="5.5" fill="#183047"/>
+<circle cx="894" cy="246" r="5.5" fill="#183047"/>
+<circle cx="822" cy="184" r="5.5" fill="#183047"/>
+<text x="523" y="455" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Y</text>
+<text x="61" y="78" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">P</text>
+<text x="280" y="36" font-size="25" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Decrease in AD</text>
+<text x="272" y="85" font-size="21" font-family="Arial, sans-serif" fill="#a06005" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">LRAS</text>
+<text x="51" y="191" font-size="19" font-family="Arial, sans-serif" fill="#183047" font-weight="400" text-anchor="end" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">P₁</text>
+<text x="51" y="253" font-size="19" font-family="Arial, sans-serif" fill="#183047" font-weight="400" text-anchor="end" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">P₂</text>
+<text x="51" y="315" font-size="19" font-family="Arial, sans-serif" fill="#183047" font-weight="400" text-anchor="end" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">P₃</text>
+<text x="272" y="478" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="400" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Yₙ</text>
+<text x="200" y="478" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="400" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Y₂</text>
+<text x="430" y="319.1666666666667" font-size="20" font-family="Arial, sans-serif" fill="#215d8e" font-weight="700" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">AD₁</text>
+<text x="371.741935483871" y="111.0" font-size="20" font-family="Arial, sans-serif" fill="#215d8e" font-weight="700" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">SRAS₁</text>
+<text x="410.06451612903226" y="426.0" font-size="20" font-family="Arial, sans-serif" fill="#ac3641" font-weight="700" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">AD₂</text>
+<text x="430" y="184.83333333333331" font-size="20" font-family="Arial, sans-serif" fill="#236f5d" font-weight="700" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">SRAS₂</text>
+<text x="295" y="192" font-size="21" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">A</text>
+<text x="223" y="254" font-size="21" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">B</text>
+<text x="295" y="316" font-size="21" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">C</text>
+<text x="280" y="513" font-size="18" font-family="Arial, sans-serif" fill="#708191" font-weight="400" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">A → B: AD shifts      B → C: SRAS shifts</text>
+<text x="1073" y="455" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Y</text>
+<text x="611" y="78" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">P</text>
+<text x="830" y="36" font-size="25" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Increase in AD</text>
+<text x="822" y="85" font-size="21" font-family="Arial, sans-serif" fill="#a06005" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">LRAS</text>
+<text x="601" y="315" font-size="19" font-family="Arial, sans-serif" fill="#183047" font-weight="400" text-anchor="end" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">P₁</text>
+<text x="601" y="253" font-size="19" font-family="Arial, sans-serif" fill="#183047" font-weight="400" text-anchor="end" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">P₂</text>
+<text x="601" y="191" font-size="19" font-family="Arial, sans-serif" fill="#183047" font-weight="400" text-anchor="end" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">P₃</text>
+<text x="822" y="478" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="400" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Yₙ</text>
+<text x="894" y="478" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="400" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Y₂</text>
+<text x="960.0645161290322" y="426.0" font-size="20" font-family="Arial, sans-serif" fill="#215d8e" font-weight="700" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">AD₁</text>
+<text x="980" y="184.83333333333331" font-size="20" font-family="Arial, sans-serif" fill="#215d8e" font-weight="700" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">SRAS₁</text>
+<text x="980" y="319.1666666666667" font-size="20" font-family="Arial, sans-serif" fill="#ac3641" font-weight="700" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">AD₂</text>
+<text x="921.741935483871" y="111.0" font-size="20" font-family="Arial, sans-serif" fill="#236f5d" font-weight="700" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">SRAS₂</text>
+<text x="845" y="316" font-size="21" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">A</text>
+<text x="917" y="254" font-size="21" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">B</text>
+<text x="845" y="192" font-size="21" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">C</text>
+<text x="830" y="513" font-size="18" font-family="Arial, sans-serif" fill="#708191" font-weight="400" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">A → B: AD shifts      B → C: SRAS shifts</text>
+</svg>

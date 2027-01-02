@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="410" viewBox="0 0 850 410" role="img" aria-label="A higher price level reduces quantity demanded along AD"><title>A higher price level reduces quantity demanded along AD</title><rect width="850" height="410" fill="#fff"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" orient="auto" markerWidth="6" markerHeight="6"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs>
+<line x1="387" y1="354" x2="387" y2="50" stroke="#183047" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="387" y1="354" x2="795" y2="354" stroke="#183047" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="432" y1="65" x2="724" y2="304" stroke="#215d8e" stroke-width="4"/>
+<line x1="387" y1="116.56506849315068" x2="495" y2="116.56506849315068" stroke="#708191" stroke-width="1.6" stroke-dasharray="6 6"/>
+<line x1="495" y1="116.56506849315068" x2="495" y2="354" stroke="#708191" stroke-width="1.6" stroke-dasharray="6 6"/>
+<circle cx="495" cy="116.56506849315068" r="5.5" fill="#183047"/>
+<line x1="387" y1="260.6198630136986" x2="671" y2="260.6198630136986" stroke="#708191" stroke-width="1.6" stroke-dasharray="6 6"/>
+<line x1="671" y1="260.6198630136986" x2="671" y2="354" stroke="#708191" stroke-width="1.6" stroke-dasharray="6 6"/>
+<circle cx="671" cy="260.6198630136986" r="5.5" fill="#183047"/>
+<line x1="671" y1="250.6198630136986" x2="671" y2="116.56506849315068" stroke="#708191" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="669" y1="116.56506849315068" x2="615" y2="116.56506849315068" stroke="#ac3641" stroke-width="3.5" marker-end="url(#arr)"/>
+<line x1="610" y1="116.56506849315068" x2="560" y2="116.56506849315068" stroke="#236f5d" stroke-width="3.5" marker-end="url(#arr)"/>
+<line x1="555" y1="116.56506849315068" x2="507" y2="116.56506849315068" stroke="#a06005" stroke-width="3.5" marker-end="url(#arr)"/>
+<text x="810" y="361" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Y</text>
+<text x="387" y="37" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">P</text>
+<text x="495" y="386" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="400" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Y₂</text>
+<text x="369" y="123.56506849315068" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="400" text-anchor="end" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">P₂</text>
+<text x="671" y="386" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="400" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Y₁</text>
+<text x="369" y="267.6198630136986" font-size="22" font-family="Arial, sans-serif" fill="#183047" font-weight="400" text-anchor="end" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">P₁</text>
+<text x="746" y="320" font-size="23" font-family="Arial, sans-serif" fill="#215d8e" font-weight="700" text-anchor="middle" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">AD</text>
+<text x="22" y="68" font-size="25" font-family="Arial, sans-serif" fill="#183047" font-weight="700" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Price level rises</text>
+<text x="22" y="128" font-size="21" font-family="Arial, sans-serif" fill="#183047" font-weight="400" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Wealth effect</text>
+<text x="22" y="159" font-size="23" font-family="Arial, sans-serif" fill="#ac3641" font-weight="700" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">C falls</text>
+<text x="22" y="222" font-size="21" font-family="Arial, sans-serif" fill="#183047" font-weight="400" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Interest-rate effect</text>
+<text x="22" y="253" font-size="23" font-family="Arial, sans-serif" fill="#236f5d" font-weight="700" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">I falls</text>
+<text x="22" y="316" font-size="21" font-family="Arial, sans-serif" fill="#183047" font-weight="400" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">Exchange-rate effect</text>
+<text x="22" y="347" font-size="23" font-family="Arial, sans-serif" fill="#a06005" font-weight="700" text-anchor="start" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill">NX falls</text>
+</svg>

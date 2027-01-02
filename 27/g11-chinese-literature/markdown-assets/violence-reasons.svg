@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="318" viewBox="0 0 800 318" role="img" aria-label="三大罚规中殴打为何最频繁">
+<title>三大罚规中殴打为何最频繁</title>
+<rect width="800" height="318" fill="#fff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#576570"/></marker></defs>
+<rect x="237" y="15" width="326" height="72" rx="10" fill="#285a75" stroke="none"/>
+<text x="400.0" y="59.75" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="white" text-anchor="middle">为何反复写殴打？</text>
+<line x1="400" y1="87" x2="400" y2="139" stroke="#576570" stroke-width="2"/>
+<line x1="130" y1="139" x2="670" y2="139" stroke="#576570" stroke-width="2"/>
+<line x1="130" y1="139" x2="130" y2="184" stroke="#576570" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="11" y="191" width="238" height="112" rx="10" fill="#eaf2f6" stroke="none"/>
+<text x="130.0" y="240.385" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="700" fill="#222f3e" text-anchor="middle">带工老板的利益</text>
+<text x="130.0" y="268.315" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#222f3e" text-anchor="middle">成本低、能震慑</text>
+<line x1="400" y1="139" x2="400" y2="184" stroke="#576570" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="281" y="191" width="238" height="112" rx="10" fill="#f7f2e6" stroke="none"/>
+<text x="400.0" y="240.385" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="700" fill="#222f3e" text-anchor="middle">包身契</text>
+<text x="400.0" y="268.315" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#222f3e" text-anchor="middle">生死疾病一听天命</text>
+<line x1="670" y1="139" x2="670" y2="184" stroke="#576570" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="551" y="191" width="238" height="112" rx="10" fill="#f9ece7" stroke="none"/>
+<text x="670.0" y="240.385" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="700" fill="#222f3e" text-anchor="middle">写作主旨</text>
+<text x="670.0" y="268.315" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#222f3e" text-anchor="middle">控诉残酷制度</text>
+</svg>

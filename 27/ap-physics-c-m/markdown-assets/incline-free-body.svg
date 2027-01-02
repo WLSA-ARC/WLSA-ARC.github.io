@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="334" viewBox="0 0 780 334" role="img" aria-labelledby="title desc">
+<title id="title">Free-body diagram for a sliding block</title>
+<desc id="desc">Normal force points perpendicular to the ramp, friction points uphill, and weight points vertically down. Positive x runs uphill and positive y points out of the ramp.</desc>
+<rect width="780" height="334" fill="#fff"/>
+<defs>
+<marker id="arrow193b55" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#193b55"/></marker>
+<marker id="arrow206584" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#206584"/></marker>
+<marker id="arrowaf3548" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#af3548"/></marker>
+<marker id="arrow237760" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#237760"/></marker>
+<marker id="arrow647682" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#647682"/></marker>
+<marker id="arrowa3660b" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" viewBox="0 0 11 11"><path d="M0,0 L11,5.5 L0,11 L3,5.5 Z" fill="#a3660b"/></marker>
+</defs>
+<path d="M73 282 L681 54" stroke="#193b55" stroke-width="2.3" fill="none" stroke-linejoin="round"/>
+<rect x="334" y="122" width="84" height="54" transform="rotate(-20.556 376 149)" stroke="#193b55" fill="#e3edf2" stroke-width="1.8"/>
+<path d="M376 149 L336 42" stroke="#206584" stroke-width="3.2" fill="none" stroke-linejoin="round" marker-end="url(#arrow206584)"/>
+<text x="321" y="42" font-family="Arial, sans-serif" font-size="24" fill="#206584" text-anchor="end" font-weight="400">N</text>
+<path d="M376 149 L500 102.5" stroke="#a3660b" stroke-width="3.2" fill="none" stroke-linejoin="round" marker-end="url(#arrowa3660b)"/>
+<text x="501" y="83" font-family="Arial, sans-serif" font-size="20" fill="#a3660b" text-anchor="middle" font-weight="400">f (up ramp)</text>
+<path d="M376 149 V291" stroke="#af3548" stroke-width="3.2" fill="none" stroke-linejoin="round" marker-end="url(#arrowaf3548)"/>
+<text x="376" y="316" font-family="Arial, sans-serif" font-size="21" fill="#af3548" text-anchor="middle" font-weight="400">mg</text>
+<circle cx="376" cy="149" r="4" fill="#193b55"/>
+<path d="M162 219 L129 131 M162 219 L250 186" stroke="#647682" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#arrow647682)"/>
+<path d="M162 219 L129 131" stroke="#647682" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#arrow647682)"/>
+<text x="127" y="111" font-family="Arial, sans-serif" font-size="18" fill="#647682" text-anchor="middle" font-weight="400">+y normal</text>
+<text x="231" y="164" font-family="Arial, sans-serif" font-size="18" fill="#647682" text-anchor="middle" font-weight="400">+x along ramp</text>
+</svg>

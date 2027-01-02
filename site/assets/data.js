@@ -1174,6 +1174,9 @@ window.ARCHIVE_ITEMS = [
     "available": true
   },
   {
+    "alsoYears": [
+      "27"
+    ],
     "id": "arc-a3721457828575f6f541aee2",
     "year": "26",
     "title": "AP CSP Final Revision",
@@ -1214,6 +1217,9 @@ window.ARCHIVE_ITEMS = [
     "available": true
   },
   {
+    "alsoYears": [
+      "27"
+    ],
     "id": "arc-8f14380f3e6b09deccd32759",
     "year": "26",
     "title": "AP CSP Review Notes",
@@ -1951,7 +1957,7 @@ window.ARCHIVE_ITEMS = [
     "format": "PDF",
     "file": "uploads/27/ap-calculus-bc/ap-calculus-bc-sophia-cheng.pdf",
     "href": "./uploads/27/ap-calculus-bc/ap-calculus-bc-sophia-cheng.pdf",
-    "markdown": "",
+    "markdown": "./uploads/27/ap-calculus-bc/ap-calculus-bc-sophia-cheng.md",
     "pdf": "./uploads/27/ap-calculus-bc/ap-calculus-bc-sophia-cheng.pdf",
     "pages": 37,
     "size": 19722540,
@@ -1959,10 +1965,255 @@ window.ARCHIVE_ITEMS = [
     "available": true
   },
   {
+    "id": "arc-baa9de6e00285e3d8d8713cb",
+    "year": "27",
+    "title": "AP Computer Science A — Units 1–6 Final Review",
+    "author": "Eric Wang",
+    "subject": "Computer Science",
+    "subjectCode": "computer-science",
+    "course": "ap-computer-science-a",
+    "courses": [
+      "ap-computer-science-a"
+    ],
+    "courseTitles": [
+      "Computer Science A (CSA)"
+    ],
+    "type": "Course Notes",
+    "typeCode": "course-notes",
+    "description": "Java fundamentals, objects, conditionals, loops, classes and arrays with practice questions and worked solutions.",
+    "keywords": [
+      "CSA",
+      "Java",
+      "期末",
+      "Unit 1–6",
+      "FRQ"
+    ],
+    "topics": [],
+    "grade": "",
+    "examBoard": "AP",
+    "languages": [
+      "en",
+      "zh-CN"
+    ],
+    "source": "Computer Science A (CSA)",
+    "format": "PDF",
+    "file": "uploads/27/ap-computer-science-a/csa-final-units-1-6-eric-wang.pdf",
+    "href": "./uploads/27/ap-computer-science-a/csa-final-units-1-6-eric-wang.pdf",
+    "markdown": "./uploads/27/ap-computer-science-a/csa-final-units-1-6-eric-wang.md",
+    "pdf": "./uploads/27/ap-computer-science-a/csa-final-units-1-6-eric-wang.pdf",
+    "pages": 14,
+    "size": 559373,
+    "updated": "2027-01-01",
+    "available": true
+  },
+  {
+    "id": "arc-8ecd7b1d3a37e0ef6d6b7167",
+    "year": "27",
+    "title": "AP Macroeconomics Review Notes",
+    "author": "Iron Bian",
+    "subject": "Economics",
+    "subjectCode": "economics",
+    "course": "ap-macro",
+    "courses": [
+      "ap-macro"
+    ],
+    "courseTitles": [
+      "Macroeconomics"
+    ],
+    "type": "Course Notes",
+    "typeCode": "course-notes",
+    "description": "First-semester macroeconomics revision notes and graphs.",
+    "keywords": [
+      "Macro",
+      "宏观经济学",
+      "AP Macroeconomics"
+    ],
+    "topics": [],
+    "grade": "",
+    "examBoard": "AP",
+    "languages": [
+      "en",
+      "zh-CN"
+    ],
+    "source": "Macroeconomics",
+    "format": "DOCX",
+    "file": "uploads/27/ap-macro/macro-iron-bian.docx",
+    "href": "./uploads/27/ap-macro/macro-iron-bian.docx",
+    "markdown": "./uploads/27/ap-macro/macro-iron-bian.md",
+    "size": 2566772,
+    "updated": "2027-01-01",
+    "available": true
+  },
+  {
+    "id": "arc-edc71ca42282e49783cb155f",
+    "year": "27",
+    "title": "AP Microeconomics Review Notes",
+    "author": "Janson Wu",
+    "subject": "Economics",
+    "subjectCode": "economics",
+    "course": "ap-microeconomics",
+    "courses": [
+      "ap-microeconomics"
+    ],
+    "courseTitles": [
+      "Microeconomics"
+    ],
+    "type": "Course Notes",
+    "typeCode": "course-notes",
+    "description": "Units 1–6 with graphs, worked examples, free-response practice and a formula sheet.",
+    "keywords": [
+      "Micro",
+      "微观经济学",
+      "AP Microeconomics",
+      "FRQ"
+    ],
+    "topics": [],
+    "grade": "",
+    "examBoard": "AP",
+    "languages": [
+      "en",
+      "zh-CN"
+    ],
+    "source": "Microeconomics",
+    "format": "PDF",
+    "file": "uploads/27/ap-microeconomics/microeconomics-janson-wu.pdf",
+    "href": "./uploads/27/ap-microeconomics/microeconomics-janson-wu.pdf",
+    "markdown": "./uploads/27/ap-microeconomics/microeconomics-janson-wu.md",
+    "pdf": "./uploads/27/ap-microeconomics/microeconomics-janson-wu.pdf",
+    "pages": 34,
+    "size": 324490,
+    "updated": "2027-01-01",
+    "available": true
+  },
+  {
+    "id": "arc-70b13de2c62d87ec8e722a94",
+    "year": "27",
+    "title": "AP Physics 1 — Circular Motion, Energy, Torque and Momentum",
+    "author": "Iron Bian",
+    "subject": "Physics",
+    "subjectCode": "physics",
+    "course": "ap-physics-1",
+    "courses": [
+      "ap-physics-1"
+    ],
+    "courseTitles": [
+      "Physics 1"
+    ],
+    "type": "Course Notes",
+    "typeCode": "course-notes",
+    "description": "Review notes on circular motion, work, energy, torque and momentum.",
+    "keywords": [
+      "物理",
+      "圆周运动",
+      "功和能",
+      "力矩",
+      "动量"
+    ],
+    "topics": [],
+    "grade": "",
+    "examBoard": "AP",
+    "languages": [
+      "en",
+      "zh-CN"
+    ],
+    "source": "Physics 1",
+    "format": "PDF",
+    "file": "uploads/27/ap-physics-1/physics-1-circular-motion-iron-bian.pdf",
+    "href": "./uploads/27/ap-physics-1/physics-1-circular-motion-iron-bian.pdf",
+    "markdown": "./uploads/27/ap-physics-1/physics-1-circular-motion-iron-bian.md",
+    "pdf": "./uploads/27/ap-physics-1/physics-1-circular-motion-iron-bian.pdf",
+    "pages": 4,
+    "size": 194319,
+    "updated": "2027-01-01",
+    "available": true
+  },
+  {
+    "id": "arc-97c32de6bbf03b3362dd06d2",
+    "year": "27",
+    "title": "AP Physics 1 — Linear Motion and Force",
+    "author": "Iron Bian",
+    "subject": "Physics",
+    "subjectCode": "physics",
+    "course": "ap-physics-1",
+    "courses": [
+      "ap-physics-1"
+    ],
+    "courseTitles": [
+      "Physics 1"
+    ],
+    "type": "Course Notes",
+    "typeCode": "course-notes",
+    "description": "Handwritten notes on motion, free fall, forces and friction.",
+    "keywords": [
+      "物理",
+      "直线运动",
+      "受力",
+      "Physics 1"
+    ],
+    "topics": [],
+    "grade": "",
+    "examBoard": "AP",
+    "languages": [
+      "en",
+      "zh-CN"
+    ],
+    "source": "Physics 1",
+    "format": "PDF",
+    "file": "uploads/27/ap-physics-1/physics-1-linear-motion-iron-bian.pdf",
+    "href": "./uploads/27/ap-physics-1/physics-1-linear-motion-iron-bian.pdf",
+    "markdown": "./uploads/27/ap-physics-1/physics-1-linear-motion-iron-bian.md",
+    "pdf": "./uploads/27/ap-physics-1/physics-1-linear-motion-iron-bian.pdf",
+    "pages": 9,
+    "size": 505630,
+    "updated": "2027-01-01",
+    "available": true
+  },
+  {
+    "id": "arc-ab8fbcfb84fd2fc2b0bbcb59",
+    "year": "27",
+    "title": "AP Physics C: Mechanics — Units 1–3 Revision",
+    "author": "Yvonne Jin",
+    "subject": "Physics",
+    "subjectCode": "physics",
+    "course": "ap-physics-c-m",
+    "courses": [
+      "ap-physics-c-m"
+    ],
+    "courseTitles": [
+      "G11 AP Physics C: Mechanics"
+    ],
+    "type": "Course Notes",
+    "typeCode": "course-notes",
+    "description": "G11 mechanics revision guide covering Units 1–3.",
+    "keywords": [
+      "Physics C",
+      "Mechanics",
+      "力学",
+      "G11"
+    ],
+    "topics": [],
+    "grade": "G11",
+    "examBoard": "AP",
+    "languages": [
+      "en",
+      "zh-CN"
+    ],
+    "source": "G11 AP Physics C: Mechanics",
+    "format": "PDF",
+    "file": "uploads/27/ap-physics-c-m/physics-c-mechanics-yvonne-jin.pdf",
+    "href": "./uploads/27/ap-physics-c-m/physics-c-mechanics-yvonne-jin.pdf",
+    "markdown": "./uploads/27/ap-physics-c-m/physics-c-mechanics-yvonne-jin.md",
+    "pdf": "./uploads/27/ap-physics-c-m/physics-c-mechanics-yvonne-jin.pdf",
+    "pages": 16,
+    "size": 135398,
+    "updated": "2027-01-01",
+    "available": true
+  },
+  {
     "id": "arc-7fe42b74cd4fafc5b436ed55",
     "year": "27",
     "title": "Precalculus 复习资料",
-    "author": "",
+    "author": "Koala Lu",
     "subject": "Mathematics",
     "subjectCode": "mathematics",
     "course": "ap-pre-calculus",
@@ -1990,8 +2241,135 @@ window.ARCHIVE_ITEMS = [
     "format": "DOCX",
     "file": "uploads/27/ap-pre-calculus/ap-precalculus-review-notes.docx",
     "href": "./uploads/27/ap-pre-calculus/ap-precalculus-review-notes.docx",
-    "markdown": "",
+    "markdown": "./uploads/27/ap-pre-calculus/ap-precalculus-review-notes.md",
     "size": 16311,
+    "updated": "2027-01-01",
+    "available": true
+  },
+  {
+    "id": "arc-688c77083cd9d8e4bf25dba9",
+    "year": "27",
+    "title": "AP Psychology — Cognition",
+    "author": "Helen Zhang",
+    "subject": "Psychology",
+    "subjectCode": "psychology",
+    "course": "ap-psychology",
+    "courses": [
+      "ap-psychology"
+    ],
+    "courseTitles": [
+      "Psychology"
+    ],
+    "type": "Course Notes",
+    "typeCode": "course-notes",
+    "description": "Unit 2 review of perception, thinking, memory and cognition.",
+    "keywords": [
+      "心理学",
+      "AP Psychology",
+      "认知",
+      "Cognition",
+      "Unit 2"
+    ],
+    "topics": [],
+    "grade": "",
+    "examBoard": "AP",
+    "languages": [
+      "en",
+      "zh-CN"
+    ],
+    "source": "Psychology",
+    "format": "PDF",
+    "file": "uploads/27/ap-psychology/psychology-cognition-helen-zhang.pdf",
+    "href": "./uploads/27/ap-psychology/psychology-cognition-helen-zhang.pdf",
+    "markdown": "./uploads/27/ap-psychology/psychology-cognition-helen-zhang.md",
+    "pdf": "./uploads/27/ap-psychology/psychology-cognition-helen-zhang.pdf",
+    "pages": 15,
+    "size": 1220911,
+    "updated": "2027-01-01",
+    "available": true
+  },
+  {
+    "id": "arc-c59ffd45c5cf2a7064607db5",
+    "year": "27",
+    "title": "AP Psychology — Mental and Physical Health",
+    "author": "Helen Zhang",
+    "subject": "Psychology",
+    "subjectCode": "psychology",
+    "course": "ap-psychology",
+    "courses": [
+      "ap-psychology"
+    ],
+    "courseTitles": [
+      "Psychology"
+    ],
+    "type": "Course Notes",
+    "typeCode": "course-notes",
+    "description": "Handwritten review of mental and physical health, sensation and perception.",
+    "keywords": [
+      "心理学",
+      "AP Psychology",
+      "心理健康",
+      "压力",
+      "Mental and Physical Health",
+      "Unit 5"
+    ],
+    "topics": [],
+    "grade": "G11",
+    "examBoard": "AP",
+    "languages": [
+      "en",
+      "zh-CN"
+    ],
+    "source": "Psychology",
+    "format": "PDF",
+    "file": "uploads/27/ap-psychology/psychology-health-helen-zhang.pdf",
+    "href": "./uploads/27/ap-psychology/psychology-health-helen-zhang.pdf",
+    "markdown": "./uploads/27/ap-psychology/psychology-health-helen-zhang.md",
+    "pdf": "./uploads/27/ap-psychology/psychology-health-helen-zhang.pdf",
+    "pages": 21,
+    "size": 7006519,
+    "updated": "2027-01-01",
+    "available": true
+  },
+  {
+    "id": "arc-9a5e5c8c6470b47bac59de34",
+    "year": "27",
+    "title": "AP Psychology — Intelligence and Psychometrics",
+    "author": "Helen Zhang",
+    "subject": "Psychology",
+    "subjectCode": "psychology",
+    "course": "ap-psychology",
+    "courses": [
+      "ap-psychology"
+    ],
+    "courseTitles": [
+      "Psychology"
+    ],
+    "type": "Course Notes",
+    "typeCode": "course-notes",
+    "description": "Unit 2 notes on theories of intelligence, testing and measurement.",
+    "keywords": [
+      "心理学",
+      "AP Psychology",
+      "智力与心理测量",
+      "Intelligence",
+      "Unit 2"
+    ],
+    "topics": [],
+    "grade": "",
+    "examBoard": "AP",
+    "languages": [
+      "en",
+      "zh-CN"
+    ],
+    "source": "Psychology",
+    "format": "PDF",
+    "file": "uploads/27/ap-psychology/psychology-intelligence-helen-zhang.pdf",
+    "href": "./uploads/27/ap-psychology/psychology-intelligence-helen-zhang.pdf",
+    "markdown": "./uploads/27/ap-psychology/psychology-intelligence-helen-zhang.md",
+    "pdf": "./uploads/27/ap-psychology/psychology-intelligence-helen-zhang.pdf",
+    "pages": 11,
+    "size": 3522492,
     "updated": "2027-01-01",
     "available": true
   },
@@ -2028,7 +2406,7 @@ window.ARCHIVE_ITEMS = [
     "format": "PDF",
     "file": "uploads/27/ap-statistics/g11-statistics-s1-final-vincent-wan.pdf",
     "href": "./uploads/27/ap-statistics/g11-statistics-s1-final-vincent-wan.pdf",
-    "markdown": "",
+    "markdown": "./uploads/27/ap-statistics/g11-statistics-s1-final-vincent-wan.md",
     "pdf": "./uploads/27/ap-statistics/g11-statistics-s1-final-vincent-wan.pdf",
     "pages": 9,
     "size": 3851809,
@@ -2067,7 +2445,7 @@ window.ARCHIVE_ITEMS = [
     "format": "PDF",
     "file": "uploads/27/ap-world-history/ap-world-history-vita-yang.pdf",
     "href": "./uploads/27/ap-world-history/ap-world-history-vita-yang.pdf",
-    "markdown": "",
+    "markdown": "./uploads/27/ap-world-history/ap-world-history-vita-yang.md",
     "pdf": "./uploads/27/ap-world-history/ap-world-history-vita-yang.pdf",
     "pages": 4,
     "size": 3699712,
@@ -2106,9 +2484,48 @@ window.ARCHIVE_ITEMS = [
     "format": "DOCX",
     "file": "uploads/27/g11-chinese-literature/g11-chinese-s1-final-vincent-wan.docx",
     "href": "./uploads/27/g11-chinese-literature/g11-chinese-s1-final-vincent-wan.docx",
-    "markdown": "",
+    "markdown": "./uploads/27/g11-chinese-literature/g11-chinese-s1-final-vincent-wan.md",
     "size": 13838286,
     "updated": "2026-12-31",
+    "available": true
+  },
+  {
+    "id": "arc-1721d7ac638168e6154e4a7a",
+    "year": "27",
+    "title": "AP Physics C: Electricity and Magnetism — Complete Review",
+    "author": "Winnie Wei",
+    "subject": "Physics",
+    "subjectCode": "physics",
+    "course": "physics-em",
+    "courses": [
+      "physics-em"
+    ],
+    "courseTitles": [
+      "G11 AP Physics C: E&M"
+    ],
+    "type": "Course Notes",
+    "typeCode": "course-notes",
+    "description": "Electrostatics, circuits, magnetism, induction and Maxwell’s equations, with a formula sheet.",
+    "keywords": [
+      "电磁学",
+      "E&M",
+      "Physics C",
+      "期末复习"
+    ],
+    "topics": [],
+    "grade": "G11",
+    "examBoard": "AP",
+    "languages": [
+      "en",
+      "zh-CN"
+    ],
+    "source": "G11 AP Physics C: E&M",
+    "format": "DOCX",
+    "file": "uploads/27/physics-em/physics-c-em-winnie-wei.docx",
+    "href": "./uploads/27/physics-em/physics-c-em-winnie-wei.docx",
+    "markdown": "./uploads/27/physics-em/physics-c-em-winnie-wei.md",
+    "size": 37843,
+    "updated": "2027-01-01",
     "available": true
   },
   {

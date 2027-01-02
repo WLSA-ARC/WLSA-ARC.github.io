@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="390" viewBox="0 0 860 390" role="img" aria-label="阿Q画像的姿态比较示意">
+<title>阿Q画像的姿态比较示意</title>
+<rect width="860" height="390" fill="#fff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#576570"/></marker></defs>
+<rect x="14" y="10" width="406" height="313" rx="10" fill="#f5f3ef" stroke="none"/>
+<rect x="440" y="10" width="406" height="313" rx="10" fill="#f5f3ef" stroke="none"/>
+<g transform="translate(100 7)">
+<path d="M46 120 Q49 39 124 43 Q194 37 203 121 Q206 170 234 190 L225 202 Q243 240 226 303 H117 Q112 271 114 230 Q83 239 68 206 L51 188 L61 177 L37 164 Q31 160 43 147 Z" fill="#fff" stroke="#222f3e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M94 50 Q205 23 207 128 Q203 169 240 185 L220 206 L168 183 Q183 142 149 117 L137 95 Q141 81 120 63 Z" fill="#222f3e" stroke="#222f3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M96 228 Q125 192 167 172 L201 202 L156 236 L122 303 H226 L241 248 L224 207" fill="#222f3e" stroke="#222f3e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M47 137 L64 139 L76 145 M44 147 L58 146 M73 144 Q87 143 99 151 M64 179 Q80 171 89 183 M82 197 L102 197 M112 184 L119 199 M134 118 Q159 103 162 129 Q164 158 138 153" fill="none" stroke="#222f3e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60 104 L86 127 M64 95 L94 118 M74 92 L105 114 M93 91 L109 104 M161 224 L208 207 M164 237 L218 218 M161 250 L211 240 M154 264 L208 261" fill="none" stroke="#9eaaa8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g><g transform="translate(518 10)">
+<path d="M93 51 L98 35 L107 49 L120 30 L126 46 L143 36 L144 51 Q179 66 174 100 L165 143 L184 157 L219 168 L236 270 L226 310 H44 L49 213 L56 175 L92 151 L85 142 L62 141 L60 128 L49 122 L55 108 L44 98 L62 84 L69 57 Z" fill="#fff" stroke="#222f3e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M94 148 L125 181 L153 146 L201 159 L215 185 L218 252 L186 268 L197 309 H61 L61 230 L53 206 L67 171 Z" fill="#222f3e" stroke="#222f3e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M67 65 L84 57 M90 63 L113 72 M61 80 L75 79 M87 79 L98 84 M70 88 L65 95 L81 97 M55 113 Q68 106 78 116 M61 123 L78 123 M132 109 L139 138 M140 108 L150 136 M157 57 L167 49 M163 69 L177 63 M165 78 L179 80 M168 89 L183 89" fill="none" stroke="#222f3e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M111 187 L116 223 L112 244 M117 181 L143 170 M154 158 L184 174 L178 187 L158 182 Z M61 245 Q116 255 194 235 M66 251 Q137 265 195 245 M123 258 L116 305 M129 257 L139 283 M94 204 L75 211 L79 233 L99 229 Z" fill="none" stroke="#f8f7f4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M176 102 Q192 118 199 141" fill="none" stroke="#222f3e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="217" y="359" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#222f3e" text-anchor="middle">赵延年 · 低首，侧身</text>
+<text x="643" y="359" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#222f3e" text-anchor="middle">丰子恺 · 昂首，自负</text>
+</svg>

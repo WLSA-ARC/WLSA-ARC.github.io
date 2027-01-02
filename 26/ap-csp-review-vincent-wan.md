@@ -1,4 +1,4 @@
-# CSP Computer Science Principle
+# AP CSP Review Notes
 
 ## Big idea 1: creative development
 
