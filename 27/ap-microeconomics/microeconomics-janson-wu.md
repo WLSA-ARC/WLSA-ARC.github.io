@@ -351,9 +351,9 @@ With no market failure, competitive equilibrium maximizes total surplus (TS). At
 
 ![Surplus and price controls](markdown-assets/figure-09.svg)
 
-$$
+\[
 CS=\frac{5(10-5)}{2}=\$12.50,\quad PS=\frac{5(5-0)}{2}=\$12.50
-$$
+\]
 
 CS is the amount buyers would pay above the price they actually pay. It lies below D and above the price line. PS is the amount sellers receive above their minimum acceptable price. It lies above S and below the price line. In the left graph, TS = CS + PS = \$25.
 
@@ -390,13 +390,13 @@ At first P<sub>1</sub> = \$6 and Q<sub>1</sub> = 6. The tax t or subsidy s creat
 | Government budget | Revenue \$4 × 4 = \$16 | Spending \$4 × 8 = \$32 |
 | Pink DWL | 2 fewer trades, loss \$4 | 2 extra trades, loss \$4 |
 
-$$
+\[
 DWL_{\text{tax}}=\frac{t(Q_1-Q_2)}{2}=\frac{\$4\times 2}{2}=\$4
-$$
+\]
 
-$$
+\[
 DWL_{\text{subsidy}}=\frac{s(Q_2-Q_1)}{2}=\frac{\$4\times 2}{2}=\$4
-$$
+\]
 
 **Who bears more tax** — In a competitive market, compare relative elasticities. The side less able to change its quantity usually bears more. In the left graph, buyers pay \$2 more and sellers receive \$2 less. The same burden applies whether sellers or buyers legally remit the tax.
 
@@ -424,9 +424,9 @@ A small country takes the world price P<sub>w</sub> as given. Compare P<sub>w</s
 
 Tariff revenue = \$2 × (8 − 4) = \$8
 
-$$
+\[
 DWL=\frac{\$2\times 2}{2}+\frac{\$2\times 2}{2}=\$4
-$$
+\]
 
 #### Who gains from free trade?
 
@@ -512,9 +512,9 @@ All amounts are dollars. Data are separate from the graph.
 | 4 | 48 | 20 | 28 | 7 | 12 | 8 |
 | 6 | 76 | 20 | 56 | 9.33 | 12.67 | 14 |
 
-$$
+\[
 MC=\frac{TC_2-TC_1}{Q_2-Q_1}=\frac{\$76-\$48}{6-4}=\$14,\qquad MC=\frac{W}{MP_L}
-$$
+\]
 
 From Q<sub>1</sub> = 4 to Q<sub>2</sub> = 6, TC rises by \$28, so interval MC is \$14. The right-hand formula applies only when W is fixed and L is the only variable input.
 
@@ -698,9 +698,9 @@ With downward-sloping demand, a single-price firm must cut the price on all unit
 
 Single-price firm TR = P × Q
 
-$$
+\[
 MR=\frac{TR_2-TR_1}{Q_2-Q_1}=\frac{\$40-\$33}{4-3}=\$7
-$$
+\]
 
 #### Why MR is below P
 
@@ -734,9 +734,9 @@ Read one graph in two passes. First find output, price, and profit. Then add eff
 
 Profit = (\$10 − \$7) × 4 = \$12
 
-$$
+\[
 DWL=\frac{(6-4)(\$10-\$6)}{2}=\$4
-$$
+\]
 
 #### Check two locations after drawing
 
@@ -925,9 +925,9 @@ $$
 \frac{MP_L}{W}=\frac{MP_K}{r}
 $$
 
-$$
+\[
 \text{Labor: }\frac{12}{\$6}=2,\qquad \text{Capital: }\frac{15}{\$5}=3
-$$
+\]
 
 **Output per dollar** — The target condition is at left. A dollar spent on L adds 2 output units, while a dollar on K adds 3. This mix is not yet least cost.
 
@@ -996,9 +996,9 @@ An externality affects a third party and is left out of private decisions. Assum
 | Market and efficient output | Q<sub>mkt</sub> = 6, Q<sub>E</sub> = 4, too much is produced | Q<sub>mkt</sub> = 6, Q<sub>E</sub> = 8, too little is consumed |
 | Correction | A \$4 per-unit tax raises private cost | A \$4 subsidy per unit encourages buying |
 
-$$
+\[
 DWL=\frac{\text{quantity gap}\times \lvert MSB-MSC\rvert_{Q_{\text{mkt}}}}{2}=\frac{2\times\$4}{2}=\$4
-$$
+\]
 
 **Shade the loss** — From Q<sub>mkt</sub> to Q<sub>E</sub>, shade only the area between MSB and MSC. With straight lines, this is a triangle. Read its height at Q<sub>mkt</sub>.
 
@@ -1065,9 +1065,9 @@ Income is a flow received over time. Wealth is assets minus debts at a point in 
 
 #### Classify taxes by how the average tax rate changes
 
-$$
+\[
 \text{Average tax rate}=\frac{\text{taxes paid}}{\text{income before tax}}\times100\%=\frac{\$3{,}000}{\$20{,}000}\times100\%=15\%
-$$
+\]
 
 | Tax system | Rate as income rises | Low income | High income |
 | --- | --- | --- | --- |
@@ -1155,9 +1155,9 @@ One point per part
 
 7. 28 − Q = 4 + Q gives Q<sub>E</sub> = 12
 
-$$
+\[
 DWL=\frac{(12-8)(\$20-\$12)}{2}=\$16
-$$
+\]
 
 #### Parts (e) and (f) Explain the change
 
@@ -1244,9 +1244,9 @@ Give yourself one point per part. Check the economic reasoning and the work behi
 
 (a) TFC = TC at Q = 0, so TFC = \$30
 
-$$
+\[
 \text{(b) }AVC=\frac{\$108-\$30}{3}=\$26
-$$
+\]
 
 **(c) Q = 3** — The third notebook adds \$40 to TR and \$33 to TC. The fourth adds \$40 to TR but \$44 to TC. MR exceeds MC only through unit 3, so Q = 3 maximizes profit.
 
